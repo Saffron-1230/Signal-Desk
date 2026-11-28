@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-27T14:03:55.252944+00:00",
+  "last_updated": "2026-11-28T13:21:05.269502+00:00",
   "run_status": "success",
   "sources": {
     "ahrefs": {
@@ -4506,6 +4506,13 @@
       "color": "#18a66a",
       "articles": [
         {
+          "title": "Google’s Smart Bidding shake-up: Did advertisers overreact?",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMlI4aDF6YlJFTmpOc2w2SGhDWlB4TEVRQTFDY19VNURwN2MxdUhGclFTMkgyM3ZpelZwZGxfdGE0eG40Y1J6ZW9RenZJVFFrVmF4TlBoc01KbnNzU3pRUkpsck1ZTVVBNXBIVGpRZUJFUTRjM05CSDZEaU5xNXpQMmhkYzFZSE5Ra2g4WGZyVTB3MHVSRVJr?oc=5",
+          "published_at": "2026-11-27T00:11:01+00:00",
+          "excerpt": "Google’s Smart Bidding shake-up: Did advertisers overreact? Search Engine Land",
+          "fetched_at": "2026-11-28T13:20:43.941660+00:00"
+        },
+        {
           "title": "ChatGPT Ads adds audience metrics and expands Business Agents",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOUNQNm9SSXJqd09NMVdLSUtJSXVSLThWb2Q4TWNEdjVRdmx5TWhLRy1lMWpmaDFwUFJJUEN3aGYydkVycHd5emRhSEx6dS1Ta1l1LXR0dmJFVWV1NGNtdm93a21YOTRaRjVveE8xSFl4dmtPOUtBNHVmMUNmWThaRWdkQ09MNGNtUmVVTUJ2cGFGeExyT2t1YjZ2TENoQQ?oc=5",
           "published_at": "2026-11-26T20:30:43+00:00",
@@ -4716,13 +4723,6 @@
           "fetched_at": "2026-11-23T15:03:00.538914+00:00"
         },
         {
-          "title": "The latest jobs in search marketing",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00WWpwS0I4dzBFQWN1Z3Bxend4bmIzTWxqZEZRVW1qckh5LUNBamliSGc1Sko2ckplUDFOaHdFSEw4ZTdpNjRLSVhQVGZQMmtjMlpUOUFCZW9TamQxWkZBYkw5Rl9ISEFFc0ZYbWw1V3phV21fbUE?oc=5",
-          "published_at": "2026-11-20T18:06:49+00:00",
-          "excerpt": "The latest jobs in search marketing Search Engine Land",
-          "fetched_at": "2026-08-05T13:29:53.097013+05:30"
-        },
-        {
           "title": "Microsoft Advertising adds URL inclusions to AI Max campaigns",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTC1UOVc0N3U2M2ppbmF5SzBaamRjY1JrR3ZJR2w4dHc4OEVXWFoxX1NEaE9Fcmx2MXRYRzdkTUZHX2VsYktMbFp2MU5EQTFxdkExdE9MdWd6T1lSWVhSekhoQkZOTE80Vm51VU9kcllJWnctaUtHaEFlT1pKMFcxVW1jdGdVR18ybjhLYTZpSWVXNncxX3ZoU2htN29OQQ?oc=5",
           "published_at": "2026-11-20T18:00:01+00:00",
@@ -4786,18 +4786,25 @@
           "fetched_at": "2026-11-21T12:50:58.039846+00:00"
         },
         {
-          "title": "Google’s November Knowledge Graph update dropped 10% of person entities overnight. Here’s who survived",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNmtGUWhsOVQ4UFByUkhLZzdRa3draVhIQy1IM0NwYVpSanJ2LWVaV3A2VjBvZGdCSFIzcjhFdW1yLXBqcnhlM3d6QzFMYnJocnFFajNsV3F1QU1qbTNiQW9fM1NlX3Bqa3ZmcWtqUTFXYnRfLWtyY2p3TU4zYXlzdnpDMWVIZw?oc=5",
-          "published_at": "2026-11-20T14:00:00+00:00",
-          "excerpt": "Google’s November Knowledge Graph update dropped 10% of person entities overnight. Here’s who survived Search Engine Land",
-          "fetched_at": "2026-11-21T12:50:58.039846+00:00"
-        },
-        {
           "title": "Poisoned Google SERPs: What’s happening and what to do now",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5Nk5fOC04N1hSQXJBazBfNWRuVTVuOU9Xd0lDbG5jR3o0ZHNsVDVkZXRfNlo4QmZQM2dhRFBVdzdQX0lPYWI3Z1RwWXFxME1NakNNSy1fRVBMaEstcFpmMHhCVm81Z0cwbGVsT2Y2ZnhtbTg3bkE?oc=5",
           "published_at": "2026-11-20T13:00:00+00:00",
           "excerpt": "Poisoned Google SERPs: What’s happening and what to do now Search Engine Land",
           "fetched_at": "2026-11-20T13:17:31.194011+00:00"
+        },
+        {
+          "title": "The latest jobs in search marketing",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00WWpwS0I4dzBFQWN1Z3Bxend4bmIzTWxqZEZRVW1qckh5LUNBamliSGc1Sko2ckplUDFOaHdFSEw4ZTdpNjRLSVhQVGZQMmtjMlpUOUFCZW9TamQxWkZBYkw5Rl9ISEFFc0ZYbWw1V3phV21fbUE?oc=5",
+          "published_at": "2026-11-20T08:00:00+00:00",
+          "excerpt": "The latest jobs in search marketing Search Engine Land",
+          "fetched_at": "2026-08-05T13:29:53.097013+05:30"
+        },
+        {
+          "title": "Google’s November Knowledge Graph update dropped 10% of person entities overnight. Here’s who survived",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNmtGUWhsOVQ4UFByUkhLZzdRa3draVhIQy1IM0NwYVpSanJ2LWVaV3A2VjBvZGdCSFIzcjhFdW1yLXBqcnhlM3d6QzFMYnJocnFFajNsV3F1QU1qbTNiQW9fM1NlX3Bqa3ZmcWtqUTFXYnRfLWtyY2p3TU4zYXlzdnpDMWVIZw?oc=5",
+          "published_at": "2026-11-20T08:00:00+00:00",
+          "excerpt": "Google’s November Knowledge Graph update dropped 10% of person entities overnight. Here’s who survived Search Engine Land",
+          "fetched_at": "2026-11-21T12:50:58.039846+00:00"
         },
         {
           "title": "Google rolling out a \"collapsible sidebar\" for Google Search",
@@ -4814,34 +4821,6 @@
           "fetched_at": "2026-11-20T13:17:31.194011+00:00"
         },
         {
-          "title": "Are your website pop-ups doing more harm than good?",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdEg5Rm5uYkF4Ml9HMG5xMEJiOEhucl80dzFFaUlqZ3lKanNnNjE0eEhjUG5VYkxpbm95ZnNXV2d4TDFTZmVWVjVRcXN0U0NDN2M1QVd4NkFxU1RuQmt0WlpUcDd2VmItcGJvWTV6RkpCaDZueW10SFd4LTZDQml6TnVyMnRtVGRIWGJzUzhuUQ?oc=5",
-          "published_at": "2026-11-19T16:00:00+00:00",
-          "excerpt": "Are your website pop-ups doing more harm than good? Search Engine Land",
-          "fetched_at": "2026-11-20T13:17:31.194011+00:00"
-        },
-        {
-          "title": "Advertisers cut Google Ads spending amid rising costs, AI changes",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVVltcWpJVFpHWmM1ZklweHZBYkdGTVg0LXpGWHdVWDVPX3ZpcFVfY0ZzQlpjMGk5aTBOZ3otTXFoOXplZk9kYVJnZ3lzSDRJLW1lbnBFSjRhc2MxMTZkblFqMjkzWTZFSUk5R2hLT3ZKRDJFMFlhSldRSDBRdWs0UGlfODlfYVc4VVhuSW55MTU?oc=5",
-          "published_at": "2026-11-19T15:01:58+00:00",
-          "excerpt": "Advertisers cut Google Ads spending amid rising costs, AI changes Search Engine Land",
-          "fetched_at": "2026-11-20T13:17:31.194011+00:00"
-        },
-        {
-          "title": "Deleting blog posts hurt AI visibility, but organic clicks told a different story",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVTN0ZElOcXRxV0lrM1Zzb1lTWGxENmI5bC1zRENMYnlhMFg3QlF0eHNkeXRYMElwazJ2SzJaYkJ2aW52MzdxUzdLZ19vTkxnUm5jaDlad2wtd2xlVlFhYVhDWWYza3VJQWJZcGZxOWkzRlE0dzAxdTd4WmgwOVZhSzg3aHRtTnFiYUpuSk9PUGJuWFk?oc=5",
-          "published_at": "2026-11-19T15:00:00+00:00",
-          "excerpt": "Deleting blog posts hurt AI visibility, but organic clicks told a different story Search Engine Land",
-          "fetched_at": "2026-11-20T13:17:31.194011+00:00"
-        },
-        {
-          "title": "How to fix what AI search gets wrong about your brand",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xa2daUWxOVzdaTDF0b0ZHYVAzSGJmWTF1MFlFMjRpWHFVbUFTWFNXUTdKZUhxaU1aeW9XQW1kbGFKcDVwOFdKX1FkNzVqbEdpSVAyQTFmRm40ZWJ0VUFJZHJadjVQb0trdVRpcHl3?oc=5",
-          "published_at": "2026-11-19T14:00:00+00:00",
-          "excerpt": "How to fix what AI search gets wrong about your brand Search Engine Land",
-          "fetched_at": "2026-11-20T13:17:31.194011+00:00"
-        },
-        {
           "title": "Introducing SEO+ reporting",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01S2t1MVpLaXRqbzI4aGZ6NUNsMUVfR2pfc0V2ZEVObERIT3BQR3hCSENUaEV5Q0VFWXhWdnFtYTV1M0xYT1oyVHNFUUtrcTZpWWNsVHQxejlGaDhhYTNhLUk0LUs?oc=5",
           "published_at": "2026-11-19T13:00:00+00:00",
@@ -4849,32 +4828,32 @@
           "fetched_at": "2026-11-19T13:37:23.741378+00:00"
         },
         {
-          "title": "Google AdMob introduces AI tools to automate monetization and ad management",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON3kzUWk2emx3ZkNOd05rU1JmSktrNm91MG1sWmpCdXNqTmFZUUJuaWlCRVZHeDVoVmVFNkhESHdJV3pzWGFWU1VzS2FvdmI0U0N0eFBtU3lWcXJ2RVFVNGx6LVFaaDBCQVZLLTFnTS1wTUdlTGl6bW4wc1FUNW5ZcmNlMUFuUWtuVjJEUVZLRlJwT1ktWkM0aC1mSWw2eThVQ3c4Ym8yYXNDcDdGdG8ycQ?oc=5",
-          "published_at": "2026-11-18T17:06:14+00:00",
-          "excerpt": "Google AdMob introduces AI tools to automate monetization and ad management Search Engine Land",
-          "fetched_at": "2026-11-19T13:37:23.741378+00:00"
+          "title": "Advertisers cut Google Ads spending amid rising costs, AI changes",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVVltcWpJVFpHWmM1ZklweHZBYkdGTVg0LXpGWHdVWDVPX3ZpcFVfY0ZzQlpjMGk5aTBOZ3otTXFoOXplZk9kYVJnZ3lzSDRJLW1lbnBFSjRhc2MxMTZkblFqMjkzWTZFSUk5R2hLT3ZKRDJFMFlhSldRSDBRdWs0UGlfODlfYVc4VVhuSW55MTU?oc=5",
+          "published_at": "2026-11-19T08:00:00+00:00",
+          "excerpt": "Advertisers cut Google Ads spending amid rising costs, AI changes Search Engine Land",
+          "fetched_at": "2026-11-20T13:17:31.194011+00:00"
         },
         {
-          "title": "Your AI visibility problem is probably a marketing problem",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOU1Zelg1dVdQMXV6NjB3Y2FaN3RDZVNCUXgxSTB3VTJ3Y0E4VldJNDFwbndYc2VsTE5iZDQtUlY5Q29HWk9kVXRhNXZJSklaWHZJWGJEbjhmWmtzNmwzTU9EcHp1VlpQQkpub3luZk9xM3VDd0RuVnlxenJvNDZJRTdNMzlCWVMtZndubmo2QjZCdml4cHhNOWJB?oc=5",
-          "published_at": "2026-11-18T15:00:00+00:00",
-          "excerpt": "Your AI visibility problem is probably a marketing problem Search Engine Land",
-          "fetched_at": "2026-11-19T13:37:23.741378+00:00"
+          "title": "How to fix what AI search gets wrong about your brand",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xa2daUWxOVzdaTDF0b0ZHYVAzSGJmWTF1MFlFMjRpWHFVbUFTWFNXUTdKZUhxaU1aeW9XQW1kbGFKcDVwOFdKX1FkNzVqbEdpSVAyQTFmRm40ZWJ0VUFJZHJadjVQb0trdVRpcHl3?oc=5",
+          "published_at": "2026-11-19T08:00:00+00:00",
+          "excerpt": "How to fix what AI search gets wrong about your brand Search Engine Land",
+          "fetched_at": "2026-11-20T13:17:31.194011+00:00"
         },
         {
-          "title": "AI search meta-analysis: Q4 2026",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GLWZaaFJpcFZfLWlMV1o1UDVOOHZVS0Jia0RETDlDUnJleTFHZE9LU3Y5X2haODRKTVhMQml4eV9vaFBDT2dMX05tV2N5ZlRqQlREZTlHamVaMkxtLUJwSG9FeHQzWWt6ZkZvRzUxTWVBMUFpYXc?oc=5",
-          "published_at": "2026-11-18T13:00:00+00:00",
-          "excerpt": "AI search meta-analysis: Q4 2026 Search Engine Land",
-          "fetched_at": "2026-11-18T13:15:14.232655+00:00"
+          "title": "Deleting blog posts hurt AI visibility, but organic clicks told a different story",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVTN0ZElOcXRxV0lrM1Zzb1lTWGxENmI5bC1zRENMYnlhMFg3QlF0eHNkeXRYMElwazJ2SzJaYkJ2aW52MzdxUzdLZ19vTkxnUm5jaDlad2wtd2xlVlFhYVhDWWYza3VJQWJZcGZxOWkzRlE0dzAxdTd4WmgwOVZhSzg3aHRtTnFiYUpuSk9PUGJuWFk?oc=5",
+          "published_at": "2026-11-19T08:00:00+00:00",
+          "excerpt": "Deleting blog posts hurt AI visibility, but organic clicks told a different story Search Engine Land",
+          "fetched_at": "2026-11-20T13:17:31.194011+00:00"
         },
         {
-          "title": "Microsoft Advertising upgrades automated bidding for faster, more consistent results",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcmltM3pUWXpSZVdIVWVBTkNITy04Qm9UVkd5SWRPUWF4M0t0UmZHQmVBNWNSakZ1cU5uV1ctRXpIVlNtSlgtOFpPNF9lT3ppLVVRcEJMT25yNGV0VHUwclFVZnYxZjU2WjNSTjA0X2U4M3lsbkRFZXFucGp2NjNQR3h3YlVFQ0k2Z3VBSERvVlA4ZXUwQ1JOeFZiUy05WWtiSTJ2bGc1NG5SQ2dKRXVLeHpxWHVvMTNVUURn?oc=5",
-          "published_at": "2026-11-18T12:17:30+00:00",
-          "excerpt": "Microsoft Advertising upgrades automated bidding for faster, more consistent results Search Engine Land",
-          "fetched_at": "2026-11-18T13:15:14.232655+00:00"
+          "title": "Are your website pop-ups doing more harm than good?",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdEg5Rm5uYkF4Ml9HMG5xMEJiOEhucl80dzFFaUlqZ3lKanNnNjE0eEhjUG5VYkxpbm95ZnNXV2d4TDFTZmVWVjVRcXN0U0NDN2M1QVd4NkFxU1RuQmt0WlpUcDd2VmItcGJvWTV6RkpCaDZueW10SFd4LTZDQml6TnVyMnRtVGRIWGJzUzhuUQ?oc=5",
+          "published_at": "2026-11-19T08:00:00+00:00",
+          "excerpt": "Are your website pop-ups doing more harm than good? Search Engine Land",
+          "fetched_at": "2026-11-20T13:17:31.194011+00:00"
         },
         {
           "title": "Matt Lowe",
@@ -4884,10 +4863,24 @@
           "fetched_at": "2026-11-18T13:15:14.232655+00:00"
         },
         {
+          "title": "AI search meta-analysis: Q4 2026",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GLWZaaFJpcFZfLWlMV1o1UDVOOHZVS0Jia0RETDlDUnJleTFHZE9LU3Y5X2haODRKTVhMQml4eV9vaFBDT2dMX05tV2N5ZlRqQlREZTlHamVaMkxtLUJwSG9FeHQzWWt6ZkZvRzUxTWVBMUFpYXc?oc=5",
+          "published_at": "2026-11-18T08:00:00+00:00",
+          "excerpt": "AI search meta-analysis: Q4 2026 Search Engine Land",
+          "fetched_at": "2026-11-18T13:15:14.232655+00:00"
+        },
+        {
           "title": "The link between organic rankings and AI Overview citations in pharma",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcVNqZkQ5d3VhTjVZMVRXVEI2QW9obVlOSzVKMG5STktqMV9VLU9SOUV5c3FRbXRCbmZQZjN3b2NLZVBOa0xubVBRekxGbXh2SEZhRU54N3VUeEduZ0dIN21reC1nMUhnU21VdE9ZQTA5aGI4LXM2a3NlRjBWM0xlNmVNS3E3NjNt?oc=5",
           "published_at": "2026-11-18T08:00:00+00:00",
           "excerpt": "The link between organic rankings and AI Overview citations in pharma Search Engine Land",
+          "fetched_at": "2026-11-18T13:15:14.232655+00:00"
+        },
+        {
+          "title": "Microsoft Advertising upgrades automated bidding for faster, more consistent results",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcmltM3pUWXpSZVdIVWVBTkNITy04Qm9UVkd5SWRPUWF4M0t0UmZHQmVBNWNSakZ1cU5uV1ctRXpIVlNtSlgtOFpPNF9lT3ppLVVRcEJMT25yNGV0VHUwclFVZnYxZjU2WjNSTjA0X2U4M3lsbkRFZXFucGp2NjNQR3h3YlVFQ0k2Z3VBSERvVlA4ZXUwQ1JOeFZiUy05WWtiSTJ2bGc1NG5SQ2dKRXVLeHpxWHVvMTNVUURn?oc=5",
+          "published_at": "2026-11-18T08:00:00+00:00",
+          "excerpt": "Microsoft Advertising upgrades automated bidding for faster, more consistent results Search Engine Land",
           "fetched_at": "2026-11-18T13:15:14.232655+00:00"
         },
         {
@@ -4902,6 +4895,20 @@
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQTBqX2hNVEJxcjBwdFFJTnBMNFVXZjBzb0ZyMmMxY3B0czkxVzlUaFlRQXdHU3ltUDV1N3hqdGNFVTg1bnlFcElMSkNfaWtzMl9YOUlORkRMWmdxZmRJcXE0MUlQN09OMjVzSTh1bVZSakJtZDZ6alVmSmxKR3dTVkxOYzBReHJjZXpDUldUQlUxQXVscC1jNnFraXoyTVNkTklya0RhQ29QM1ZER2UwN0F4eU1aMGJm?oc=5",
           "published_at": "2026-11-18T08:00:00+00:00",
           "excerpt": "Google unifies Google tag and Tag Manager with new tagging and debugging features Search Engine Land",
+          "fetched_at": "2026-11-19T13:37:23.741378+00:00"
+        },
+        {
+          "title": "Google AdMob introduces AI tools to automate monetization and ad management",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON3kzUWk2emx3ZkNOd05rU1JmSktrNm91MG1sWmpCdXNqTmFZUUJuaWlCRVZHeDVoVmVFNkhESHdJV3pzWGFWU1VzS2FvdmI0U0N0eFBtU3lWcXJ2RVFVNGx6LVFaaDBCQVZLLTFnTS1wTUdlTGl6bW4wc1FUNW5ZcmNlMUFuUWtuVjJEUVZLRlJwT1ktWkM0aC1mSWw2eThVQ3c4Ym8yYXNDcDdGdG8ycQ?oc=5",
+          "published_at": "2026-11-18T08:00:00+00:00",
+          "excerpt": "Google AdMob introduces AI tools to automate monetization and ad management Search Engine Land",
+          "fetched_at": "2026-11-19T13:37:23.741378+00:00"
+        },
+        {
+          "title": "Your AI visibility problem is probably a marketing problem",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOU1Zelg1dVdQMXV6NjB3Y2FaN3RDZVNCUXgxSTB3VTJ3Y0E4VldJNDFwbndYc2VsTE5iZDQtUlY5Q29HWk9kVXRhNXZJSklaWHZJWGJEbjhmWmtzNmwzTU9EcHp1VlpQQkpub3luZk9xM3VDd0RuVnlxenJvNDZJRTdNMzlCWVMtZndubmo2QjZCdml4cHhNOWJB?oc=5",
+          "published_at": "2026-11-18T08:00:00+00:00",
+          "excerpt": "Your AI visibility problem is probably a marketing problem Search Engine Land",
           "fetched_at": "2026-11-19T13:37:23.741378+00:00"
         },
         {
@@ -5290,13 +5297,6 @@
           "fetched_at": "2026-11-11T11:58:46.759473+00:00"
         },
         {
-          "title": "Vibe marketing: Hype, reality, and real case studies",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0yU19TMHFIMHNnVXVtRnUxZmYxaGxiNzRIc0dLa3NWSzFPNlA3bklpWFM2OFN2YlF6SzlCbmR4eDZqWmM5T0RpeXBpeks5eWR0c3JfY3NCSUtLeldrdGc?oc=5",
-          "published_at": "2026-11-10T16:13:23+00:00",
-          "excerpt": "Vibe marketing: Hype, reality, and real case studies Search Engine Land",
-          "fetched_at": "2026-11-11T11:58:46.759473+00:00"
-        },
-        {
           "title": "Ronnie Malewski",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44MmJKUUk1TWV4dWw2TXJNdjVORTQtRmk3VGJrZm1ERGNhY1h5NDZhN2Faa1JfV2dzRHlueGxQRWpYaGxyMDRMd2gwbC1sRjFiOUZ0SHc3MkVpWWtRQlpOaA?oc=5",
           "published_at": "2026-11-10T15:00:00+00:00",
@@ -5364,6 +5364,13 @@
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQY3N0S2lDZ25ONUtkc3lMNkg0dGd5UWFCNlNQVHhFN0Q1VHJzZjFuMkQ5emRxQXBIQ01QYmNGNy0xRE1GSllPMV9tdEllVkhLQWx1U2tBQ1hzOU1SUGVIT3lqWkJtS2ZiV0kzMGlhdGhRTmZKNFZkX2hURXl1b1FHWVpWa3VDT2ZEWHFQNFFjTXVxNjBfLW4yN0RzMmkzcHdVdWl3d1p6dE5zV0tzS2xFdkJwbGtsNzQ?oc=5",
           "published_at": "2026-11-10T08:00:00+00:00",
           "excerpt": "Google Ads gives Performance Max page feeds a makeover with clearer URL controls Search Engine Land",
+          "fetched_at": "2026-11-11T11:58:46.759473+00:00"
+        },
+        {
+          "title": "Vibe marketing: Hype, reality, and real case studies",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0yU19TMHFIMHNnVXVtRnUxZmYxaGxiNzRIc0dLa3NWSzFPNlA3bklpWFM2OFN2YlF6SzlCbmR4eDZqWmM5T0RpeXBpeks5eWR0c3JfY3NCSUtLeldrdGc?oc=5",
+          "published_at": "2026-11-10T08:00:00+00:00",
+          "excerpt": "Vibe marketing: Hype, reality, and real case studies Search Engine Land",
           "fetched_at": "2026-11-11T11:58:46.759473+00:00"
         },
         {
@@ -12760,6 +12767,41 @@
       "color": "#2458d3",
       "articles": [
         {
+          "title": "Core Updates, Ranking Feedback, Google-Agent & WordPress – SEO Pulse via @sejournal, @MattGSouthern",
+          "url": "https://www.searchenginejournal.com/seo-pulse-core-updates-ranking-feedback-google-agent-wordpress/599171/",
+          "published_at": "2026-11-28T13:00:00+00:00",
+          "excerpt": "This week’s SEO Pulse covers Google’s core updates and ranking feedback, Google-Agent access, WordPress’s shrinking share, and Salesforce’s take on SEO. The post Core Updates, Ranking Feedback, Google-Agent & WordPress – SEO Pulse appeared first on Search Engine Journal .",
+          "fetched_at": "2026-11-28T13:20:54.623079+00:00"
+        },
+        {
+          "title": "Know What To Fix Before Scaling AI Agents For AEO In 2027 via @sejournal, @hethr_campbell",
+          "url": "https://www.searchenginejournal.com/know-what-to-fix-before-scaling-ai-agents-for-aeo-in-2027/598837/",
+          "published_at": "2026-11-27T22:41:34+00:00",
+          "excerpt": "Join us on December 2 to learn where enterprise AI agent programs stall and how to choose your AEO data, measurement, and investment priorities for 2027. The post Know What To Fix Before Scaling AI Agents For AEO In 2027 appeared first on Search Engine Journal .",
+          "fetched_at": "2026-11-28T13:20:54.623079+00:00"
+        },
+        {
+          "title": "Google Moves 404 Guidance To Search Central, Adds A 410 Crawl Note via @sejournal, @MattGSouthern",
+          "url": "https://www.searchenginejournal.com/google-404-guide-410-crawl-frequency/599287/",
+          "published_at": "2026-11-27T20:26:24+00:00",
+          "excerpt": "Google moved its 404 guidance into Search Central and now says 410s generally get crawled less often, while treating both codes the same for indexing. The post Google Moves 404 Guidance To Search Central, Adds A 410 Crawl Note appeared first on Search Engine Journal .",
+          "fetched_at": "2026-11-28T13:20:54.623079+00:00"
+        },
+        {
+          "title": "Google Says Promotion Mode Now Supports Shopping Campaigns via @sejournal, @MattGSouthern",
+          "url": "https://www.searchenginejournal.com/google-adds-shopping-campaigns-to-promotion-mode-eligibility/599279/",
+          "published_at": "2026-11-27T19:57:15+00:00",
+          "excerpt": "Standard Shopping campaigns can use Promotion Mode to lower Target ROAS for short sales, with an optional extra daily budget, an updated help page says. The post Google Says Promotion Mode Now Supports Shopping Campaigns appeared first on Search Engine Journal .",
+          "fetched_at": "2026-11-28T13:20:54.623079+00:00"
+        },
+        {
+          "title": "Paid Search Has An AI Blind Spot – IAB Blueprint Says A Claim Is Not Credit via @sejournal, @gregjarboe",
+          "url": "https://www.searchenginejournal.com/paid-search-has-an-ai-blind-spot-iab-blueprint-says-a-claim-is-not-credit/597307/",
+          "published_at": "2026-11-27T15:00:17+00:00",
+          "excerpt": "Paid search may be booking sales that AI assistants created. The IAB’s new blueprint sets evidence, with four steps to test it in Google Ads. The post Paid Search Has An AI Blind Spot – IAB Blueprint Says A Claim Is Not Credit appeared first on Search Engine Journal .",
+          "fetched_at": "2026-11-28T13:20:54.623079+00:00"
+        },
+        {
           "title": "B2B Podcasts Reach Buyers Search Can’t – Where Most Shows Go Wrong",
           "url": "https://www.searchenginejournal.com/b2b-podcast-growth-channel-search-cant-replace/596484/",
           "published_at": "2026-11-27T13:00:41+00:00",
@@ -12865,24 +12907,17 @@
           "fetched_at": "2026-11-24T15:01:54.585762+00:00"
         },
         {
-          "title": "Bing’s AI Cites Support Pages, PDFs & Staff Bios – 883,313 Citations Analyzed via @sejournal, @dodgejd",
+          "title": "Bing’s AI Cites Support Pages, PDFs & Staff Bios – 883,313 Citations Analyzed",
           "url": "https://www.searchenginejournal.com/what-bings-ai-actually-cites-883000-citations-analyzed/595708/",
           "published_at": "2026-11-24T13:00:08+00:00",
           "excerpt": "An analysis of 883,000 Bing AI citations shows overlooked PDFs, app pages, and support content earn citations and deserve a place in content audits. The post What Bing’s AI Actually Cites: 883,000 Citations Analyzed appeared first on Search Engine Journal .",
           "fetched_at": "2026-11-24T15:01:54.585762+00:00"
         },
         {
-          "title": "Google’s Expansion Of Personal Intelligence Will Change SEO via @sejournal, @martinibuster",
+          "title": "Google’s Expansion Of Personal Intelligence Will Change SEO",
           "url": "https://www.searchenginejournal.com/googles-expansion-of-personal-intelligence-will-change-seo/598724/",
-          "published_at": "2026-11-24T11:55:13+00:00",
+          "published_at": "2026-11-24T00:00:00+00:00",
           "excerpt": "Google's expanded Personal Intelligence represents a change in the relationship between Search and SEO. The post Google’s Expansion Of Personal Intelligence Will Change SEO appeared first on Search Engine Journal .",
-          "fetched_at": "2026-11-24T15:01:54.585762+00:00"
-        },
-        {
-          "title": "Report Flags Most Reddit Users Rating AEO Tools As Likely Promoters via @sejournal, @MattGSouthern",
-          "url": "https://www.searchenginejournal.com/check-whos-posting-before-you-trust-reddit-on-aeo-tools/598641/",
-          "published_at": "2026-11-23T22:52:42+00:00",
-          "excerpt": "An analysis of subreddits flagged most users weighing in on AEO tools as likely promoters. Among the rest, accuracy was the top feature complaint. The post Reddit’s AEO Tool Recommendations Have A Promoter Problem appeared first on Search Engine Journal .",
           "fetched_at": "2026-11-24T15:01:54.585762+00:00"
         },
         {
@@ -12926,6 +12961,13 @@
           "published_at": "2026-11-23T00:00:00+00:00",
           "excerpt": "Keep Black Friday ads running with final checks on budgets, purchase tracking, billing, and offers before the holiday rush. The post The Final Ad Checklist Before BFCM – What To Fix Now & What To Leave appeared first on Search Engine Journal .",
           "fetched_at": "2026-11-23T15:03:14.228626+00:00"
+        },
+        {
+          "title": "Report Flags Most Reddit Users Rating AEO Tools As Likely Promoters",
+          "url": "https://www.searchenginejournal.com/check-whos-posting-before-you-trust-reddit-on-aeo-tools/598641/",
+          "published_at": "2026-11-23T00:00:00+00:00",
+          "excerpt": "An analysis of subreddits flagged most users weighing in on AEO tools as likely promoters. Among the rest, accuracy was the top feature complaint. The post Reddit’s AEO Tool Recommendations Have A Promoter Problem appeared first on Search Engine Journal .",
+          "fetched_at": "2026-11-24T15:01:54.585762+00:00"
         },
         {
           "title": "Google’s Branded API Data, CDN Advice & Ask Maps Calls – SEO Pulse via @sejournal, @MattGSouthern",
@@ -17925,6 +17967,13 @@
       "color": "#8b5cf6",
       "articles": [
         {
+          "title": "16 best competitor analysis tools for 2027 (compared)",
+          "url": "https://www.semrush.com/blog/competitor-analysis-tools/",
+          "published_at": "2026-11-27T15:14:00+00:00",
+          "excerpt": "Compare 16 competitor analysis tools for SEO, AI visibility, social media, and more, with starting prices and free options.",
+          "fetched_at": "2026-11-28T13:21:00.058312+00:00"
+        },
+        {
           "title": "The marketing funnel: what it is and how to build one",
           "url": "https://www.semrush.com/blog/marketing-funnel/",
           "published_at": "2026-11-26T15:08:00+00:00",
@@ -17957,6 +18006,13 @@
           "url": "https://www.semrush.com/blog/user/carlos/",
           "published_at": "2026-11-25T00:00:00+00:00",
           "excerpt": "Keyword mapping is an SEO technique for assigning target terms to the corresponding pages on your site.",
+          "fetched_at": "2026-08-05T13:30:54.878209+05:30"
+        },
+        {
+          "title": "Alex Lindley",
+          "url": "https://www.semrush.com/blog/user/alex-lindley/",
+          "published_at": "2026-11-25T00:00:00+00:00",
+          "excerpt": "Competitive analysis is the process of analyzing competitors’ products, marketing, and AI visibility to improve your strategy.",
           "fetched_at": "2026-08-05T13:30:54.878209+05:30"
         },
         {
@@ -18051,13 +18107,6 @@
           "fetched_at": "2026-11-18T13:15:33.235296+00:00"
         },
         {
-          "title": "Cecilia Meis",
-          "url": "https://www.semrush.com/blog/user/cecilia-meis/",
-          "published_at": "2026-11-17T00:00:00+00:00",
-          "excerpt": "Content optimization makes your pages work for readers, search, and AI at once. Get 20 tactics to boost visibility and conversions.",
-          "fetched_at": "2026-08-05T13:30:54.878209+05:30"
-        },
-        {
           "title": "What is citation core? A guide to AI search visibility",
           "url": "https://www.semrush.com/blog/citation-core/",
           "published_at": "2026-11-16T12:38:00+00:00",
@@ -18095,7 +18144,7 @@
         {
           "title": "How to use Semrush with Google Search Console",
           "url": "https://www.semrush.com/blog/semrush-google-search-console/",
-          "published_at": "2026-11-11T11:40:00+00:00",
+          "published_at": "2026-11-11T00:00:00+00:00",
           "excerpt": "Learn how to use Semrush with Google Search Console: which tools connect, how to set each one up, and six ways to use your GSC data in Semrush.",
           "fetched_at": "2026-11-11T19:45:06.050234+00:00"
         },
@@ -18814,6 +18863,13 @@
           "fetched_at": "2026-07-23T12:40:10.406784+05:30"
         },
         {
+          "title": "Cecilia Meis",
+          "url": "https://www.semrush.com/blog/user/cecilia-meis/",
+          "published_at": "2026-07-22T00:00:00+00:00",
+          "excerpt": "Content optimization makes your pages work for readers, search, and AI at once. Get 20 tactics to boost visibility and conversions.",
+          "fetched_at": "2026-08-05T13:30:54.878209+05:30"
+        },
+        {
           "title": "The 9 Best Generative Engine Optimization (GEO) Tools of 2026",
           "url": "https://www.semrush.com/blog/best-generative-engine-optimization-tools/",
           "published_at": "2026-07-20T00:00:00+00:00",
@@ -19218,13 +19274,6 @@
           "published_at": "2026-05-21T00:00:00+00:00",
           "excerpt": "Competitive analysis is the process of analyzing competitors’ products, marketing, and AI visibility to improve your strategy.",
           "fetched_at": "2026-07-22T11:51:12.570259+05:30"
-        },
-        {
-          "title": "Alex Lindley",
-          "url": "https://www.semrush.com/blog/user/alex-lindley/",
-          "published_at": "2026-05-21T00:00:00+00:00",
-          "excerpt": "Competitive analysis is the process of analyzing competitors’ products, marketing, and AI visibility to improve your strategy.",
-          "fetched_at": "2026-08-05T13:30:54.878209+05:30"
         },
         {
           "title": "What is PPC? A starter guide to pay-per-click advertising",
