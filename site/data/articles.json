@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T15:52:48.401320+00:00",
+  "last_updated": "2026-12-01T22:55:16.803531+00:00",
   "run_status": "success",
   "sources": {
     "ahrefs": {
@@ -4506,6 +4506,111 @@
       "color": "#18a66a",
       "articles": [
         {
+          "title": "How to use AI for content strategy without hallucinations",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZN1ZwemlRNlBRS2FTNExsZmhVSnRjODk5MUIzTEJXay1EOVJvaVd6THNDcVBwbEJhbHJhQl8ydkU0MDlDN3I3c1dKWmZaeTJwOEt3bENjYkNNdFJIcnVQTzJmSFgzeUhRaE94czdPRk53VTFQX0VrYg?oc=5",
+          "published_at": "2026-12-01T19:16:16+00:00",
+          "excerpt": "How to use AI for content strategy without hallucinations Search Engine Land",
+          "fetched_at": "2026-12-01T22:54:56.749269+00:00"
+        },
+        {
+          "title": "Internal site search is your new landing page: An optimization playbook for AI referral traffic",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd3BtYTRTUlpseUNmNjBCQ2Iwb0J1bkJCUHFsbjRGaW9oV3hoM0phN0xlQnRZNlZsX09uQ3ZfV2JzYU1TQ0oycUJqVHFjaTZxMmtOdTBGYzhkWUhURlgxX2lBcUVvNElLNVpjb1pXZk9pQ2tMQXktUFpuSl82ODRxM0VMR0trVnM4cjZRR28xSVduRmtoY2JZU1NTVk9tRXpOWnE3bUxn?oc=5",
+          "published_at": "2026-12-01T18:23:24+00:00",
+          "excerpt": "Internal site search is your new landing page: An optimization playbook for AI referral traffic Search Engine Land",
+          "fetched_at": "2026-12-01T22:54:56.749269+00:00"
+        },
+        {
+          "title": "Google simplifies YouTube and Discover Feed ad requirements",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY1hLY3hmZTZacFdSWnZocks2YU1BYkpTWTdOU3ZSWC00aEczWlBVcVZFQkRHSEhoOFdVbTZrWUV0MjV5TXpLc1Utc3BYUVp3Q2tTanhKcTM1dGV2ek5ycXltaHRMTC00SXBvaVJDVk1PM005eV9uVC1BZEFXRnB2XzlUcmFVX2U5UnJocjk4VEpwbm16ZUhvWmpPbw?oc=5",
+          "published_at": "2026-12-01T17:57:38+00:00",
+          "excerpt": "Google simplifies YouTube and Discover Feed ad requirements Search Engine Land",
+          "fetched_at": "2026-12-01T22:54:56.749269+00:00"
+        },
+        {
+          "title": "Google clarifies agency verification requirements for Google Partners",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdnVhQk5Ta1BBd2dOb19ldkgxY1ppUFRTQVE5YU1YdnhTYms2OGNUREJZS1VUQ0Vfckg1V0NlTS16cnJmWEdvWm1TS2RKUHJsYTVTUTdmOGhZTjlBNXRVYUNvRFhQSHZPbmpqSEs2SWJEOXJCVWFKRGdkVUhFMExHMkZSZ1EzRDVFOWZpSUgwSjZDUmVFeUlYSFRkcEdTa3MxTnFYdXJzaVY?oc=5",
+          "published_at": "2026-12-01T16:37:03+00:00",
+          "excerpt": "Google clarifies agency verification requirements for Google Partners Search Engine Land",
+          "fetched_at": "2026-12-01T22:54:56.749269+00:00"
+        },
+        {
+          "title": "AI agents are expanding SEO’s role from discovery to purchase",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRVk1dWFkRW9QWGttd3FOaDdfZGZ6SVpoUGtxRVJySFgyQXNCNXJSSEw2Nm1OS0JZUnRSVUxmUkZFZ1FxVE5zTDdqb1Y0RTdkbHhrcUVObjl5LVJNOVN0LXBGcmsta2RRY2JKd2huOUdKbUh1WUFidktOWTFtREFPNEZlUW0xRVRrWDdoOS1CNWUtTEtxMlAzbzM3aXo?oc=5",
+          "published_at": "2026-12-01T15:00:00+00:00",
+          "excerpt": "AI agents are expanding SEO’s role from discovery to purchase Search Engine Land",
+          "fetched_at": "2026-12-01T22:54:56.749269+00:00"
+        },
+        {
+          "title": "How to write ads for AI Overviews",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3TWJsMmsxUWN6RlJHWmFzdW5XcWh2YmktTUh6S3JINXZxQldRV184anR4OVBYdnQ1YVN0TXZKSS1sTjlReDZCZlVuT1FvNEpwZm5KWkRLVTRsVlBfbEtnaThVUW1ZZ3dNSWc?oc=5",
+          "published_at": "2026-12-01T14:00:00+00:00",
+          "excerpt": "How to write ads for AI Overviews Search Engine Land",
+          "fetched_at": "2026-12-01T22:54:56.749269+00:00"
+        },
+        {
+          "title": "Google Search Console adds AI click data, query groups, impression share & more",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS3JYajdrckdIT0hmQU1zUl9yaUNkN3pWOUVKeGxhQlZkRzRvOURpTEZhZFF4ZzNHVzcwUkVqbUlLdm1sd0tqeDlVNVFzMlFadnhJTjhxQi0yOTB0RWIwVmNObm9Za2VLZkEweUV4UzJuQ2toQy1YWUY2YUVDYktzNW5LQ3hfb0I0eXF3SUZwNHJkZ0F1TG5Dd1hpdWxvVllQcWNQVVhsZ0RaSFVwYUc3Qg?oc=5",
+          "published_at": "2026-12-01T13:30:00+00:00",
+          "excerpt": "Google Search Console adds AI click data, query groups, impression share & more Search Engine Land",
+          "fetched_at": "2026-12-01T22:54:56.749269+00:00"
+        },
+        {
+          "title": "Google Search Profiles rolls out globally and gains insights analytics",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWnFhR1EwM0RYR3FoRXcxeWtXVDZyR2lCTGp4b29wdmNCYVE4eDk1ckgwc3Ytc0ZzenJLdzlXN2VjdkRSR1ZRUDlXSVhzUUgyTklheGZybXRCSzA1aVY5ZElTQTZWaTlMTkducV9HYWtuLXBGVGJWbmM4U0htVmlraE9KZ09adkMyZW0tUGd6ektZV012V2prS1o2ckVETEpiWk55a1RGVkNoZw?oc=5",
+          "published_at": "2026-12-01T13:30:00+00:00",
+          "excerpt": "Google Search Profiles rolls out globally and gains insights analytics Search Engine Land",
+          "fetched_at": "2026-12-01T22:54:56.749269+00:00"
+        },
+        {
+          "title": "Google Search & Discover Favorites replaces preferred sources and follow",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMWlVWjZmcG4zbHRveWJMRkNOTzVvZVJTbWRXVU16Y1J3RGVRbUdlalZyN19fSlMyZVJZbERxbmJabXBCQWZZdGtIU3NWcjFiblFBLUMyaG5aUXUyV2hxZFF1c1VrNjJFdEo5TjRzZG1aQUN0WDZkUUZFX3I0dXp1MHJqUFFSdEdwd2g0eW1POE83QWRoemV2UDRNcWlwZGpWTWxzYTJzWXVwZw?oc=5",
+          "published_at": "2026-12-01T13:30:00+00:00",
+          "excerpt": "Google Search & Discover Favorites replaces preferred sources and follow Search Engine Land",
+          "fetched_at": "2026-12-01T22:54:56.749269+00:00"
+        },
+        {
+          "title": "How to automate SEO without losing your brand’s voice",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14MVdscUtwVmR2Z09HdTI2amlsSXIzYVItUHcxbWZleTZyTmtydkxYNndydlhPOER2OFNVR3lFS25XUGVIMk5ObW9jQ1cxcjlmZWdySXduOURTZmZxT3o1czZ2ZVhXNHlVT3VvUw?oc=5",
+          "published_at": "2026-12-01T13:00:00+00:00",
+          "excerpt": "How to automate SEO without losing your brand’s voice Search Engine Land",
+          "fetched_at": "2026-12-01T22:54:56.749269+00:00"
+        },
+        {
+          "title": "Google Position 1 CTR fell 44% in 2026: Study",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1mZFNBcmc4ekZ4aU9MdlVMbVZSZDFBWHQxMngwT3hteDBtcmdTRjA2V1IxSEx4RDd1bjl2Vm4xR3VnX1JEc1NUczN6VWxmbEpJZUpqUFVZLURCdUJhWmpxTkxzTmhnTUExVG83Q0djaVlWN09yYWMzZ1NqbTR0QQ?oc=5",
+          "published_at": "2026-11-30T18:15:25+00:00",
+          "excerpt": "Google Position 1 CTR fell 44% in 2026: Study Search Engine Land",
+          "fetched_at": "2026-12-01T22:54:56.749269+00:00"
+        },
+        {
+          "title": "Google Ads introduces $5 daily minimum for Demand Gen campaigns",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaHRBMTR0ZTdSbEl3dEoyT3htN21qMFplbTk1eXlsdFlGaEVIdXlQMi1RTm9KczlLaDBmcGtwZ2Z5Ujl1dDJZQnZzVzd2RExjS1JjQW10S1RGR1EyQmtUeXJONTNDYjB3Sk9jQUhCblRzbzk1Q3dsd2o5ZDhCMFU5M3dkVjlVRkNyMUduQW1KZkNJSlVPNi1NWGhpNmg5dVU?oc=5",
+          "published_at": "2026-11-30T17:51:34+00:00",
+          "excerpt": "Google Ads introduces $5 daily minimum for Demand Gen campaigns Search Engine Land",
+          "fetched_at": "2026-12-01T22:54:56.749269+00:00"
+        },
+        {
+          "title": "Google Search Console sends out a survey about AI search features",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYVJnU1lYSHZ4WjVqazlmVkZQYzF3d2lIbmxpb1Q4cm1SQkVYNGwweEczOE5Qa1JoXy1rVGJyTjVuem90cTA3Z09VR1NKSHRMenFVai03dVB2clpVcVU2UFRpV184T3BiazZqVkg5U1g1VTEycW1RY1l2SUczSk5Db2laSURCMk5yay1Wb0hsUFp5Q3hjalRkXzhJRkFKQnl0MzhF?oc=5",
+          "published_at": "2026-11-30T16:58:42+00:00",
+          "excerpt": "Google Search Console sends out a survey about AI search features Search Engine Land",
+          "fetched_at": "2026-12-01T22:54:56.749269+00:00"
+        },
+        {
+          "title": "Google Search Console AI performance report to get click data",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRExfX2hMSkhONFprSWxCaURGQXBUd0hZYUxhWmdFbUhrbW81bFpGTkZNOGkzSmZfRE9CeVM5OGU3QzhFUm1fTFN1R3RaVDM3Nk5JZ0stSXROSXRHTktqZGFVRTRaTzEwUmNRb2FxNldhWE1zWXpRU2VQYmxMNjNLM1ZMVnRrdFVqdW5KMURvVnNCektQcmdGRmU0Smhsdw?oc=5",
+          "published_at": "2026-11-30T16:49:34+00:00",
+          "excerpt": "Google Search Console AI performance report to get click data Search Engine Land",
+          "fetched_at": "2026-12-01T22:54:56.749269+00:00"
+        },
+        {
+          "title": "AI search traffic by industry: How does your site compare?",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1RZDBMVDgtaDNUdG5fcF9ja19tOXFqN0k4U2pHMk1wUkJFcFFRZVItLTZfMjJSN0UySDNJVS1yV3N1bGJCOTNaSl91VU1KYlRtTVVKVUx1X2tYaW85c0dyT3FfN3dZV2dXaUYzNXJJTzRnVHc?oc=5",
+          "published_at": "2026-11-30T16:00:00+00:00",
+          "excerpt": "AI search traffic by industry: How does your site compare? Search Engine Land",
+          "fetched_at": "2026-12-01T22:54:56.749269+00:00"
+        },
+        {
           "title": "Where Google Maps gets lost — and AI search does better",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNGRRLXBZdWt5S1lLdTM4R2ZwRDR2TlNJMmtwZWp6S2VZZUwwTFY1RnB6aGk2UWFFLW1MMlJpOXhUdWxnU1A3UmtnRHRfanBGNXJXLU91VmJDUjR6NElPTEczMjV5VHMzOFRZMzh5OWhMVU10RlEwUUlSWW93WXBxbU9lV3owbVRPVXVqb09HQlozOGM?oc=5",
           "published_at": "2026-11-30T15:00:00+00:00",
@@ -4513,7 +4618,7 @@
           "fetched_at": "2026-11-30T15:52:24.712482+00:00"
         },
         {
-          "title": "Report: Google to revamp Search into personal knowledge agent in 2027",
+          "title": "Google Search to become personal knowledge agent in 2027: Report",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdjRKa2tZZUZVcnA3cXh4cGJjWkVDZ3J2dnBmNXI3dnptLU5mYUh4dmsxd0RNMlZMOUtESnZOeDZkU2sxM0lZWjBHRHBlVEtDZmNpRVItLTRNSUpfWWh5dzZnZF9JV0x2UGlRY1RpXzNCTzhUQVRwSXVaYUUzQ0Y0S19wWkZJaW53SVZwSmJlbUd0akx6TWRCMGwzMzlmVzUtS1pET2JzOA?oc=5",
           "published_at": "2026-11-30T14:33:13+00:00",
           "excerpt": "Report: Google to revamp Search into personal knowledge agent in 2027 Search Engine Land",
@@ -5752,13 +5857,6 @@
           "fetched_at": "2026-11-04T12:20:11.364515+00:00"
         },
         {
-          "title": "Beyond demand capture: Why performance marketers need brand marketing",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5bjlHaWQ2X2U2bU84ZVlqbmVQLTRPalFzaXFoc0JVdjN4SURGSGFsQzZoc0tPZkE1NXktZGhyUndVVHhobl83QVRodWNDSVZZM1U2bGQ1ZTBDdmZEMkNQcWNibEF6OURodW9vRDNMWnRyZnVRS2ZLOUFJQTZVdw?oc=5",
-          "published_at": "2026-11-02T16:00:00+00:00",
-          "excerpt": "Beyond demand capture: Why performance marketers need brand marketing Search Engine Land",
-          "fetched_at": "2026-11-03T12:07:49.161338+00:00"
-        },
-        {
           "title": "Every AI follow-up question is another SEO opportunity",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wU1VqMG91U0NhZmJmNmEyZXUxX1dXYnFNN3NfZThYdmk2RlFneC1UcXdNdjl2eHZMYzFULTRwMFhOYUtDSWN3djlPbjFkbnlaVkRrQTBkZ1ZQcU5RWkMtYWhMZGI1ZVdxYzY5MnR1Q0l6eWg0M3RiX0wyZDZDdw?oc=5",
           "published_at": "2026-11-02T08:00:00+00:00",
@@ -5770,6 +5868,13 @@
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMGl6M05WQkZHU1hJb0I1bDg2UXROeXNWZXhQbXRzazhyR21uVkZ1Nng2UWZtNERWWW9MVmpsVWtlN2ZldG5PdnBteHpzd1V5ZTNBRGtqUXFiOEZEUE02LXlIYkZJSGZwVzBhVm9LQXhQMFY1eVE5V0JaZ1VjN3AwQUk1Q1k3bFFoNjVpOVlwc1VmdHVZU09MR2hOZkw2dW42NDV4cDRxZw?oc=5",
           "published_at": "2026-11-02T08:00:00+00:00",
           "excerpt": "ChatGPT ads generate 64% less revenue per visit than Google Search: Study Search Engine Land",
+          "fetched_at": "2026-11-03T12:07:49.161338+00:00"
+        },
+        {
+          "title": "Beyond demand capture: Why performance marketers need brand marketing",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5bjlHaWQ2X2U2bU84ZVlqbmVQLTRPalFzaXFoc0JVdjN4SURGSGFsQzZoc0tPZkE1NXktZGhyUndVVHhobl83QVRodWNDSVZZM1U2bGQ1ZTBDdmZEMkNQcWNibEF6OURodW9vRDNMWnRyZnVRS2ZLOUFJQTZVdw?oc=5",
+          "published_at": "2026-11-02T08:00:00+00:00",
+          "excerpt": "Beyond demand capture: Why performance marketers need brand marketing Search Engine Land",
           "fetched_at": "2026-11-03T12:07:49.161338+00:00"
         },
         {
@@ -12668,6 +12773,13 @@
           "fetched_at": "2026-09-07T09:30:34.955138+00:00"
         },
         {
+          "title": "About Internet Marketing Ninjas",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DdzhPekJza2RQZWhZNzlJWnhXRHZINjBlTTBQbHJwdUZtaF9BU3Z3TUw5ZHlfRWlyRmpQRW4tendfbEwzbXMxZmZlMnlyVkUyUmR3aUZMMlI1c2RheVZtRElBSFl1NHFrTHlQSDl3?oc=5",
+          "published_at": "2021-11-30T12:02:37+00:00",
+          "excerpt": "About Internet Marketing Ninjas Search Engine Land",
+          "fetched_at": "2026-12-01T22:54:56.749269+00:00"
+        },
+        {
           "title": "Intelligence Reports",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NVk1fWktTUWRGbnlaU3VyaWgxb1JPcUFSUHg5WExoRDItVXkzME5aUlMzdFBjT0FBbndIWVhLQXBEdXc1Mkc5NUEzb1NUeWNUby1uU2tJYURGemhuaEE?oc=5",
           "published_at": "2021-08-11T16:28:34+00:00",
@@ -12802,14 +12914,105 @@
       "color": "#2458d3",
       "articles": [
         {
-          "title": "How To Build The Context Layer That Makes AI Content Non-Commodity",
+          "title": "Google AI CTR Was Less Than Half Of Web CTR In 10-Site Check via @sejournal, @MattGSouthern",
+          "url": "https://www.searchenginejournal.com/google-ai-ctr-vs-web-search-10-site-check/599708/",
+          "published_at": "2026-12-01T21:12:15+00:00",
+          "excerpt": "An early 10-site check put the combined click-through rate from AI Overviews and AI Mode well below web search. The post Google AI CTR Was Less Than Half Of Web CTR In 10-Site Check appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-01T22:55:06.294958+00:00"
+        },
+        {
+          "title": "Complete Crawler List For AI User-Agents (Nov 2026) via @sejournal, @vahandev",
+          "url": "https://www.searchenginejournal.com/complete-crawler-list-for-ai-user-agents-nov-2026/588766/",
+          "published_at": "2026-12-01T20:00:22+00:00",
+          "excerpt": "Control AI visibility and server strain with a log-validated index of bots, complete with user-agent strings, official IP ranges, crawl rates, and allowlist/block best practices. The post Complete Crawler List For AI User-Agents (Nov 2026) appeared first on Search Engine Journal…",
+          "fetched_at": "2026-12-01T22:55:06.294958+00:00"
+        },
+        {
+          "title": "Digital PR Is Not Link Building – 6 Habits To Drop",
+          "url": "https://www.searchenginejournal.com/digital-pr-is-not-link-building-6-habits-to-drop/596210/",
+          "published_at": "2026-12-01T18:00:32+00:00",
+          "excerpt": "Earn stronger digital PR coverage by replacing link-building habits with relevant pitches, timely stories, and goals that go beyond backlink counts. The post Digital PR Is Not Link Building – 6 Habits To Drop appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-01T22:55:06.294958+00:00"
+        },
+        {
+          "title": "Be Careful What You Prompt For: The Risks Of AI-Driven SEO via @sejournal, @cshel",
+          "url": "https://www.searchenginejournal.com/be-careful-what-you-prompt-for-the-risks-of-ai-driven-seo/597885/",
+          "published_at": "2026-12-01T15:00:58+00:00",
+          "excerpt": "AI agents can optimize your website, but without clear business objectives, they may perfectly \"optimize\" while delivering results that do nothing for your business. The post Be Careful What You Prompt For: The Risks Of AI-Driven SEO appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-01T22:55:06.294958+00:00"
+        },
+        {
+          "title": "Google Merges Preferred Sources & Discover Follows Into Favorites via @sejournal, @MattGSouthern",
+          "url": "https://www.searchenginejournal.com/google-merges-preferred-sources-discover-follows-favorites/599557/",
+          "published_at": "2026-12-01T13:45:25+00:00",
+          "excerpt": "Preferred Sources and Discover follows are becoming Favorites, one feature that will apply across Top Stories, AI features and Discover. Search profiles expand. The post Google Merges Preferred Sources & Discover Follows Into Favorites appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-01T22:55:06.294958+00:00"
+        },
+        {
+          "title": "Google Search Console Now Shows Clicks From AI Overviews & AI Mode via @sejournal, @MattGSouthern",
+          "url": "https://www.searchenginejournal.com/google-search-console-ai-overviews-ai-mode-clicks/599547/",
+          "published_at": "2026-12-01T13:30:18+00:00",
+          "excerpt": "Search Console breaks out clicks and click-through rate from AI Overviews and AI Mode, with AI query groups and an AI impression share figure coming. The post Google Search Console Now Shows Clicks From AI Overviews & AI Mode appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-01T22:55:06.294958+00:00"
+        },
+        {
+          "title": "Conductor’s AJ Kieffer On The Cost Of Getting AI Adoption Wrong via @sejournal, @hethr_campbell",
+          "url": "https://www.searchenginejournal.com/conductors-aj-kieffer-on-the-cost-of-getting-ai-adoption-wrong/599011/",
+          "published_at": "2026-12-01T13:00:23+00:00",
+          "excerpt": "Conductor’s AJ Kieffer explains on SEJ Podcast why frontline managers should set automation requirements and what he asks AI vendors before buying. The post Conductor’s AJ Kieffer On The Cost Of Getting AI Adoption Wrong appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-01T22:55:06.294958+00:00"
+        },
+        {
+          "title": "Local SEO In 2027: Which KPIs Should Guide Your Strategy? [Webinar] via @sejournal, @hethr_campbell",
+          "url": "https://www.searchenginejournal.com/local-seo-in-2027-which-kpis-should-guide-your-strategy/599515/",
+          "published_at": "2026-12-01T08:45:01+00:00",
+          "excerpt": "Learn how AI discovery changes local SEO priorities and which visibility KPIs to track beyond rankings. Join Alchemer on December 15 at 2 PM ET. The post Local SEO In 2027: Which KPIs Should Guide Your Strategy? [Webinar] appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-01T22:55:06.294958+00:00"
+        },
+        {
+          "title": "Negative Search Result Removal: DIY, Lawyer, Or Reputation Firm? via @sejournal, @EraseDotCom",
+          "url": "https://www.searchenginejournal.com/remove-negative-search-results-erase-spa/594582/",
+          "published_at": "2026-12-01T06:00:14+00:00",
+          "excerpt": "A client just sent you a link they want gone. Here's when to handle it yourself, when to call a lawyer, and more. The post Negative Search Result Removal: DIY, Lawyer, Or Reputation Firm? appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-01T22:55:06.294958+00:00"
+        },
+        {
+          "title": "Google’s 10-Q Says CPCs Rose 4% – One Advertiser Says Costs Tripled via @sejournal, @gregjarboe",
+          "url": "https://www.searchenginejournal.com/googles-10-q-says-cpcs-rose-4-one-advertiser-says-costs-tripled/598148/",
+          "published_at": "2026-11-30T20:00:19+00:00",
+          "excerpt": "Check whether higher click prices or slipping ad positions are driving up your Google Ads costs before you move your budget. The post Google’s 10-Q Says CPCs Rose 4% – One Advertiser Says Costs Tripled appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-01T22:55:06.294958+00:00"
+        },
+        {
+          "title": "Google Wants Discover To Cover Topics No One Has Written About via @sejournal, @MattGSouthern",
+          "url": "https://www.searchenginejournal.com/google-ai-discover-roadmap/599487/",
+          "published_at": "2026-11-30T18:57:17+00:00",
+          "excerpt": "An internal Google Search roadmap describes an AI-driven Discover feed that could catch people up on events even when no one has written about them. The post Google Wants Discover To Cover Topics No One Has Written About appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-01T22:55:06.294958+00:00"
+        },
+        {
+          "title": "Google To Turn On PMax Image Extraction By Default Starting Dec. 4 via @sejournal, @MattGSouthern",
+          "url": "https://www.searchenginejournal.com/google-pmax-image-extraction-default/599475/",
+          "published_at": "2026-11-30T17:30:50+00:00",
+          "excerpt": "Google will turn on landing page image extraction by default for new Performance Max campaigns, even when the account-level Dynamic images setting is off. The post Google To Turn On PMax Image Extraction By Default Starting Dec. 4 appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-01T22:55:06.294958+00:00"
+        },
+        {
+          "title": "SEO Tests That Look Neutral On Traffic Can Still Move AI Impressions via @sejournal, @MattGSouthern",
+          "url": "https://www.searchenginejournal.com/google-ai-impressions-no-clear-traffic-change-searchpilot/599461/",
+          "published_at": "2026-11-30T16:48:02+00:00",
+          "excerpt": "SearchPilot found that Google AI impressions moved in 10 page tests where organic traffic showed no clear change. The post SEO Tests That Look Neutral On Traffic Can Still Move AI Impressions appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-01T22:55:06.294958+00:00"
+        },
+        {
+          "title": "AI Content Needs A Context Layer – 7 Assets Competitors Can’t Copy",
           "url": "https://www.searchenginejournal.com/how-to-build-the-context-layer-that-makes-ai-content-non-commodity/595011/",
           "published_at": "2026-11-30T15:00:51+00:00",
           "excerpt": "Build an AI content workflow that turns expert insights, client results, and brand positions into articles competitors can't replicate. The post How To Build The Context Layer That Makes AI Content Non-Commodity appeared first on Search Engine Journal .",
           "fetched_at": "2026-11-30T15:52:37.645257+00:00"
         },
         {
-          "title": "AI Shopping Agents Are Starting To Buy: What Websites Need For 2027",
+          "title": "AI Shopping Agents Are Starting To Buy – 7 Website Fixes For 2027",
           "url": "https://www.searchenginejournal.com/ai-shopping-agents-are-starting-to-buy-what-websites-need/598647/",
           "published_at": "2026-11-30T13:00:48+00:00",
           "excerpt": "AI shopping agents research, compare and shortlist products, and are starting to buy. Seven steps prepare your website for agent traffic and purchases in 2027. The post AI Shopping Agents Are Starting To Buy: What Websites Need For 2027 appeared first on Search Engine Journal .",
@@ -12851,20 +13054,6 @@
           "fetched_at": "2026-11-28T13:20:54.623079+00:00"
         },
         {
-          "title": "Paid Search Has An AI Blind Spot – IAB Blueprint Says A Claim Is Not Credit via @sejournal, @gregjarboe",
-          "url": "https://www.searchenginejournal.com/paid-search-has-an-ai-blind-spot-iab-blueprint-says-a-claim-is-not-credit/597307/",
-          "published_at": "2026-11-27T15:00:17+00:00",
-          "excerpt": "Paid search may be booking sales that AI assistants created. The IAB’s new blueprint sets evidence, with four steps to test it in Google Ads. The post Paid Search Has An AI Blind Spot – IAB Blueprint Says A Claim Is Not Credit appeared first on Search Engine Journal .",
-          "fetched_at": "2026-11-28T13:20:54.623079+00:00"
-        },
-        {
-          "title": "Why Podcasts Are The B2B Growth Channel Search Can’t Replace",
-          "url": "https://www.searchenginejournal.com/b2b-podcast-growth-channel-search-cant-replace/596484/",
-          "published_at": "2026-11-27T13:00:41+00:00",
-          "excerpt": "HubSpot's revenue grew as its blog traffic fell 80%. Here's how B2B podcasts help buyers notice, hear, trust, and name you, and where shows fail. The post B2B Podcasts Reach Buyers Search Can’t – Where Most Shows Go Wrong appeared first on Search Engine Journal .",
-          "fetched_at": "2026-11-27T14:03:45.539424+00:00"
-        },
-        {
           "title": "9 AI Workflows That Turn Marketing Data Into Content AI Cites via @sejournal, @hethr_campbell",
           "url": "https://www.searchenginejournal.com/9-ai-workflows-that-turn-marketing-data-into-content-ai-cites-recap/598061/",
           "published_at": "2026-11-27T08:45:12+00:00",
@@ -12872,32 +13061,32 @@
           "fetched_at": "2026-11-27T14:03:45.539424+00:00"
         },
         {
-          "title": "The Missing Step In Prompt Tracking Was Written Down In 1995 via @sejournal, @DuaneForrester",
-          "url": "https://www.searchenginejournal.com/the-missing-step-in-prompt-tracking-was-written-down-in-1995/598461/",
-          "published_at": "2026-11-26T15:00:36+00:00",
-          "excerpt": "Competency questions, a 30-year-old knowledge engineering method, define which questions matter and what a correct answer is. The post The Missing Step In Prompt Tracking Was Written Down In 1995 appeared first on Search Engine Journal .",
+          "title": "Why Podcasts Are The B2B Growth Channel Search Can’t Replace",
+          "url": "https://www.searchenginejournal.com/b2b-podcast-growth-channel-search-cant-replace/596484/",
+          "published_at": "2026-11-27T00:00:00+00:00",
+          "excerpt": "HubSpot's revenue grew as its blog traffic fell 80%. Here's how B2B podcasts help buyers notice, hear, trust, and name you, and where shows fail. The post B2B Podcasts Reach Buyers Search Can’t – Where Most Shows Go Wrong appeared first on Search Engine Journal .",
           "fetched_at": "2026-11-27T14:03:45.539424+00:00"
         },
         {
-          "title": "What SEOs Can Be Thankful For: 8 Wins To Celebrate In 2026 via @sejournal, @MattGSouthern",
+          "title": "Paid Search Has An AI Blind Spot – IAB Blueprint Says A Claim Is Not Credit",
+          "url": "https://www.searchenginejournal.com/paid-search-has-an-ai-blind-spot-iab-blueprint-says-a-claim-is-not-credit/597307/",
+          "published_at": "2026-11-27T00:00:00+00:00",
+          "excerpt": "Paid search may be booking sales that AI assistants created. The IAB’s new blueprint sets evidence, with four steps to test it in Google Ads. The post Paid Search Has An AI Blind Spot – IAB Blueprint Says A Claim Is Not Credit appeared first on Search Engine Journal .",
+          "fetched_at": "2026-11-28T13:20:54.623079+00:00"
+        },
+        {
+          "title": "What SEOs Can Be Thankful For: 8 Wins To Celebrate In 2026",
           "url": "https://www.searchenginejournal.com/what-seos-can-be-thankful-for-2026/598921/",
-          "published_at": "2026-11-26T13:00:22+00:00",
+          "published_at": "2026-11-26T00:00:00+00:00",
           "excerpt": "A Thanksgiving roundup of eight search changes from this year worth a thank-you, from AI visibility data and social reports to a back button policy. The post What SEOs Can Be Thankful For: 8 Wins To Celebrate In 2026 appeared first on Search Engine Journal .",
           "fetched_at": "2026-11-26T14:05:44.825985+00:00"
         },
         {
-          "title": "OpenAI Has No Plans For Prompt-Level ChatGPT Ads Reports via @sejournal, @MattGSouthern",
-          "url": "https://www.searchenginejournal.com/openai-isnt-planning-prompt-level-reports-for-chatgpt-ads/599126/",
-          "published_at": "2026-11-26T04:15:54+00:00",
-          "excerpt": "OpenAI says ChatGPT advertisers can see aggregate results but won’t get reports showing the prompts or intent behind their ads. The post OpenAI Isn’t Planning Prompt-Level Reports For ChatGPT Ads appeared first on Search Engine Journal .",
-          "fetched_at": "2026-11-26T14:05:44.825985+00:00"
-        },
-        {
-          "title": "Google Documents Pageburst, An Ads Renderer That Ignores Robots.txt via @sejournal, @MattGSouthern",
-          "url": "https://www.searchenginejournal.com/google-adds-pageburst-11-other-existing-bots-to-its-crawler-docs/599120/",
-          "published_at": "2026-11-26T03:22:22+00:00",
-          "excerpt": "Google's crawler docs now list pageburst, which renders pages for Google Ads and ignores robots.txt, plus more existing user agents to check in server logs. The post Google Adds Pageburst & 11 Other Existing Bots To Its Crawler Docs appeared first on Search Engine Journal .",
-          "fetched_at": "2026-11-26T14:05:44.825985+00:00"
+          "title": "The Missing Step In Prompt Tracking Was Written Down In 1995",
+          "url": "https://www.searchenginejournal.com/the-missing-step-in-prompt-tracking-was-written-down-in-1995/598461/",
+          "published_at": "2026-11-26T00:00:00+00:00",
+          "excerpt": "Competency questions, a 30-year-old knowledge engineering method, define which questions matter and what a correct answer is. The post The Missing Step In Prompt Tracking Was Written Down In 1995 appeared first on Search Engine Journal .",
+          "fetched_at": "2026-11-27T14:03:45.539424+00:00"
         },
         {
           "title": "AI Shopping Agents Bought A Fake Deal 37% Of The Time – Claude Opus Never Did via @sejournal, @slobodanmanic",
@@ -12926,6 +13115,20 @@
           "published_at": "2026-11-25T13:00:23+00:00",
           "excerpt": "GEO visibility can hide gaps that keep buyers from shortlisting your brand. Decision Coverage shifts measurement toward buyer requirements and supporting evidence. The post Is GEO Visibility Delivering Business Value, Or Are We Measuring The Wrong Outcome? appeared first on Sear…",
           "fetched_at": "2026-11-25T14:41:53.276250+00:00"
+        },
+        {
+          "title": "OpenAI Has No Plans For Prompt-Level ChatGPT Ads Reports",
+          "url": "https://www.searchenginejournal.com/openai-isnt-planning-prompt-level-reports-for-chatgpt-ads/599126/",
+          "published_at": "2026-11-25T00:00:00+00:00",
+          "excerpt": "OpenAI says ChatGPT advertisers can see aggregate results but won’t get reports showing the prompts or intent behind their ads. The post OpenAI Isn’t Planning Prompt-Level Reports For ChatGPT Ads appeared first on Search Engine Journal .",
+          "fetched_at": "2026-11-26T14:05:44.825985+00:00"
+        },
+        {
+          "title": "Google Documents Pageburst, An Ads Renderer That Ignores Robots.txt",
+          "url": "https://www.searchenginejournal.com/google-adds-pageburst-11-other-existing-bots-to-its-crawler-docs/599120/",
+          "published_at": "2026-11-25T00:00:00+00:00",
+          "excerpt": "Google's crawler docs now list pageburst, which renders pages for Google Ads and ignores robots.txt, plus more existing user agents to check in server logs. The post Google Adds Pageburst & 11 Other Existing Bots To Its Crawler Docs appeared first on Search Engine Journal .",
+          "fetched_at": "2026-11-26T14:05:44.825985+00:00"
         },
         {
           "title": "Google Explains How To Send Feedback On A Core Update via @sejournal, @MattGSouthern",
@@ -18023,6 +18226,27 @@
       "color": "#8b5cf6",
       "articles": [
         {
+          "title": "Can search engines detect AI content? (And do they care?)",
+          "url": "https://www.semrush.com/blog/can-search-engines-detect-ai-content/",
+          "published_at": "2026-12-01T11:20:00+00:00",
+          "excerpt": "Can search engines detect AI content? Pages that read as AI-written held just 10% of No. 1 spots in our study.",
+          "fetched_at": "2026-12-01T22:55:10.170519+00:00"
+        },
+        {
+          "title": "ChatGPT ads: How to run them and control your costs",
+          "url": "https://www.semrush.com/blog/run-ads-on-chatgpt/",
+          "published_at": "2026-12-01T11:07:00+00:00",
+          "excerpt": "Learn how to run ChatGPT ads. Set up Ads Manager, launch your first campaign, control costs, and measure results against paid search.",
+          "fetched_at": "2026-12-01T22:55:10.170519+00:00"
+        },
+        {
+          "title": "What is content engineering? A step-by-step guide",
+          "url": "https://www.semrush.com/blog/content-engineering/",
+          "published_at": "2026-12-01T10:51:00+00:00",
+          "excerpt": "Content engineering is building repeatable systems for content production. Build yours with Claude Code.",
+          "fetched_at": "2026-12-01T22:55:10.170519+00:00"
+        },
+        {
           "title": "Reddit strategy for AI visibility: What's changed for 2027?",
           "url": "https://www.semrush.com/blog/reddit-strategy-for-ai-visibility/",
           "published_at": "2026-11-30T10:55:00+00:00",
@@ -18044,18 +18268,32 @@
           "fetched_at": "2026-11-30T15:52:41.713787+00:00"
         },
         {
+          "title": "Carlos Silva",
+          "url": "https://www.semrush.com/blog/user/carlos/",
+          "published_at": "2026-11-30T00:00:00+00:00",
+          "excerpt": "Keyword mapping is an SEO technique for assigning target terms to the corresponding pages on your site.",
+          "fetched_at": "2026-08-05T13:30:54.878209+05:30"
+        },
+        {
+          "title": "Alex Lindley",
+          "url": "https://www.semrush.com/blog/user/alex-lindley/",
+          "published_at": "2026-11-30T00:00:00+00:00",
+          "excerpt": "Competitive analysis is the process of analyzing competitors’ products, marketing, and AI visibility to improve your strategy.",
+          "fetched_at": "2026-08-05T13:30:54.878209+05:30"
+        },
+        {
+          "title": "Vlado Pavlik",
+          "url": "https://www.semrush.com/blog/user/vlado-pavlik/",
+          "published_at": "2026-11-30T00:00:00+00:00",
+          "excerpt": "SEO is how you earn visibility in search results and AI answers. Learn how to start in this guide.",
+          "fetched_at": "2026-08-05T13:30:54.878209+05:30"
+        },
+        {
           "title": "16 best competitor analysis tools for 2027 (compared)",
           "url": "https://www.semrush.com/blog/competitor-analysis-tools/",
           "published_at": "2026-11-27T15:14:00+00:00",
           "excerpt": "Compare 16 competitor analysis tools for SEO, AI visibility, social media, and more, with starting prices and free options.",
           "fetched_at": "2026-11-28T13:21:00.058312+00:00"
-        },
-        {
-          "title": "Carlos Silva",
-          "url": "https://www.semrush.com/blog/user/carlos/",
-          "published_at": "2026-11-27T00:00:00+00:00",
-          "excerpt": "Keyword mapping is an SEO technique for assigning target terms to the corresponding pages on your site.",
-          "fetched_at": "2026-08-05T13:30:54.878209+05:30"
         },
         {
           "title": "The marketing funnel: what it is and how to build one",
@@ -18084,13 +18322,6 @@
           "published_at": "2026-11-25T12:07:00+00:00",
           "excerpt": "Learn 10 ways to use Semrush historical data to diagnose traffic drops, track keyword ranking history, spot seasonality, and research AI visibility.",
           "fetched_at": "2026-11-25T14:41:58.564792+00:00"
-        },
-        {
-          "title": "Alex Lindley",
-          "url": "https://www.semrush.com/blog/user/alex-lindley/",
-          "published_at": "2026-11-25T00:00:00+00:00",
-          "excerpt": "Competitive analysis is the process of analyzing competitors’ products, marketing, and AI visibility to improve your strategy.",
-          "fetched_at": "2026-08-05T13:30:54.878209+05:30"
         },
         {
           "title": "AI citation decay: how to tell when a drop needs action",
@@ -18165,21 +18396,21 @@
         {
           "title": "Google November 2026 core update: What marketers should know",
           "url": "https://www.semrush.com/blog/google-core-update-november-2026/",
-          "published_at": "2026-11-17T12:48:00+00:00",
+          "published_at": "2026-11-17T00:00:00+00:00",
           "excerpt": "Google‘s November 2026 core update could run into Black Friday week, so track your rankings now and hold off on big site changes.",
           "fetched_at": "2026-11-18T13:15:33.235296+00:00"
         },
         {
           "title": "How to use AI for content creation (step-by-step workflow)",
           "url": "https://www.semrush.com/blog/how-to-use-ai-for-content-creation/",
-          "published_at": "2026-11-17T12:38:00+00:00",
+          "published_at": "2026-11-17T00:00:00+00:00",
           "excerpt": "How to use AI for content creation, based on the Semrush blog team‘s own process. Includes the research skill we use, ready to copy into Claude.",
           "fetched_at": "2026-11-18T13:15:33.235296+00:00"
         },
         {
           "title": "What is citation core? A guide to AI search visibility",
           "url": "https://www.semrush.com/blog/citation-core/",
-          "published_at": "2026-11-16T12:38:00+00:00",
+          "published_at": "2026-11-16T00:00:00+00:00",
           "excerpt": "Citation core is the small group of sites AI platforms repeatedly cite. Learn how to find these sites.",
           "fetched_at": "2026-11-17T13:41:07.515686+00:00"
         },
@@ -19064,13 +19295,6 @@
           "published_at": "2026-07-01T00:00:00+00:00",
           "excerpt": "A strong PPC strategy comes down to 8 decisions you make before launch. Learn how to get each one right.",
           "fetched_at": "2026-07-22T12:30:58.295142+05:30"
-        },
-        {
-          "title": "Vlado Pavlik",
-          "url": "https://www.semrush.com/blog/user/vlado-pavlik/",
-          "published_at": "2026-07-01T00:00:00+00:00",
-          "excerpt": "SEO is how you earn visibility in search results and AI answers. Learn how to start in this guide.",
-          "fetched_at": "2026-08-05T13:30:54.878209+05:30"
         },
         {
           "title": "Google completes its June 2026 spam update rollout",
@@ -20054,6 +20278,13 @@
       "color": "#178bd4",
       "articles": [
         {
+          "title": "What share of leads comes from AI search in 2026? A study of 1 billion website visits",
+          "url": "https://www.webfx.com/blog/ai/ai-search-lead-statistics/",
+          "published_at": "2026-11-29T17:46:53+00:00",
+          "excerpt": "The post What share of leads comes from AI search in 2026? A study of 1 billion website visits appeared first on WebFX .",
+          "fetched_at": "2026-12-01T22:55:12.206341+00:00"
+        },
+        {
           "title": "Social Media SEO: The 2026 Guide To Boosting Rankings and Discoverability",
           "url": "https://www.webfx.com/blog/social-media/social-seo/",
           "published_at": "2026-11-25T14:48:57+00:00",
@@ -20978,6 +21209,13 @@
       "color": "#34a853",
       "articles": [
         {
+          "title": "Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips",
+          "url": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/",
+          "published_at": "2026-11-30T00:00:00+00:00",
+          "excerpt": "This blog post details how to benchmark and scale large Mixture-of-Experts (MoE) models like DeepSeek-V3 up to 8,192 Ironwood chips using MaxText and JAX. It highlights developer strategies such as combining heavy Fully Sharded Data Parallelism (FSDP) with Expert Parallelism (EP…",
+          "fetched_at": "2026-12-01T22:55:15.978883+00:00"
+        },
+        {
           "title": "From Files to Cited Answers in One API Call: Managed Ingestion and SearchDocuments in Agent Retrieval",
           "url": "https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/",
           "published_at": "2026-11-24T00:00:00+00:00",
@@ -21696,6 +21934,83 @@
       ],
       "color": "#ea4335",
       "articles": [
+        {
+          "title": "4 new updates in the Android 17 December release",
+          "url": "https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release/",
+          "published_at": "2026-12-01T19:00:00+00:00",
+          "excerpt": "Promo image for Android 17 featuring a young man holding a green Motorola phone, with an on-screen graphic showcasing new \"Neutral,\" \"Soft,\" \"Bright,\" and \"Bold\" color theme options.",
+          "fetched_at": "2026-12-01T22:55:16.800585+00:00"
+        },
+        {
+          "title": "December Android Drop: Share moments with tap to share, video maker, and more",
+          "url": "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/",
+          "published_at": "2026-12-01T19:00:00+00:00",
+          "excerpt": "Animated video showcasing 3 new Android features and showing demos of how they work. The new features are tap to share with Quick Share, Google Photos video maker, and 3D emoji.",
+          "fetched_at": "2026-12-01T22:55:16.800585+00:00"
+        },
+        {
+          "title": "Create polished videos out of your everyday clips in Google Photos.",
+          "url": "https://blog.google/products-and-platforms/products/photos/google-photos-video-maker/",
+          "published_at": "2026-12-01T19:00:00+00:00",
+          "excerpt": "Turn everyday clips into polished highlight reels with the Google Photos video maker. Use smart beat-matching and curated templates. Create your video.",
+          "fetched_at": "2026-12-01T22:55:16.800585+00:00"
+        },
+        {
+          "title": "Ask Family Link makes managing parental controls easier",
+          "url": "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/",
+          "published_at": "2026-12-01T17:00:00+00:00",
+          "excerpt": "Ask Family Link",
+          "fetched_at": "2026-12-01T22:55:16.800585+00:00"
+        },
+        {
+          "title": "Look back at your year with YouTube Recap",
+          "url": "https://blog.google/products-and-platforms/products/youtube/youtube-recap-2026/",
+          "published_at": "2026-12-01T17:00:00+00:00",
+          "excerpt": "Explore your 2026 YouTube Recap for a personalized look at your top creators and viewing habits. See your year in review and get the details.",
+          "fetched_at": "2026-12-01T22:55:16.800585+00:00"
+        },
+        {
+          "title": "YouTube’s 2026 end-of-year lists are here",
+          "url": "https://blog.google/products-and-platforms/products/youtube/youtube-top-trends-creators-songs-2026/",
+          "published_at": "2026-12-01T17:00:00+00:00",
+          "excerpt": "YouTube’s 2026 end-of-year lists highlight top trends like Grand Theft Auto VI and The Backrooms. Explore the full creator and song rankings here.",
+          "fetched_at": "2026-12-01T22:55:16.800585+00:00"
+        },
+        {
+          "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+          "published_at": "2026-12-01T17:00:00+00:00",
+          "excerpt": "CellGemma",
+          "fetched_at": "2026-12-01T22:55:16.800585+00:00"
+        },
+        {
+          "title": "4 artists debut works from our first Dataland residency",
+          "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/",
+          "published_at": "2026-12-01T17:00:00+00:00",
+          "excerpt": "Four-panel studio portrait grid of Dataland AI Artist Residency artists Maya Man, Penny Slinger, Lucia Rebolino, and Jess Starns in their studios.",
+          "fetched_at": "2026-12-01T22:55:16.800585+00:00"
+        },
+        {
+          "title": "Build your audience and measure performance with new Search updates",
+          "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
+          "published_at": "2026-12-01T13:30:00+00:00",
+          "excerpt": "Illustrations of the insights button in the UI",
+          "fetched_at": "2026-12-01T22:55:16.800585+00:00"
+        },
+        {
+          "title": "What this year’s Black Friday trends say about how people shop",
+          "url": "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/",
+          "published_at": "2026-11-30T19:00:00+00:00",
+          "excerpt": "Hero graphic",
+          "fetched_at": "2026-12-01T22:55:16.800585+00:00"
+        },
+        {
+          "title": "How agents are reshaping software engineering",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+          "published_at": "2026-11-30T17:00:00+00:00",
+          "excerpt": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+          "fetched_at": "2026-12-01T22:55:16.800585+00:00"
+        },
         {
           "title": "We're rolling out a new model training control for Search Services History.",
           "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
