@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T05:24:44.078873+00:00",
+  "last_updated": "2026-12-04T21:02:25.643448+00:00",
   "run_status": "success",
   "sources": {
     "ahrefs": {
@@ -4506,6 +4506,13 @@
       "color": "#18a66a",
       "articles": [
         {
+          "title": "When should you scale PPC campaigns?",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxZEh0aHFaZUZLdGQtREtWNHUxRTMwa3FfeGFrWEQ4a01YNTNHV0ZyRHVhZ0VnSkF1RUQ5VGJHeDdLNkpZdy1jZ1NTRkZqbzJ0SnJNT1d4UlJocmZaTXlReUZES2FDR2ZaUzNkbw?oc=5",
+          "published_at": "2026-12-04T15:00:00+00:00",
+          "excerpt": "When should you scale PPC campaigns? Search Engine Land",
+          "fetched_at": "2026-12-04T21:02:09.971026+00:00"
+        },
+        {
           "title": "Google overhauls Shopping ads carousel in Europe",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZUp0bmVraHZDdVRsTTlKTXNtUjE2X0xkVHVxTnVIRl9xdHFrMEVwdHU3WHZOaFNVXzFZcVllM1g0WjhRMUctRlZfd2ZxNzBXSHExUVU3ZkdZQXZRNW5LN1UzbUZIRTNwTUVBckt1NDh0ZW50Tjlhb3pNa3V2Rkd4RTJad2ZBM3lubTBDNQ?oc=5",
           "published_at": "2026-12-03T19:24:57+00:00",
@@ -4732,7 +4739,7 @@
         {
           "title": "ChatGPT Ads adds audience metrics and expands Business Agents",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOUNQNm9SSXJqd09NMVdLSUtJSXVSLThWb2Q4TWNEdjVRdmx5TWhLRy1lMWpmaDFwUFJJUEN3aGYydkVycHd5emRhSEx6dS1Ta1l1LXR0dmJFVWV1NGNtdm93a21YOTRaRjVveE8xSFl4dmtPOUtBNHVmMUNmWThaRWdkQ09MNGNtUmVVTUJ2cGFGeExyT2t1YjZ2TENoQQ?oc=5",
-          "published_at": "2026-11-26T20:30:43+00:00",
+          "published_at": "2026-11-26T08:00:00+00:00",
           "excerpt": "ChatGPT Ads adds audience metrics and expands Business Agents Search Engine Land",
           "fetched_at": "2026-11-27T14:03:36.013824+00:00"
         },
@@ -4741,20 +4748,6 @@
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQmotQ2ZrVmFBQTRoejVsSFNUcUxpcmdmdENCREplcFJTbzZDTzRxdzdCNXhMV3A0aWtFeEZLeG1CNGNHV1Z5S1ZNQ2UwckVEMUlmR3pETExnNTlDcXMzNEZFd3JvUF9XbExIYVBCaldGS1luRURaZjVPbGViYWx3VVZaQUNCZHMwY1N1c1RGbXpBeF9HM2V5eGJ0QjQzS0k?oc=5",
           "published_at": "2026-11-25T16:44:37+00:00",
           "excerpt": "Google Merchant Center adds Ads opportunities tab for agencies Search Engine Land",
-          "fetched_at": "2026-11-26T14:05:37.453790+00:00"
-        },
-        {
-          "title": "Google upgrades iOS App campaigns with value-based bidding and improved measurement",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxON3pQOXN6X0s5LUE4dXYyT1RzZl9HM1ZzR2NyZkNlSVprTFdEOE9pdVk3ZTNlcGMzWVJqa3pqb0c2M01MTUtZdzNzbko3ZUJCSEJvOUhYZUJZNUtOeW5OTU56aGxfSnJjWC1pYmo0Z0RjZjZmM0UtaHhSbXI3MExGN19XNWpDbGtZZFN5cDNIZHB1N1V0RjU0NWtKTkRXUmNaWUNQTlI5OF9ud1pxNTcyazdwNUVjQkJqeG5j?oc=5",
-          "published_at": "2026-11-25T16:35:18+00:00",
-          "excerpt": "Google upgrades iOS App campaigns with value-based bidding and improved measurement Search Engine Land",
-          "fetched_at": "2026-11-26T14:05:37.453790+00:00"
-        },
-        {
-          "title": "ChatGPT Ads to enable third-party partner app access by default",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQk4zY01zSndHOTdFQUhlbVpYMllEMlN6ejM4X2dXejByR283aXhMVTRTNDI5N0FyVTM2UmliYTU2ekVwTzllSlJ3QWhOS3FhZlFFWHY2dE50dEU5eEEwRmNMVEZsLVVKSVUzbkUwdjltVXJwQVhKMnZwMjVkbmwxVjZhR1ZjVjRsOGZaU2ZjRHFzNmt0czVQMHhwSlVSTERT?oc=5",
-          "published_at": "2026-11-25T16:20:31+00:00",
-          "excerpt": "ChatGPT Ads to enable third-party partner app access by default Search Engine Land",
           "fetched_at": "2026-11-26T14:05:37.453790+00:00"
         },
         {
@@ -4793,6 +4786,20 @@
           "fetched_at": "2026-11-26T14:05:37.453790+00:00"
         },
         {
+          "title": "ChatGPT Ads to enable third-party partner app access by default",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQk4zY01zSndHOTdFQUhlbVpYMllEMlN6ejM4X2dXejByR283aXhMVTRTNDI5N0FyVTM2UmliYTU2ekVwTzllSlJ3QWhOS3FhZlFFWHY2dE50dEU5eEEwRmNMVEZsLVVKSVUzbkUwdjltVXJwQVhKMnZwMjVkbmwxVjZhR1ZjVjRsOGZaU2ZjRHFzNmt0czVQMHhwSlVSTERT?oc=5",
+          "published_at": "2026-11-25T08:00:00+00:00",
+          "excerpt": "ChatGPT Ads to enable third-party partner app access by default Search Engine Land",
+          "fetched_at": "2026-11-26T14:05:37.453790+00:00"
+        },
+        {
+          "title": "Google upgrades iOS App campaigns with value-based bidding and improved measurement",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxON3pQOXN6X0s5LUE4dXYyT1RzZl9HM1ZzR2NyZkNlSVprTFdEOE9pdVk3ZTNlcGMzWVJqa3pqb0c2M01MTUtZdzNzbko3ZUJCSEJvOUhYZUJZNUtOeW5OTU56aGxfSnJjWC1pYmo0Z0RjZjZmM0UtaHhSbXI3MExGN19XNWpDbGtZZFN5cDNIZHB1N1V0RjU0NWtKTkRXUmNaWUNQTlI5OF9ud1pxNTcyazdwNUVjQkJqeG5j?oc=5",
+          "published_at": "2026-11-25T08:00:00+00:00",
+          "excerpt": "Google upgrades iOS App campaigns with value-based bidding and improved measurement Search Engine Land",
+          "fetched_at": "2026-11-26T14:05:37.453790+00:00"
+        },
+        {
           "title": "Microsoft Advertising adds messaging guidelines for AI-generated ad copy to its API",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUElHSEI0WUxRMkV6T0RtQnE1V2lfX2lLblVWTzZhd3hXZGtZeTFEUDl0UERyU3VwNFJLUGNJeE5sdDd0aG9JWmNZeGZtZU04ZXpxZ3RET0I1QnI5WUs5dE5TQWxGVFZaSjFTc0hoM19rR0ZoWXJVQllEQ21hUERXbk9jY252bnZsSkVTVVFoNm5hUDViUEZOZkhEQU04RVN5U3NzS0pIM1ktYi1zek1CQ3ZGd2ExVkd2eV84?oc=5",
           "published_at": "2026-11-24T18:27:29+00:00",
@@ -4812,13 +4819,6 @@
           "published_at": "2026-11-24T16:00:00+00:00",
           "excerpt": "Are Google AI Mode and AI Overviews ad clicks more valuable? Search Engine Land",
           "fetched_at": "2026-11-26T14:05:37.453790+00:00"
-        },
-        {
-          "title": "Google preannounces December 2026 core update",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSDhhNGx6OHJwVExGVkdLaXFPN2t3bFNhZnBkclNfMVVCZjB0UUpqaGNkUWFjcFdTRXF2YUY1Z3BiT2RjU3llRWdhbmpVUlZzX1pBYUNRcHdVX0kxM1FsT1V6STJQbmFPZGc2WlAzZjRUWThqdVEzNDhwZzRYSUZKQzFQQURVQmtpeGtmUnlKSkZBNnVmNU9oTEpUeW1uVTN0RWZzNy1iOTNmVlpuTS1ZU0k0REpTLXp0Znc?oc=5",
-          "published_at": "2026-11-24T15:44:34+00:00",
-          "excerpt": "Google preannounces December 2026 core update Search Engine Land",
-          "fetched_at": "2026-11-25T14:41:42.158355+00:00"
         },
         {
           "title": "6 questions to ask before renewing your AI visibility tool",
@@ -4860,6 +4860,13 @@
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY051dWl0UmJobzNEUlB5X0xfWFo5MW5QTm1zbkwtZFA5QjJHMmpGNjZ4VjBhbTN2Ykl4V3prU2xZclowdDFqMlVDb2R4WGdaS0p1T1Q2S2txTmllbUhaT2VpaU9Ta3dtMGxVazVSUGZZV1ItNGNkalh5SEhvaDc0cU8tUlc1U2ZfTEtQMHgyQVk?oc=5",
           "published_at": "2026-11-24T08:00:00+00:00",
           "excerpt": "Google releases new search ranking transparency hub Search Engine Land",
+          "fetched_at": "2026-11-25T14:41:42.158355+00:00"
+        },
+        {
+          "title": "Google preannounces December 2026 core update",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSDhhNGx6OHJwVExGVkdLaXFPN2t3bFNhZnBkclNfMVVCZjB0UUpqaGNkUWFjcFdTRXF2YUY1Z3BiT2RjU3llRWdhbmpVUlZzX1pBYUNRcHdVX0kxM1FsT1V6STJQbmFPZGc2WlAzZjRUWThqdVEzNDhwZzRYSUZKQzFQQURVQmtpeGtmUnlKSkZBNnVmNU9oTEpUeW1uVTN0RWZzNy1iOTNmVlpuTS1ZU0k0REpTLXp0Znc?oc=5",
+          "published_at": "2026-11-24T08:00:00+00:00",
+          "excerpt": "Google preannounces December 2026 core update Search Engine Land",
           "fetched_at": "2026-11-25T14:41:42.158355+00:00"
         },
         {
@@ -12941,6 +12948,13 @@
           "fetched_at": "2026-11-07T11:12:44.894875+00:00"
         },
         {
+          "title": "Jessica Bowman",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UM3pVRlJ1ZURpdnNEbHpqaHBzLXFvcUVCNXFuNmpYcV8zSFF5Y2dFcXcxdExnYWVkTG1QeUpRRzlqel9sS3QzelVrbjluWXFuN3lBalA3VzBMYVNIM0w0?oc=5",
+          "published_at": "2010-12-11T19:31:48+00:00",
+          "excerpt": "Jessica Bowman Search Engine Land",
+          "fetched_at": "2026-12-04T21:02:09.971026+00:00"
+        },
+        {
           "title": "Privacy Policy",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1GSDMwbkh5UlIxd0Q4ZXNLVnNvOVE1d21tVkN4aWxlS2tTellPLWp4OU9sczFWM2FndVp3bHJ4dEZTOUVOa2dnMEJwVnZMVEdjZDl2dQ?oc=5",
           "published_at": "2010-11-03T10:03:38+00:00",
@@ -12998,7 +13012,49 @@
       "color": "#2458d3",
       "articles": [
         {
-          "title": "Google’s UK AI Click Tag Is Already Showing Up In Shared Links via @sejournal, @MattGSouthern",
+          "title": "Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore via @sejournal, @bngsrc",
+          "url": "https://www.searchenginejournal.com/query-intent-was-never-funnel-stage-ai-search-makes-it-hard-to-ignore/596720/",
+          "published_at": "2026-12-04T20:00:06+00:00",
+          "excerpt": "Plan content around the questions buyers need answered, as AI search exposes why query intent cannot reliably tell you their funnel stage. The post Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-04T21:02:18.356665+00:00"
+        },
+        {
+          "title": "Google’s Generative AI Click Reports In GSC: What You Can Do With This Information via @sejournal, @marie_haynes",
+          "url": "https://www.searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094/",
+          "published_at": "2026-12-04T18:00:00+00:00",
+          "excerpt": "Which of your pages earn clicks from AI Overviews and AI Mode? Marie Haynes dug into her own Search Console data to find out. The post Google’s Generative AI Click Reports In GSC: What You Can Do With This Information appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-04T21:02:18.356665+00:00"
+        },
+        {
+          "title": "Google: Schema Feeds Indexing Pipelines, Not AI Mode Directly via @sejournal, @MattGSouthern",
+          "url": "https://www.searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308/",
+          "published_at": "2026-12-04T17:08:08+00:00",
+          "excerpt": "A Google slide at Search Central Live says AI Mode doesn't read raw JSON-LD at query time. It shows markup going into indexed entities first. The post Google: Schema Feeds Indexing Pipelines, Not AI Mode Directly appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-04T21:02:18.356665+00:00"
+        },
+        {
+          "title": "Google Brings Search’s AI Slop Signals To Discover via @sejournal, @MattGSouthern",
+          "url": "https://www.searchenginejournal.com/google-brings-search-ai-slop-signals-to-discover/600238/",
+          "published_at": "2026-12-04T15:20:38+00:00",
+          "excerpt": "Google's slides show Discover drawing on Search signals aimed at AI slop, plus an eligibility check that filters policy violations and low-quality content. The post Google Brings Search’s AI Slop Signals To Discover appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-04T21:02:18.356665+00:00"
+        },
+        {
+          "title": "Shoppers Let AI Shop But Want The Final Say, Data Shows – Where PPC Wins The Review Step via @sejournal, @gregjarboe",
+          "url": "https://www.searchenginejournal.com/shoppers-let-ai-shop-but-want-the-final-say-data-shows/599943/",
+          "published_at": "2026-12-04T15:00:45+00:00",
+          "excerpt": "PPC teams can win sales at the review step, where a Samsung Ads survey of 1,000 holiday shoppers suggests most want the final say. The post Shoppers Let AI Shop But Want The Final Say, Data Shows – Where PPC Wins The Review Step appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-04T21:02:18.356665+00:00"
+        },
+        {
+          "title": "Blind Spot In AI Tracking: Everyday Prompts Missed Deal Changes via @sejournal, @MattGSouthern",
+          "url": "https://www.searchenginejournal.com/ai-answers-named-stores-far-more-often-on-black-friday-questions/600149/",
+          "published_at": "2026-12-04T13:00:00+00:00",
+          "excerpt": "Adding \"Black Friday\" to shopping questions led AI answers to name stores more often in LLMtel's tests, and brand changes were most consistent in software. The post Blind Spot In AI Tracking: Everyday Prompts Missed Deal Changes appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-04T21:02:18.356665+00:00"
+        },
+        {
+          "title": "Google’s UK AI Click Tag Travels With Shared Links via @sejournal, @MattGSouthern",
           "url": "https://www.searchenginejournal.com/google-uk-ai-click-tag-shared-links/600178/",
           "published_at": "2026-12-04T02:57:41+00:00",
           "excerpt": "A URL parameter marks UK clicks from AI Overviews and AI Mode, but shared links carry it too, so analytics segments need a referrer check. The post Google’s UK AI Click Tag Is Already Showing Up In Shared Links appeared first on Search Engine Journal .",
@@ -13096,21 +13152,14 @@
           "fetched_at": "2026-12-03T04:02:46.868318+00:00"
         },
         {
-          "title": "Google’s AI Distillation Reports Add New Context To SERP Poisoning via @sejournal, @martinibuster",
+          "title": "Google’s AI Distillation Reports Add New Context To SERP Poisoning",
           "url": "https://www.searchenginejournal.com/googles-ai-distillation-reports-add-new-context-to-serp-poisoning/599773/",
-          "published_at": "2026-12-02T11:52:57+00:00",
+          "published_at": "2026-12-02T00:00:00+00:00",
           "excerpt": "Google's new disclosures about its fight against AI distillation attacks offer context for the emergence of SERP poisoning. The post Google’s AI Distillation Reports Add New Context To SERP Poisoning appeared first on Search Engine Journal .",
           "fetched_at": "2026-12-03T04:02:46.868318+00:00"
         },
         {
-          "title": "Google’s New AI Click Data: Early Numbers From Real Websites via @sejournal, @MattGSouthern",
-          "url": "https://www.searchenginejournal.com/google-ai-ctr-vs-web-search-10-site-check/599708/",
-          "published_at": "2026-12-01T21:12:15+00:00",
-          "excerpt": "An early 10-site check put the combined click-through rate from AI Overviews and AI Mode well below web search. The post Google AI CTR Was Less Than Half Of Web CTR In 10-Site Check appeared first on Search Engine Journal .",
-          "fetched_at": "2026-12-01T22:55:06.294958+00:00"
-        },
-        {
-          "title": "Complete Crawler List For AI User-Agents (Nov 2026) via @sejournal, @vahandev",
+          "title": "Complete Crawler List For AI User-Agents (Nov 2026)",
           "url": "https://www.searchenginejournal.com/complete-crawler-list-for-ai-user-agents-nov-2026/588766/",
           "published_at": "2026-12-01T20:00:22+00:00",
           "excerpt": "Control AI visibility and server strain with a log-validated index of bots, complete with user-agent strings, official IP ranges, crawl rates, and allowlist/block best practices. The post Complete Crawler List For AI User-Agents (Nov 2026) appeared first on Search Engine Journal…",
@@ -13156,6 +13205,13 @@
           "url": "https://www.searchenginejournal.com/remove-negative-search-results-erase-spa/594582/",
           "published_at": "2026-12-01T06:00:14+00:00",
           "excerpt": "A client just sent you a link they want gone. Here's when to handle it yourself, when to call a lawyer, and more. The post Negative Search Result Removal: DIY, Lawyer, Or Reputation Firm? appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-01T22:55:06.294958+00:00"
+        },
+        {
+          "title": "Google’s New AI Click Data: Early Numbers From Real Websites",
+          "url": "https://www.searchenginejournal.com/google-ai-ctr-vs-web-search-10-site-check/599708/",
+          "published_at": "2026-12-01T00:00:00+00:00",
+          "excerpt": "An early 10-site check put the combined click-through rate from AI Overviews and AI Mode well below web search. The post Google AI CTR Was Less Than Half Of Web CTR In 10-Site Check appeared first on Search Engine Journal .",
           "fetched_at": "2026-12-01T22:55:06.294958+00:00"
         },
         {
