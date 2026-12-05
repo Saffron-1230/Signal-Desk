@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T21:02:25.643448+00:00",
+  "last_updated": "2026-12-05T13:32:47.410359+00:00",
   "run_status": "success",
   "sources": {
     "ahrefs": {
@@ -4506,11 +4506,32 @@
       "color": "#18a66a",
       "articles": [
         {
+          "title": "Google AI clicks rise 1% as traditional search clicks fall 14%: Study",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOXZ6TkdQd0RTWFNRb0pydjZBbVE1aFpLTE9Sc081eURnLUhLMVpTU1c2UWh2cV81Z19PV0c1Wkp4Z2lnbXY2Y2gwTzFSQm8zSm84M3o5cDFIRFNOX1pkSXFKMHFoOHFvQWdTR3RBLUlDZU95VzRaWm9iZUF6aDEyRmNDNlY3UTdtdlEzbU45b1FTR2xPY1lrRU9R?oc=5",
+          "published_at": "2026-12-04T19:09:20+00:00",
+          "excerpt": "Google AI clicks rise 1% as traditional search clicks fall 14%: Study Search Engine Land",
+          "fetched_at": "2026-12-05T13:32:26.789459+00:00"
+        },
+        {
+          "title": "Google AI Mode has a new navigational site feature",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVXpyaU5XZ1ZxS1J4UU05bFNETEhGRVRjOEJhMUQxbTFIelR2RjhTQXBtS1pBRndJdU9PYXl5anBjMmRGbTJDM3o1cjhUblVrTzQyalJCMk9ZSXU2NFBvZlVPMEZuM3JXQkpfaEJpTnJyb0gxRHVfc19kRXB6ZFNPSHEwejQxcFlrbGZwd1ozNA?oc=5",
+          "published_at": "2026-12-04T15:36:03+00:00",
+          "excerpt": "Google AI Mode has a new navigational site feature Search Engine Land",
+          "fetched_at": "2026-12-05T13:32:26.789459+00:00"
+        },
+        {
           "title": "When should you scale PPC campaigns?",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxZEh0aHFaZUZLdGQtREtWNHUxRTMwa3FfeGFrWEQ4a01YNTNHV0ZyRHVhZ0VnSkF1RUQ5VGJHeDdLNkpZdy1jZ1NTRkZqbzJ0SnJNT1d4UlJocmZaTXlReUZES2FDR2ZaUzNkbw?oc=5",
           "published_at": "2026-12-04T15:00:00+00:00",
           "excerpt": "When should you scale PPC campaigns? Search Engine Land",
           "fetched_at": "2026-12-04T21:02:09.971026+00:00"
+        },
+        {
+          "title": "3 PPC keyword themes for B2B demand generation",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYVhDUldkbk0xNUl5TDJqVVowRnJOZTZOb0FJdEVZX2p1Vk5mOTZ0ek1yWnByck5FQlpzaW5jVzd6cmY2RDdEeEdmaGtVa2E1VjNuWHdZdGNYWkN4Y2FmUUZqUlloMWJUS0FKNEpVaElXQW5tWXN5bEozX3VoLXdOT2hn?oc=5",
+          "published_at": "2026-12-04T14:00:00+00:00",
+          "excerpt": "3 PPC keyword themes for B2B demand generation Search Engine Land",
+          "fetched_at": "2026-12-05T13:32:26.789459+00:00"
         },
         {
           "title": "Google overhauls Shopping ads carousel in Europe",
@@ -4940,17 +4961,17 @@
           "fetched_at": "2026-11-23T15:03:00.538914+00:00"
         },
         {
-          "title": "How to create original research for digital PR without original data",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUlJTVjV4d1pfSHpYeWV6TXd5TW9zWG1ZOXBuenFNZW1hTUtpMFNiTThKWUxHV0FzdjZDZEtYbjRqMmpWbEFxNXVIMHlRX05aOUpDZTRYSnpHQnNTcTlncXVRck1QbjdIQmlIWW9vRTI0Qm4zbmlaSmViQjhlMHVJTl9DZVk5WXhybWFwWUdQdw?oc=5",
-          "published_at": "2026-11-23T13:00:00+00:00",
-          "excerpt": "How to create original research for digital PR without original data Search Engine Land",
-          "fetched_at": "2026-11-23T15:03:00.538914+00:00"
-        },
-        {
           "title": "How to build reliable client reporting with AI",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOanY4dHB6Y2xLMzhqR2VMNE9JYTdmSVJjbUttRmdnMjlzdFFpYlJzR1Z5d1dPU29aN1pabmwwb0N0elFtNU9SVjJvRnY3NDRVNHJrWC1HanNpc29RTmMzX2JkQnRxMDE4NDNLTUNhWVUwX2Q4RkE0N1pQbEFRZlJEZlRyUUlDNEQyZEE?oc=5",
           "published_at": "2026-11-23T12:00:00+00:00",
           "excerpt": "How to build reliable client reporting with AI Search Engine Land",
+          "fetched_at": "2026-11-23T15:03:00.538914+00:00"
+        },
+        {
+          "title": "How to create original research for digital PR without original data",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUlJTVjV4d1pfSHpYeWV6TXd5TW9zWG1ZOXBuenFNZW1hTUtpMFNiTThKWUxHV0FzdjZDZEtYbjRqMmpWbEFxNXVIMHlRX05aOUpDZTRYSnpHQnNTcTlncXVRck1QbjdIQmlIWW9vRTI0Qm4zbmlaSmViQjhlMHVJTl9DZVk5WXhybWFwWUdQdw?oc=5",
+          "published_at": "2026-11-23T08:00:00+00:00",
+          "excerpt": "How to create original research for digital PR without original data Search Engine Land",
           "fetched_at": "2026-11-23T15:03:00.538914+00:00"
         },
         {
@@ -5535,13 +5556,6 @@
           "fetched_at": "2026-11-11T11:58:46.759473+00:00"
         },
         {
-          "title": "When Google stops sending traffic, paid search picks up the slack",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOE9iYXdxaHJrR2lkVnZOdFBMUmxiSUZDOEx2Ulk2TXFEM24yTW1SQjE5MnFiVHdRZHUyb2lJX3VrTDl1akpYTjRCODQyU1YtbzZJcXFTMFltTHoxbU1QUktDeUxlTDFZVUYtMnluN3MydGFoN0dFSjJtWkFMcFI4NVRR?oc=5",
-          "published_at": "2026-11-10T14:00:00+00:00",
-          "excerpt": "When Google stops sending traffic, paid search picks up the slack Search Engine Land",
-          "fetched_at": "2026-11-11T11:58:46.759473+00:00"
-        },
-        {
           "title": "Why Google’s YouTube push matters for your search strategy",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5LZF9EeW9zUkhjZGpTUGVkLVl4UGh2cmZKSVN5QnkwY1YyUDNQbUtXWUhrVlE4VTY5R1JjQjNSSWtqLURHbWtldUp6d2g3T19WdWdRMlp3VXpPWUxPaVVNd3d2UXQ1NF9pakdiTnpWY1ljcHl1RmpRUkpPYw?oc=5",
           "published_at": "2026-11-10T13:00:00+00:00",
@@ -5616,6 +5630,13 @@
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16Q0g4eVFHallmLUpRRkRZWEFuek1hNGIxLV8zSlhTVF9mczNDWXBjc2EwMG0wUGpJVjZtckZwVDVsbUx6U0pybnBCMm9sYkRuUXltVUVjN1NjdERuWmw3Zg?oc=5",
           "published_at": "2026-11-10T08:00:00+00:00",
           "excerpt": "The IKEA effect in SEO: You built it, you love it, but Google doesn’t care Search Engine Land",
+          "fetched_at": "2026-11-11T11:58:46.759473+00:00"
+        },
+        {
+          "title": "When Google stops sending traffic, paid search picks up the slack",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOE9iYXdxaHJrR2lkVnZOdFBMUmxiSUZDOEx2Ulk2TXFEM24yTW1SQjE5MnFiVHdRZHUyb2lJX3VrTDl1akpYTjRCODQyU1YtbzZJcXFTMFltTHoxbU1QUktDeUxlTDFZVUYtMnluN3MydGFoN0dFSjJtWkFMcFI4NVRR?oc=5",
+          "published_at": "2026-11-10T08:00:00+00:00",
+          "excerpt": "When Google stops sending traffic, paid search picks up the slack Search Engine Land",
           "fetched_at": "2026-11-11T11:58:46.759473+00:00"
         },
         {
@@ -13012,6 +13033,13 @@
       "color": "#2458d3",
       "articles": [
         {
+          "title": "Google Reveals AI Click Data & How It Picks Sources – SEO Pulse via @sejournal, @MattGSouthern",
+          "url": "https://www.searchenginejournal.com/seo-pulse-google-ai-click-data-how-it-picks-sources/600184/",
+          "published_at": "2026-12-05T13:00:00+00:00",
+          "excerpt": "Search Console shows AI clicks, docs explain how AI search picks pages, and a 410 note, Favorites, and a Discover roadmap fill out the week. The post Google Reveals AI Click Data & How It Picks Sources – SEO Pulse appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-05T13:32:37.706490+00:00"
+        },
+        {
           "title": "Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore via @sejournal, @bngsrc",
           "url": "https://www.searchenginejournal.com/query-intent-was-never-funnel-stage-ai-search-makes-it-hard-to-ignore/596720/",
           "published_at": "2026-12-04T20:00:06+00:00",
@@ -13047,7 +13075,7 @@
           "fetched_at": "2026-12-04T21:02:18.356665+00:00"
         },
         {
-          "title": "Blind Spot In AI Tracking: Everyday Prompts Missed Deal Changes via @sejournal, @MattGSouthern",
+          "title": "Adding ‘Black Friday’ To Prompts Lifted Store Mentions From 9% To 64% via @sejournal, @MattGSouthern",
           "url": "https://www.searchenginejournal.com/ai-answers-named-stores-far-more-often-on-black-friday-questions/600149/",
           "published_at": "2026-12-04T13:00:00+00:00",
           "excerpt": "Adding \"Black Friday\" to shopping questions led AI answers to name stores more often in LLMtel's tests, and brand changes were most consistent in software. The post Blind Spot In AI Tracking: Everyday Prompts Missed Deal Changes appeared first on Search Engine Journal .",
@@ -13061,7 +13089,7 @@
           "fetched_at": "2026-12-04T05:24:33.854290+00:00"
         },
         {
-          "title": "Google’s Core Update Saw Blog Traffic Fall As Store Pages Gained via @sejournal, @MattGSouthern",
+          "title": "Google’s Core Update: Blog Rankings Slipped At One Agency’s Clients via @sejournal, @MattGSouthern",
           "url": "https://www.searchenginejournal.com/googles-core-update-saw-blog-traffic-fall-as-store-pages-gained/600168/",
           "published_at": "2026-12-04T02:24:36+00:00",
           "excerpt": "Across one agency's client sites, blog posts lost rankings in the core update's first two weeks while product and category pages gained clicks. The post Google’s Core Update Saw Blog Traffic Fall As Store Pages Gained appeared first on Search Engine Journal .",
@@ -19974,6 +20002,13 @@
       "listing_container_self": true,
       "color": "#6757d9",
       "articles": [
+        {
+          "title": "Apollo.io Pricing in 2027 and How Many Credits You Need",
+          "url": "https://www.factors.ai/blog/apollo-pricing-and-costs",
+          "published_at": "2026-12-05T00:00:00+00:00",
+          "excerpt": "One Apollo Basic seat covers 30,000 email lookups or about 3,300 prospects with phone numbers. See which plan fits the way your reps sell.",
+          "fetched_at": "2026-12-05T13:32:43.877222+00:00"
+        },
         {
           "title": "The 12 Best HockeyStack Alternatives in 2026 and Who Each One Is For",
           "url": "https://www.factors.ai/blog/hockeystack-alternatives",
