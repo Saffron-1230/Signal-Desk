@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T15:44:33.865208+00:00",
+  "last_updated": "2026-12-09T18:08:27.259596+00:00",
   "run_status": "success",
   "sources": {
     "ahrefs": {
@@ -40,6 +40,13 @@
       "archive_titles_canonical": true,
       "color": "#ff6b35",
       "articles": [
+        {
+          "title": "How to Get Cited by ChatGPT (Based on Our Data)",
+          "url": "https://ahrefs.com/blog/how-to-get-cited-by-chatgpt/",
+          "published_at": "2026-12-08T19:30:55+00:00",
+          "excerpt": "But getting cited can feel like a bit of a lottery, because ChatGPT is a black box. Even OpenAI’s Business Hub, the closest thing ChatGPT has to Search Console, only shows totals for your whole site: how often you’re cited, … Read more ›",
+          "fetched_at": "2026-12-09T18:07:55.039500+00:00"
+        },
         {
           "title": "AI Overviews Cut CTR by −24.4% in France (3 Month Update)",
           "url": "https://ahrefs.com/blog/ai-overviews-ctr-france/",
@@ -4506,6 +4513,76 @@
       "color": "#18a66a",
       "articles": [
         {
+          "title": "Why SEO audits are more valuable than ever for bloggers",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jc0JhalBFN0QxM2lDVHlVdnFoVHkxRy0zUGtWbFd6UGJad0NFUF9vUTl6TXVxeFdnWlhzdV8tckE0WXE4b1pWNnZjSi13NDJlX0s3bG9zUFdjOWJ5aDM2LUNBNDNta2FEa0lMVkZB?oc=5",
+          "published_at": "2026-12-09T15:00:00+00:00",
+          "excerpt": "Why SEO audits are more valuable than ever for bloggers Search Engine Land",
+          "fetched_at": "2026-12-09T18:07:56.222485+00:00"
+        },
+        {
+          "title": "Google Search Console API gains AI performance data and platform properties support",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNmhhOEg0Vmtfc2xPcW42MzRDMXdLRHRJaFhPU1VYeEllSlhYVHc1T1VlVG5MZk1BbW14M3pFT28zUEZ6SmtqOUFJRG44aDdSZjRTakkyMWd0WWxSRkRUUU1tVkdWLU5VQmpPZG11LURWWmpPTnJ6NUoxMHdJMUl0MmpQMExlNVBXcTVZbDJ4MzFsYjdYTzF5d3ZrRWNFSDRrbmpWNjFoalFNb2t5alpoVlZZQmRIMHRNVnFN?oc=5",
+          "published_at": "2026-12-09T14:41:28+00:00",
+          "excerpt": "Google Search Console API gains AI performance data and platform properties support Search Engine Land",
+          "fetched_at": "2026-12-09T18:07:56.222485+00:00"
+        },
+        {
+          "title": "Google reveals the top trending searches of 2026",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZT3dzN0pEcWFBTEZTYy1RbHd5eHM4TEE5R1lpMFR1YjFwMl9DNFY1SkFaMXNnWXNUeDhlb1M2cGx3c2lRU2JOVzk4eW1zb0hfejhlY05xNGNtR3V0QlBCcnRhUThJcHg5dGFxWEx0MXRvUkctU01KRA?oc=5",
+          "published_at": "2026-12-09T08:01:00+00:00",
+          "excerpt": "Google reveals the top trending searches of 2026 Search Engine Land",
+          "fetched_at": "2026-12-09T18:07:56.222485+00:00"
+        },
+        {
+          "title": "Prime local SEO tips and tricks that impact organic and AI search",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMjllLWpBSF9Eam1qMFhkUkJQX1dFaXRNa0hJazBUQnpzLVNhRWJpdkZ4cm5YTXQ1TEZyNVFMY24xTFdSdGRFdVV4RzFEMjI3dU00Ujd3MV9BaVNrZXpPT0FSNGVvaThyZkFMZUtiMklNNjdfWm92NnF2c2JCS1FsMQ?oc=5",
+          "published_at": "2026-12-08T18:48:18+00:00",
+          "excerpt": "Prime local SEO tips and tricks that impact organic and AI search Search Engine Land",
+          "fetched_at": "2026-12-09T18:07:56.222485+00:00"
+        },
+        {
+          "title": "Google Tag Manager launches geographic variables for web containers",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN0VSaWE4N0ZDN0tNMUUtTnE4Y3pEcS1yLThzRjRuRGlRbTlablg1Z21wZlFRYkpmTVFfVm5COHp0MlhpaktjeGNrcHRJN2EzRGMzei1BWXFVMVNPR285ZmRqU2RHWThHNjlaekxqbGpYZFk1NFVvNlc1dHJLLTZrZmxHY0hnbnZtZV9JOEwwSVVBUHdkbldJLVlTdmtsY2w3T0tBa2Z3?oc=5",
+          "published_at": "2026-12-08T15:44:51+00:00",
+          "excerpt": "Google Tag Manager launches geographic variables for web containers Search Engine Land",
+          "fetched_at": "2026-12-09T18:07:56.222485+00:00"
+        },
+        {
+          "title": "Google releases new help documents for AI Brief",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYnNzQXNsUFpxdjdhMFR1dmlLaThvdTZTNUdCcHVfQWxtMWZtdWx1NDR6T1I0c0dubFd3elhJOFI4dGhRcHNYcVg2czRLVGdBY29tSF8weFowMk95SzMtWWQ2M3JCOEdocm1aRHdMTDJBZjNyNlJIYXpzaWZvNWxpNnJwdWtrYzZlVVc4?oc=5",
+          "published_at": "2026-12-08T15:20:38+00:00",
+          "excerpt": "Google releases new help documents for AI Brief Search Engine Land",
+          "fetched_at": "2026-12-09T18:07:56.222485+00:00"
+        },
+        {
+          "title": "Google Merchant Center introduces Unified Pricing View",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSDhQQUdFRC1HZUFPOHBCWUNfejg3TkpVV2c2bUpPd2ZzQ09Od0lWSG91d2NzYzRsdlBHWEtQckZ4NW5RRmxZSk10a2tubzY4Vk1neHZjRjhtQW53Sl9PbGNRVnVLa095VVZnSDN3djg2cWlDdUdFQkN1WWtEZ09Hd3hkR0dWLXN3MmVZSFdLTUJRNHZ4?oc=5",
+          "published_at": "2026-12-08T15:11:30+00:00",
+          "excerpt": "Google Merchant Center introduces Unified Pricing View Search Engine Land",
+          "fetched_at": "2026-12-09T18:07:56.222485+00:00"
+        },
+        {
+          "title": "5 unexpected findings from a year of tracking AI answers",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeTBhWTRjTFV2d0hCVG12WDhEa0lFSGxZY0RKMzcwMGdjWTRmVGpTbUZGRWxpRElHM0J0S3BINkYyQkc4VF9WSDJ5UXFMbnc4NFlRRXdYTXlNTkhmU2x2RXRzMDB3d0Y1amxnQWdEZUVtMzh2X0FkeUVGbUZ5US1ydUN6eUFiUzA?oc=5",
+          "published_at": "2026-12-08T14:00:00+00:00",
+          "excerpt": "5 unexpected findings from a year of tracking AI answers Search Engine Land",
+          "fetched_at": "2026-12-09T18:07:56.222485+00:00"
+        },
+        {
+          "title": "How to set SEO priorities for SaaS, B2B services, and marketplaces",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUGZzMUpfVUpVeTJodmpoZDhpVlhvTzBPbXdqUDB0ejBoZFlQRktrVWxhTm5McVpNdTlBOE1UdzVoTWRHUnZSYlhaY1BhUXFnMHdRUVFseEo3V0FONzFGbUIyTjVnSmZlRHFrN2NubVNPSWJ2cHFpOE1LVDc4Y3REU1plZzk3cC1C?oc=5",
+          "published_at": "2026-12-08T13:00:00+00:00",
+          "excerpt": "How to set SEO priorities for SaaS, B2B services, and marketplaces Search Engine Land",
+          "fetched_at": "2026-12-09T18:07:56.222485+00:00"
+        },
+        {
+          "title": "Why AI Overviews can surface your personal information, and how to stop it",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbUZWREYzYnFES0hNNGEwM1huTzEtTEFTV2k2TWYwMkYybDlXUXNvMUcybFp0cEtRT3REZXdZdTZ2dVd5bW9BVXkwQnFack9JMDJyMDNDbUFpUHBpU2xyMjNvUW5pcFlrUUhfMlA1MzVPMFZoU1JlQ2xzOVI1TzlMTjVXVnd5bl9wSmkzek1RaXJHQnh0UVVZUWtSeHNISlV0RkZNclVIMVFiS1RNNHc?oc=5",
+          "published_at": "2026-12-08T12:00:00+00:00",
+          "excerpt": "Why AI Overviews can surface your personal information, and how to stop it Search Engine Land",
+          "fetched_at": "2026-12-09T18:07:56.222485+00:00"
+        },
+        {
           "title": "Google releases December 2026 spam update",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV2VoVnhERHJWZ2Z0c01VbFpPNDZPeWFvLVZ1cEstclVuVzZGM0VzODFLYkh5LTYzaUF4V01kYnN4bkNWT3NQNEJlM0x2M2tlaG96dDZOX0RiS3JYSmVkakZEbG9SRVVZbzdCeWdZRU1kZGxWdTJIUXJyeDNKRkxtbGxWOA?oc=5",
           "published_at": "2026-12-08T10:55:14+00:00",
@@ -4518,6 +4595,13 @@
           "published_at": "2026-12-07T21:28:04+00:00",
           "excerpt": "AI answer ads forecast to double to $22.9 billion in 2027 Search Engine Land",
           "fetched_at": "2026-12-08T15:44:12.233801+00:00"
+        },
+        {
+          "title": "Google Search Console performance report decline in branded queries",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRjdZTFgwWlFEVTJQUUFWbVZtdGNaaVlDanBadGoyalM1dHllLUgtbFp3SzlqQXJMU0IxVmJqbUJJeTM1ZWY4aHN4TERjaWFSR2VFMG9BeS15TlRMa083LVlWWDRXelAwWjJHb2VKUkprenByQVczbzdvMVB3aDk0bWZSMTYyZmV2aVhtWHdZeWhxQjZRQ1NXbVU0X1BpSjZKcy1vSHdn?oc=5",
+          "published_at": "2026-12-07T17:49:00+00:00",
+          "excerpt": "Google Search Console performance report decline in branded queries Search Engine Land",
+          "fetched_at": "2026-12-09T18:07:56.222485+00:00"
         },
         {
           "title": "Original GEO tactics deliver smaller AI visibility gains in new study",
@@ -4541,11 +4625,32 @@
           "fetched_at": "2026-12-08T15:44:12.233801+00:00"
         },
         {
+          "title": "ChatGPT Ads hits $3 billion annualized revenue run rate",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdU5lTUxGZlhMZjZrV3pMSkU3SUMyOWJBNG5NMExYeVVneE5sUVcyUFJNS3BnQktVUS11aEZ2aWo3aUVpRGpGTmEtZWxTMXc2RmwxcmtGbTBiOWtCa2JJbGhJTGZNZU15UEFLWk9OeUc1YmpER2lWNExCa3dqZ1ZDcXlQVl81b2FTeUtscHExQmZORDdk?oc=5",
+          "published_at": "2026-12-07T15:26:12+00:00",
+          "excerpt": "ChatGPT Ads hits $3 billion annualized revenue run rate Search Engine Land",
+          "fetched_at": "2026-12-09T18:07:56.222485+00:00"
+        },
+        {
           "title": "What Google’s new AI search click data reveals across 52 websites",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTEhFdVVjMHhxWUUzS3pKM2Raam1TZUdRV0dkZERrQ1lORUdDTDVNWUM1czlrTU03WlBpX2NXZmI4Y2dtUG00clpGdnh1UDJlaWd5QkJ4VDF2cUUtazg0Rms1cUN2N29zYmZSeFpuZWdjMDMxTHd5Vl9Xa3d6UUlsZ0lybnk4bGM?oc=5",
           "published_at": "2026-12-07T15:00:00+00:00",
           "excerpt": "What Google’s new AI search click data reveals across 52 websites Search Engine Land",
           "fetched_at": "2026-12-08T15:44:12.233801+00:00"
+        },
+        {
+          "title": "YouTube creative: Which best practices hold up?",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYi15VmVOSk1LWlJ0M3VWbGFjS1A0VlF3Y1BoVTJlUFB6QWpVRVNKb3YxNnlrblRpZ004b20xYWd2Yk90MlVQTDJhREF1TnJXRk9HaElTS0lxdWxGckNDTkhVMzRlSmo5Ykg1VjltUVdHQzduM3pmdXFfM0Q4ZFFpU1BmUzhpV0po?oc=5",
+          "published_at": "2026-12-07T14:00:00+00:00",
+          "excerpt": "YouTube creative: Which best practices hold up? Search Engine Land",
+          "fetched_at": "2026-12-09T18:07:56.222485+00:00"
+        },
+        {
+          "title": "How to holiday-proof your ad accounts",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE43bmlnU2tfMFMzNGhTb1YzdHY5aUpJNVZLQWZqcUdXd3MxQ1ZjMUsyYzlpSEdsam9OV2VQSDRIQWZkaDZVdnUtbDRVTWxQeUNOczR6b0kyb2tSb1pFRVhIcUFTZm8zOE02SG1adUVfUHlqdW40Umt1M19xOVd5QQ?oc=5",
+          "published_at": "2026-12-07T13:00:00+00:00",
+          "excerpt": "How to holiday-proof your ad accounts Search Engine Land",
+          "fetched_at": "2026-12-09T18:07:56.222485+00:00"
         },
         {
           "title": "Google AI clicks rise 1% as traditional search clicks fall 14%: Study",
@@ -4919,17 +5024,17 @@
           "fetched_at": "2026-11-25T14:41:42.158355+00:00"
         },
         {
-          "title": "Google documents a number of previously undocumented Google crawlers and fetchers",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdEpOYmhad2lTLUF6TmU1dk5kakVCaDNwRHg5cXlKbWFEdHB0SkxKbUxFVkUwSm1aMms3V3NNQlhrRXBxM1JHLTdlMXlzOWh2Y05WX2FNMXhSMWx3dlRzcjlQRl9pMTYwUHFzWDk3LVVwMkZIQUpTcVEzaWNEclpsLVg5MHg1ck55R3JxT094UmZFdXFUcEJnZTlJUTRJMmpaT2NSZ0lKbEhHdVdGcjZOa3RTcDJrRjBz?oc=5",
-          "published_at": "2026-11-24T13:16:44+00:00",
-          "excerpt": "Google documents a number of previously undocumented Google crawlers and fetchers Search Engine Land",
-          "fetched_at": "2026-11-24T15:01:41.088011+00:00"
-        },
-        {
           "title": "How to use prediction intervals to forecast organic traffic",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWTdOSTM3dE5wV29aYjRyd0lDT0JEQ1lrcTROOWlwblZUX2RRMHZmQUZYWVFuUEVTTllNTlRoRUk5QmlZX3BIcFlzNnVQWVJzWnlyN3dUdkE5cE42aXh5X2pnVjR1Qmc1ZDN5REVRSnlabXA1dVFuUFprN0pQeHgzYkt1ZnV2X2lq?oc=5",
           "published_at": "2026-11-24T13:00:00+00:00",
           "excerpt": "How to use prediction intervals to forecast organic traffic Search Engine Land",
+          "fetched_at": "2026-11-24T15:01:41.088011+00:00"
+        },
+        {
+          "title": "Google documents a number of previously undocumented Google crawlers and fetchers",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdEpOYmhad2lTLUF6TmU1dk5kakVCaDNwRHg5cXlKbWFEdHB0SkxKbUxFVkUwSm1aMms3V3NNQlhrRXBxM1JHLTdlMXlzOWh2Y05WX2FNMXhSMWx3dlRzcjlQRl9pMTYwUHFzWDk3LVVwMkZIQUpTcVEzaWNEclpsLVg5MHg1ck55R3JxT094UmZFdXFUcEJnZTlJUTRJMmpaT2NSZ0lKbEhHdVdGcjZOa3RTcDJrRjBz?oc=5",
+          "published_at": "2026-11-24T08:00:00+00:00",
+          "excerpt": "Google documents a number of previously undocumented Google crawlers and fetchers Search Engine Land",
           "fetched_at": "2026-11-24T15:01:41.088011+00:00"
         },
         {
@@ -13096,6 +13201,69 @@
       "color": "#2458d3",
       "articles": [
         {
+          "title": "Why Does AI Recommend Different Brands In Different Languages?",
+          "url": "https://www.searchenginejournal.com/why-does-ai-recommend-different-brands-in-different-languages/596879/",
+          "published_at": "2026-12-09T18:00:56+00:00",
+          "excerpt": "Follow-up tests in five languages show Claude weighs criteria like price differently depending on the language, which changes the brands it recommends and how confidently. The post Why Does AI Recommend Different Brands In Different Languages? appeared first on Search Engine Jou…",
+          "fetched_at": "2026-12-09T18:08:08.668800+00:00"
+        },
+        {
+          "title": "The Grand Bargain Is Broken: A New Framework For Managing Bot Traffic In The Age Of AI via @sejournal, @billhunt",
+          "url": "https://www.searchenginejournal.com/a-new-framework-for-managing-bot-traffic-in-the-age-of-ai/594081/",
+          "published_at": "2026-12-09T15:00:40+00:00",
+          "excerpt": "Decide which bots to block, limit, or welcome so you can control crawl costs and keep your content visible in AI answers. The post The Grand Bargain Is Broken: A New Framework For Managing Bot Traffic In The Age Of AI appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-09T18:08:08.668800+00:00"
+        },
+        {
+          "title": "30 AI Prompt Ideas & Examples For PPC (Updated November 2026) via @sejournal, @theshelleywalsh",
+          "url": "https://www.searchenginejournal.com/30-ai-prompt-ideas-examples-for-ppc-updated-november-2026/595065/",
+          "published_at": "2026-12-09T13:00:28+00:00",
+          "excerpt": "Explore 30 PPC prompts, including practical checks for recent bidding changes, AI Max traffic, generated ads, landing pages, and lead quality. The post 30 AI Prompt Ideas & Examples For PPC (Updated November 2026) appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-09T18:08:08.668800+00:00"
+        },
+        {
+          "title": "Google Published New Research On Blocking GEO AI SEO Spam via @sejournal, @martinibuster",
+          "url": "https://www.searchenginejournal.com/google-search-inject/600766/",
+          "published_at": "2026-12-09T12:33:15+00:00",
+          "excerpt": "Google's SearchInject research identifies a way to detect and exclude content intended to manipulate AI Search. The post Google Published New Research On Blocking GEO AI SEO Spam appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-09T18:08:08.668800+00:00"
+        },
+        {
+          "title": "AI Visibility Gaps: How To Turn A Backlog Into Shipped Fixes",
+          "url": "https://www.searchenginejournal.com/fix-ai-visibility-gaps-writesonic-spa/599786/",
+          "published_at": "2026-12-09T06:00:43+00:00",
+          "excerpt": "Which AI visibility gap should you fix first? See how to rank missing mentions, uncited pages, and technical issues, then check whether the fixes helped. The post AI Visibility Gaps: How To Turn A Backlog Into Shipped Fixes appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-09T18:08:08.668800+00:00"
+        },
+        {
+          "title": "Google Tests Ads For Early Research Questions In Search via @sejournal, @MattGSouthern",
+          "url": "https://www.searchenginejournal.com/google-nick-fox-discovery-ads-pilot/600671/",
+          "published_at": "2026-12-08T23:05:08+00:00",
+          "excerpt": "Google says it's piloting ads for early research questions and that rebuilding ads for AI search will take time. The post Google Tests Ads For Early Research Questions In Search appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-09T18:08:08.668800+00:00"
+        },
+        {
+          "title": "5 AI Search Predictions For 2026 Revisited – Fewer Clicks Was The Easy One via @sejournal, @chrisgreenseo",
+          "url": "https://www.searchenginejournal.com/how-did-my-2026-seo-aeo-geo-predictions-age/600429/",
+          "published_at": "2026-12-08T20:00:27+00:00",
+          "excerpt": "Five AI search predictions for 2026, checked against what happened. Fewer clicks was the easy call. Attribution, bots, and feeds proved harder. The post 5 AI Search Predictions For 2026 Revisited – Fewer Clicks Was The Easy One appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-09T18:08:08.668800+00:00"
+        },
+        {
+          "title": "Smart Bidding For Lead Gen – 3 Steps From Maximize Conversions To Target CPA",
+          "url": "https://www.searchenginejournal.com/the-lead-gen-smart-bidding-spectrum-how-to-balance-data-density-and-lead-quality/599337/",
+          "published_at": "2026-12-08T18:00:40+00:00",
+          "excerpt": "Use conversion volume and lag to decide when to switch to Target CPA in Google Ads and which lead stages should guide bidding. The post Smart Bidding For Lead Gen – 3 Steps From Maximize Conversions To Target CPA appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-09T18:08:08.668800+00:00"
+        },
+        {
+          "title": "Google Ads Is Getting Nano Banana 3, Google’s New Image Model via @sejournal, @MattGSouthern",
+          "url": "https://www.searchenginejournal.com/google-ads-nano-banana-3/600633/",
+          "published_at": "2026-12-08T17:00:22+00:00",
+          "excerpt": "Google says Nano Banana 3 can edit one object or line of text at a time. It's rolling out across products, including Google Ads. The post Google Ads Is Getting Nano Banana 3, Google’s New Image Model appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-09T18:08:08.668800+00:00"
+        },
+        {
           "title": "ChatGPT Business Hub Gives SMBs More Control, But Claiming Doesn’t Guarantee Visibility via @sejournal, @krystal_taing",
           "url": "https://www.searchenginejournal.com/chatgpt-business-hub-gives-smbs-more-control-but-claiming-doesnt-guarantee-visibility/598193/",
           "published_at": "2026-12-08T15:00:46+00:00",
@@ -13103,7 +13271,7 @@
           "fetched_at": "2026-12-08T15:44:23.080640+00:00"
         },
         {
-          "title": "What Still Works For Brand Discovery As AI Changes Search – Tim Soulo On Being ‘Discoverable’ via @sejournal, @lorenbaker",
+          "title": "AI Made Ahrefs’ Engineers Too Productive – Tim Soulo Says The New Problem Is Restraint via @sejournal, @lorenbaker",
           "url": "https://www.searchenginejournal.com/what-still-works-for-brand-discovery-as-ai-changes-search/599143/",
           "published_at": "2026-12-08T13:00:32+00:00",
           "excerpt": "Ahrefs CMO Tim Soulo on how search, attention, and word of mouth still drive brand discovery as AI changes how customers look for answers. The post What Still Works For Brand Discovery As AI Changes Search – Tim Soulo On Being ‘Discoverable’ appeared first on Search Engine Journ…",
@@ -13152,21 +13320,21 @@
           "fetched_at": "2026-12-07T15:52:07.540372+00:00"
         },
         {
-          "title": "39% Of Advertisers Are Losing Search Query Data – 45% Are Gaining It, IAB Finds via @sejournal, @gregjarboe",
+          "title": "Google Ads Search Terms Are Now An Estimate – 39% Of Advertisers See Less Query Data via @sejournal, @gregjarboe",
           "url": "https://www.searchenginejournal.com/39-of-advertisers-are-losing-search-query-data-45-are-gaining-it-iab-finds/599927/",
           "published_at": "2026-12-07T15:00:33+00:00",
           "excerpt": "Check how much of your Google Ads spend you can tie to search terms as advertisers report both gains and losses in query data. The post 39% Of Advertisers Are Losing Search Query Data – 45% Are Gaining It, IAB Finds appeared first on Search Engine Journal .",
           "fetched_at": "2026-12-07T15:52:07.540372+00:00"
         },
         {
-          "title": "The Week After Christmas Splits Retailers – 2 Years Of Data From 4 Brands",
+          "title": "Many Brands Cut Google Ads After Christmas – One Retailer’s Sales Rose 37%",
           "url": "https://www.searchenginejournal.com/the-week-after-christmas-splits-retailers-2-years-of-data-from-4-brands/596276/",
           "published_at": "2026-12-07T13:00:26+00:00",
           "excerpt": "Should you cut or keep search spend after Christmas? Store data from four ecommerce brands shows what separates them, and how to set budgets. The post The Week After Christmas Splits Retailers – 2 Years Of Data From 4 Brands appeared first on Search Engine Journal .",
           "fetched_at": "2026-12-07T15:52:07.540372+00:00"
         },
         {
-          "title": "GA4 Data For ChatGPT Ads: What OpenAI Imports From Your Property via @sejournal, @MattGSouthern",
+          "title": "Your Site-Wide AI CTR May Understate How Content Pages Do via @sejournal, @MattGSouthern",
           "url": "https://www.searchenginejournal.com/ga4-data-for-chatgpt-ads-what-openai-imports-from-your-property/600406/",
           "published_at": "2026-12-07T11:00:27+00:00",
           "excerpt": "A ChatGPT Ads beta links GA4 to Ads Manager for attribution comparisons. Connecting shares aggregate reports, purchase revenue included, across traffic sources. The post GA4 Data For ChatGPT Ads: What OpenAI Imports From Your Property appeared first on Search Engine Journal .",
@@ -13201,18 +13369,11 @@
           "fetched_at": "2026-12-07T15:52:07.540372+00:00"
         },
         {
-          "title": "Google Reveals AI Click Data & How It Picks Sources – SEO Pulse via @sejournal, @MattGSouthern",
+          "title": "Google Reveals AI Click Data & How It Picks Sources – SEO Pulse",
           "url": "https://www.searchenginejournal.com/seo-pulse-google-ai-click-data-how-it-picks-sources/600184/",
-          "published_at": "2026-12-05T13:00:00+00:00",
+          "published_at": "2026-12-05T00:00:00+00:00",
           "excerpt": "Search Console shows AI clicks, docs explain how AI search picks pages, and a 410 note, Favorites, and a Discover roadmap fill out the week. The post Google Reveals AI Click Data & How It Picks Sources – SEO Pulse appeared first on Search Engine Journal .",
           "fetched_at": "2026-12-05T13:32:37.706490+00:00"
-        },
-        {
-          "title": "Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore via @sejournal, @bngsrc",
-          "url": "https://www.searchenginejournal.com/query-intent-was-never-funnel-stage-ai-search-makes-it-hard-to-ignore/596720/",
-          "published_at": "2026-12-04T20:00:06+00:00",
-          "excerpt": "Plan content around the questions buyers need answered, as AI search exposes why query intent cannot reliably tell you their funnel stage. The post Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore appeared first on Search Engine Journal .",
-          "fetched_at": "2026-12-04T21:02:18.356665+00:00"
         },
         {
           "title": "Google’s Generative AI Click Reports In GSC: What You Can Do With This Information via @sejournal, @marie_haynes",
@@ -13255,6 +13416,13 @@
           "published_at": "2026-12-04T02:57:41+00:00",
           "excerpt": "A URL parameter marks UK clicks from AI Overviews and AI Mode, but shared links carry it too, so analytics segments need a referrer check. The post Google’s UK AI Click Tag Is Already Showing Up In Shared Links appeared first on Search Engine Journal .",
           "fetched_at": "2026-12-04T05:24:33.854290+00:00"
+        },
+        {
+          "title": "Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore",
+          "url": "https://www.searchenginejournal.com/query-intent-was-never-funnel-stage-ai-search-makes-it-hard-to-ignore/596720/",
+          "published_at": "2026-12-04T00:00:00+00:00",
+          "excerpt": "Plan content around the questions buyers need answered, as AI search exposes why query intent cannot reliably tell you their funnel stage. The post Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-04T21:02:18.356665+00:00"
         },
         {
           "title": "Google, OpenAI, And Microsoft Now Report AI Visibility, And Each One Counts Something Different via @sejournal, @DuaneForrester",
@@ -18667,6 +18835,13 @@
       "color": "#8b5cf6",
       "articles": [
         {
+          "title": "What is keyword intent? How to identify and use it",
+          "url": "https://www.semrush.com/blog/keyword-intent/",
+          "published_at": "2026-12-09T10:48:00+00:00",
+          "excerpt": "Learn what keyword search intent is, how to identify it from the full SERP and AI prompts, and how to turn intent data into content decisions.",
+          "fetched_at": "2026-12-09T18:08:13.448468+00:00"
+        },
+        {
           "title": "How to track changes in search demand with Semrush MCP",
           "url": "https://www.semrush.com/blog/track-changes-in-search-demand/",
           "published_at": "2026-12-08T10:13:00+00:00",
@@ -18700,6 +18875,13 @@
           "published_at": "2026-12-03T14:41:00+00:00",
           "excerpt": "AI reputation management fixes what chatbots get wrong about your brand. 57.5% of AI users have skipped a purchase over a chatbot‘s answer.",
           "fetched_at": "2026-12-04T05:24:36.977126+00:00"
+        },
+        {
+          "title": "Vlado Pavlik",
+          "url": "https://www.semrush.com/blog/user/vlado-pavlik/",
+          "published_at": "2026-12-03T00:00:00+00:00",
+          "excerpt": "SEO is how you earn visibility in search results and AI answers. Learn how to start in this guide.",
+          "fetched_at": "2026-08-05T13:30:54.878209+05:30"
         },
         {
           "title": "Semrush vs. Peec AI: Track prompts, or win them?",
@@ -18748,13 +18930,6 @@
           "url": "https://www.semrush.com/blog/user/carlos/",
           "published_at": "2026-12-01T00:00:00+00:00",
           "excerpt": "Keyword mapping is an SEO technique for assigning target terms to the corresponding pages on your site.",
-          "fetched_at": "2026-08-05T13:30:54.878209+05:30"
-        },
-        {
-          "title": "Vlado Pavlik",
-          "url": "https://www.semrush.com/blog/user/vlado-pavlik/",
-          "published_at": "2026-12-01T00:00:00+00:00",
-          "excerpt": "SEO is how you earn visibility in search results and AI answers. Learn how to start in this guide.",
           "fetched_at": "2026-08-05T13:30:54.878209+05:30"
         },
         {
@@ -18828,18 +19003,18 @@
           "fetched_at": "2026-08-19T14:18:14.635691+00:00"
         },
         {
-          "title": "Measure SEO and AI visibility together by topic: New in Semrush",
-          "url": "https://www.semrush.com/blog/measure-seo-ai-visibility-by-topic/",
-          "published_at": "2026-11-23T14:20:00+00:00",
-          "excerpt": "Keywords and prompts, measured together. See which topics you own across Google and AI answers, find your gaps, and benchmark competitors.",
-          "fetched_at": "2026-11-24T15:02:00.419989+00:00"
-        },
-        {
           "title": "AI citations to social media & UGC grew 52% on Google's AI platforms, fell 44% on ChatGPT",
           "url": "https://www.semrush.com/blog/ai-citations-social-media-ugc/",
           "published_at": "2026-11-23T00:00:00+00:00",
           "excerpt": "Social media and UGC content appears to play a role in AI search, but the growth of that role isn’t the same on every AI platform.",
           "fetched_at": "2026-11-23T15:03:19.326566+00:00"
+        },
+        {
+          "title": "Measure SEO and AI visibility together by topic: New in Semrush",
+          "url": "https://www.semrush.com/blog/measure-seo-ai-visibility-by-topic/",
+          "published_at": "2026-11-23T00:00:00+00:00",
+          "excerpt": "Keywords and prompts, measured together. See which topics you own across Google and AI answers, find your gaps, and benchmark competitors.",
+          "fetched_at": "2026-11-24T15:02:00.419989+00:00"
         },
         {
           "title": "Ecommerce SEO: 8 steps to grow visibility in search and AI",
@@ -20192,6 +20367,13 @@
       "color": "#6757d9",
       "articles": [
         {
+          "title": "Dreamdata limitations and why B2B teams move away from it",
+          "url": "https://www.factors.ai/blog/why-companies-switch-from-dreamdata",
+          "published_at": "2026-12-09T00:00:00+00:00",
+          "excerpt": "Evaluating Dreamdata? Before you sign or renew, see where it falls short in pricing, reporting flexibility, and cohort-level journey analysis.",
+          "fetched_at": "2026-12-09T18:08:15.249666+00:00"
+        },
+        {
           "title": "Apollo.io Pricing in 2027 and How Many Credits You Need",
           "url": "https://www.factors.ai/blog/apollo-pricing-and-costs",
           "published_at": "2026-12-06T00:00:00+00:00",
@@ -20788,6 +20970,13 @@
       "archive_titles_canonical": true,
       "color": "#178bd4",
       "articles": [
+        {
+          "title": "1,800 Pages per Lead: AI Crawl-to-Lead Ratio [600-Site Study]",
+          "url": "https://www.webfx.com/blog/ai/ai-crawl-to-lead-ratio/",
+          "published_at": "2026-12-07T06:38:09+00:00",
+          "excerpt": "The post 1,800 Pages per Lead: AI Crawl-to-Lead Ratio [600-Site Study] appeared first on WebFX .",
+          "fetched_at": "2026-12-09T18:08:16.296411+00:00"
+        },
         {
           "title": "What share of leads comes from AI search in 2026? A study of 1 billion website visits",
           "url": "https://www.webfx.com/blog/ai/ai-search-lead-statistics/",
@@ -21720,6 +21909,41 @@
       "color": "#34a853",
       "articles": [
         {
+          "title": "Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM",
+          "url": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
+          "published_at": "2026-12-09T00:00:00+00:00",
+          "excerpt": "Agent Development Kit (ADK) for Kotlin 2.0 brings graph-based workflow orchestration to the JVM with an idiomatic Kotlin DSL, typed function nodes, ClassifierNode routing, declarative retries, and human-in-the-loop checkpoints. Alongside workflow graphs, the release includes bid…",
+          "fetched_at": "2026-12-09T18:08:26.401088+00:00"
+        },
+        {
+          "title": "Optimizing Splash Attention with JAX and XLA on Ironwood (TPU v7x)",
+          "url": "https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/",
+          "published_at": "2026-12-08T00:00:00+00:00",
+          "excerpt": "This post explores how to optimize Splash Attention on Ironwood (TPU v7x) using standard JAX primitives and targeted XLA compiler co-design instead of custom low-level kernels. By leveraging declarative layout constraints, user-guided fusions, and multi-buffering, we achieved up…",
+          "fetched_at": "2026-12-09T18:08:26.401088+00:00"
+        },
+        {
+          "title": "Bringing Health AI to the Edge with MedGemma 2",
+          "url": "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
+          "published_at": "2026-12-08T00:00:00+00:00",
+          "excerpt": "MedGemma 2 E4B is now available for Google AI Edge, enabling developers to run multimodal, tool-enabled health AI models 100% offline with mixed-precision INT4 quantization (~4–5 GB active RAM). Developers can quickly prototype using pre-converted .litertlm checkpoints via LiteR…",
+          "fetched_at": "2026-12-09T18:08:26.401088+00:00"
+        },
+        {
+          "title": "Securing machine-to-machine access to Gemini Enterprise agents",
+          "url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
+          "published_at": "2026-12-08T00:00:00+00:00",
+          "excerpt": "This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three keyless authentication patterns—Direct Google Identity, Direct Workload Identity Federation (WI…",
+          "fetched_at": "2026-12-09T18:08:26.401088+00:00"
+        },
+        {
+          "title": "On-device structured decisions in Google AI Edge Gallery",
+          "url": "https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/",
+          "published_at": "2026-12-08T00:00:00+00:00",
+          "excerpt": "Discover how to run single-pass, on-device structured decisions (Boolean, Choice, and Score) in milliseconds using ML Kit and MediaPipe Tasks. Explore real-time AI Dino Run and Photo Check interactive showcases in Google AI Edge Gallery to evaluate decisions offline without per-…",
+          "fetched_at": "2026-12-09T18:08:26.401088+00:00"
+        },
+        {
           "title": "Longitudinal simulations for evaluating AI health agents",
           "url": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/",
           "published_at": "2026-12-07T00:00:00+00:00",
@@ -22480,6 +22704,132 @@
       ],
       "color": "#ea4335",
       "articles": [
+        {
+          "title": "Partnering with scientists and clinicians to advance cancer research",
+          "url": "https://blog.google/innovation-and-ai/technology/health/ai-cancer-research-partnerships/",
+          "published_at": "2026-12-09T17:00:00+00:00",
+          "excerpt": "Three images of medical scans and doctors",
+          "fetched_at": "2026-12-09T18:08:27.256553+00:00"
+        },
+        {
+          "title": "We’re co-designing an AI research assistant for policymakers.",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+          "published_at": "2026-12-09T17:00:00+00:00",
+          "excerpt": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+          "fetched_at": "2026-12-09T18:08:27.256553+00:00"
+        },
+        {
+          "title": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/",
+          "published_at": "2026-12-09T17:00:00+00:00",
+          "excerpt": "Google DeepMind and Cancer Research UK launch a data science fellowship to build agentic AI tools for cancer research. Get the details.",
+          "fetched_at": "2026-12-09T18:08:27.256553+00:00"
+        },
+        {
+          "title": "Discover 2026’s top movies and shows on Google TV",
+          "url": "https://blog.google/products-and-platforms/platforms/google-tv/google-tv-annual-recap-2026/",
+          "published_at": "2026-12-09T17:00:00+00:00",
+          "excerpt": "Illustration of the “Best of 2026” logo in Google colors surrounded by the different category icons.",
+          "fetched_at": "2026-12-09T18:08:27.256553+00:00"
+        },
+        {
+          "title": "7 ways to take the stress out of wedding planning with Gemini",
+          "url": "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/",
+          "published_at": "2026-12-09T17:00:00+00:00",
+          "excerpt": "Various wedding inspiration images and a Gemini prompt reading: \"Using the attached floor plan and guest list, build an interactive seating chart that seats guests based on the following conditions...\"",
+          "fetched_at": "2026-12-09T18:08:27.256553+00:00"
+        },
+        {
+          "title": "Bringing the Gemini agent to businesses everywhere",
+          "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+          "published_at": "2026-12-09T14:30:00+00:00",
+          "excerpt": "Video advertising the Gemini agent for businesses",
+          "fetched_at": "2026-12-09T18:08:27.256553+00:00"
+        },
+        {
+          "title": "Bringing a Google quantum computer to MIT’s campus",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
+          "published_at": "2026-12-09T11:30:00+00:00",
+          "excerpt": "four square images including a quantum computer, wires, a portion of a chip and water",
+          "fetched_at": "2026-12-09T18:08:27.256553+00:00"
+        },
+        {
+          "title": "How people searched in new ways in 2026",
+          "url": "https://blog.google/products-and-platforms/products/search/search-ai-transformation-2026/",
+          "published_at": "2026-12-09T08:01:00+00:00",
+          "excerpt": "Google icons in a blurred green, blue, and pink gradient",
+          "fetched_at": "2026-12-09T18:08:27.256553+00:00"
+        },
+        {
+          "title": "Year in Search 2026: Explore this year’s top trending searches.",
+          "url": "https://blog.google/products-and-platforms/products/search/year-in-search-2026/",
+          "published_at": "2026-12-09T08:01:00+00:00",
+          "excerpt": "Google's 2026 Year in Search reveals the top trending queries, from global sports moments to viral questions.",
+          "fetched_at": "2026-12-09T18:08:27.256553+00:00"
+        },
+        {
+          "title": "We’re welcoming new neighbors to London’s Platform 37 offices.",
+          "url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/were-welcoming-new-neighbors-to-londons-platform-37-offices/",
+          "published_at": "2026-12-09T08:00:00+00:00",
+          "excerpt": "Platform 37 Google Office Ground Floor",
+          "fetched_at": "2026-12-09T18:08:27.256553+00:00"
+        },
+        {
+          "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+          "published_at": "2026-12-08T17:00:00+00:00",
+          "excerpt": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+          "fetched_at": "2026-12-09T18:08:27.256553+00:00"
+        },
+        {
+          "title": "Create comics with Gemini Notebook.",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/",
+          "published_at": "2026-12-08T17:00:00+00:00",
+          "excerpt": "Turn your notes into comics with Google's Gemini Notebook and the Nano Banana 3 model. Customize styles and see how to create your own.",
+          "fetched_at": "2026-12-09T18:08:27.256553+00:00"
+        },
+        {
+          "title": "Nano Banana 3 comes to Google Pics, bringing layer-based editing and sharper visuals.",
+          "url": "https://blog.google/products-and-platforms/products/workspace/nano-banana-google-pics/",
+          "published_at": "2026-12-08T17:00:00+00:00",
+          "excerpt": "Google Pics now features Nano Banana 3, unlocking layer-based editing, sharper visuals, and one-click tools. See what's new.",
+          "fetched_at": "2026-12-09T18:08:27.256553+00:00"
+        },
+        {
+          "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+          "published_at": "2026-12-08T17:00:00+00:00",
+          "excerpt": "a YouTube video showing Nano Banana 3 in Gemini",
+          "fetched_at": "2026-12-09T18:08:27.256553+00:00"
+        },
+        {
+          "title": "Nano Banana 3 brings precise creative control to your images",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "published_at": "2026-12-08T17:00:00+00:00",
+          "excerpt": "an illustration of a person standing on a landscape with colorful carpets",
+          "fetched_at": "2026-12-09T18:08:27.256553+00:00"
+        },
+        {
+          "title": "Bringing Nano Banana 3 to Google Flow",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
+          "published_at": "2026-12-08T17:00:00+00:00",
+          "excerpt": "Video promoting Nano Banana 3 in Google Flow",
+          "fetched_at": "2026-12-09T18:08:27.256553+00:00"
+        },
+        {
+          "title": "Scaling AI solutions in accessibility, food security, health, and wildfires",
+          "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/ai-collaboratives-updates/",
+          "published_at": "2026-12-08T17:00:00+00:00",
+          "excerpt": "Collage of a wildfire map, cornstalk, person getting their blood pressure read, and a phone search",
+          "fetched_at": "2026-12-09T18:08:27.256553+00:00"
+        },
+        {
+          "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+          "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+          "published_at": "2026-12-08T17:00:00+00:00",
+          "excerpt": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+          "fetched_at": "2026-12-09T18:08:27.256553+00:00"
+        },
         {
           "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
           "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
