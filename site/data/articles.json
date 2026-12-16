@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T00:35:12.914597+00:00",
+  "last_updated": "2026-12-16T15:30:56.536244+00:00",
   "run_status": "success",
   "sources": {
     "ahrefs": {
@@ -4520,11 +4520,46 @@
       "color": "#18a66a",
       "articles": [
         {
+          "title": "Google Merchant Center introduces automated short product titles",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWFJwVW9lSjFYMG1NbGxjWEVUQndNeHoxeE1DOWJSOVhJWGc3OG50MXJsSURmZTg1YlhsVTBnOS0zN3E0QnNVVGxBMEFwVjRsT2VUVVh5cktOOXliVTNtQnRoZnBSaEY4dGVsUkhRb0U0aUJJZ2hnM1dKWWhwWDQzTnlaZWRpX3FOVWZtc1hPOVB1N1NhT3phYVlMVWdpLTViMVE?oc=5",
+          "published_at": "2026-12-15T19:46:50+00:00",
+          "excerpt": "Google Merchant Center introduces automated short product titles Search Engine Land",
+          "fetched_at": "2026-12-16T15:30:31.771153+00:00"
+        },
+        {
+          "title": "Google rolling out Insights in Search profiles globally",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZUl0bE1hbDZzMEF2WjlSQnRNLUVNak5UVFBpR2poNG9ZVWUza1NTV05EYmdYRkdNdUdpUzFGV09qNWpxcTNmVFVWcGlQcmF3eUVyVU5OVWR1SjJ2a2taZUdJR3FTczJfSGhmTmdkODF3amY2dnFEelM5TVFNamlkMjVjXzF4RHJaZm5WaENhblY3cDV1WHc?oc=5",
+          "published_at": "2026-12-15T17:14:20+00:00",
+          "excerpt": "Google rolling out Insights in Search profiles globally Search Engine Land",
+          "fetched_at": "2026-12-16T15:30:31.771153+00:00"
+        },
+        {
+          "title": "Google Ads to update healthcare and medicines advertising policy in January 2027",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNelpqUEdnWE5FNkZzNkJsVTVQRFoybXgteXpfNS1NWWpWejh0ODcxS1ZBYnpFWnl4eUlEU2FGSEpXc2Jrc2RBMFdvenZyR2hMZmNzaUEtOGhiblJJaFFnMGVQbzVwaUt3Zi05azFSWWZwVnBQNzFRcWFKdkhzSXZveTFNcmYxbkh4Q2pvQ1BNYTRQU0sxT0k4d2lzX3VOS1BLOG1MTnd4TWNVT09KSU5Dal9zdlhsYkU?oc=5",
+          "published_at": "2026-12-15T16:58:59+00:00",
+          "excerpt": "Google Ads to update healthcare and medicines advertising policy in January 2027 Search Engine Land",
+          "fetched_at": "2026-12-16T15:30:31.771153+00:00"
+        },
+        {
           "title": "GEO captures demand. It doesn’t create it.",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvN21WOG1KY2FEOFNvcDhJY20xaVdqUFc0ZXBRcDhZUjZWaHh0Zk5seW1Vazl5U204SW9FaFU4UjVFZDViN1RkR1hvcHp3cGRkekxrN0llWjZLYko4T3JXQ0g3Q1lfUQ?oc=5",
           "published_at": "2026-12-15T15:00:00+00:00",
           "excerpt": "GEO captures demand. It doesn’t create it. Search Engine Land",
           "fetched_at": "2026-12-16T00:34:53.300521+00:00"
+        },
+        {
+          "title": "Why falling organic traffic doesn’t mean SEO is failing",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUE0yelV6RXlTSXZyTld4RThFamVuZk5YaUszUlhOYzJJTFU4aEdaMlBJZTZic3g4VDVfbGtlS0U2ZURKY1hxVHlzRi14QmIwZGVtbE9NNTl0N2EzOU84TDVSVWtHeFlSQ21TelVxdTZ1SGNYbkhQQzR5aTJ5dHkxXw?oc=5",
+          "published_at": "2026-12-15T14:00:00+00:00",
+          "excerpt": "Why falling organic traffic doesn’t mean SEO is failing Search Engine Land",
+          "fetched_at": "2026-12-16T15:30:31.771153+00:00"
+        },
+        {
+          "title": "The new PPC job description: 6 skills that matter most",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeFFVNlJsa2h6cFlVclBSTGVFLTJMNXFsZWZaOW9XUmQ1M3dadHNkdGNDQ0ZrTWt6MkE2cGJwa29Odm1rYWJoUEFrUXlJNm5ZWVJpZDBuN0owbmhia0pZdGI3ZThMUENjNkcyc0dJaW1oOGdKVEFBOTdObnZqLUhmMjZ5aTQ?oc=5",
+          "published_at": "2026-12-15T13:00:00+00:00",
+          "excerpt": "The new PPC job description: 6 skills that matter most Search Engine Land",
+          "fetched_at": "2026-12-16T15:30:31.771153+00:00"
         },
         {
           "title": "70% of YouTube videos cited by Google AI have under 10,000 views: Report",
@@ -4548,11 +4583,25 @@
           "fetched_at": "2026-12-16T00:34:53.300521+00:00"
         },
         {
+          "title": "65% of U.S. searches end without a click to a website: Report",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTVZlQ1Jrc0lxc3dWMzlqcGdNWkVKVzBJUThjR2pycFF1SU1XaW00VGpOa0g2VDRMb0tONUpaQWJmS3ZIcmlabDIzSDZUWE9EZEFlU245cUxzVnpkLUx0MmRtZjVsUDJaX1c5X24xTWFyS2h5eFJPZWpCeTdQVWdFbjU5OA?oc=5",
+          "published_at": "2026-12-14T16:42:25+00:00",
+          "excerpt": "65% of U.S. searches end without a click to a website: Report Search Engine Land",
+          "fetched_at": "2026-12-16T15:30:31.771153+00:00"
+        },
+        {
           "title": "5 priorities for building a search strategy in 2027",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOUZ0ejFDU0dXTElhTWVZRnFmallwUHBzSUVwUF9OaDZPTVBkak1YbUo4RkhRbEE1WWRvcDlleVR0QWUyU0F2NFQtU05lMzZRakZZb3k0cFdoa0tQSDBTaW44MWtpX3g4S0dQVU55b3BDT2NMZVpKSzEteXJVbzBXSzl3?oc=5",
           "published_at": "2026-12-14T15:00:00+00:00",
           "excerpt": "5 priorities for building a search strategy in 2027 Search Engine Land",
           "fetched_at": "2026-12-14T21:18:23.105510+00:00"
+        },
+        {
+          "title": "Google shares guide to adjusting Smart Bidding strategies for growth and efficiency",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLUlGN1ZRTVpPcWF6MXdhQ1V0QlZNZjB6YU5qamlxU3kzQTlwclBtVkJjXzUtUk1pTHQwMFdMNHVVckdnNDJ1X3ZtNTdyXzVPelFORVF3R3p4UTJkVE42bzR2cV9WYVMxLTg2czA0RzVnM19Wa2QwZHpLYTcwSzZYQ1M1UUFtLVlaVEYwQkp0VHAxWU4xYTRpLWRvdDZhOGlDcXdEZTJNOUpJLUotWm1ITFBRTXNvaG1MdUs4?oc=5",
+          "published_at": "2026-12-14T14:45:31+00:00",
+          "excerpt": "Google shares guide to adjusting Smart Bidding strategies for growth and efficiency Search Engine Land",
+          "fetched_at": "2026-12-16T15:30:31.771153+00:00"
         },
         {
           "title": "Can ChatGPT read your website? Build your own AI bot access checker",
@@ -4947,13 +4996,6 @@
           "fetched_at": "2026-12-05T13:32:26.789459+00:00"
         },
         {
-          "title": "What AI Overviews mean for every stage of the paid search funnel",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMnpaaTBaMjhqMFZHcTgzY1pWTDl5alRQcGd0TWIybW8zLVB0M1g3cnB3WTNNdmJFZS00eHZfczZ5ejlRaWtYcS1iV3lFTnpyRkk3NlBHanV0ZnN4YllNamNOYklhNzBfU3AzSThoV0t6QXpYX2lpbTh5NnJySkpSb193OFVDTlg3Zk5BRGMwclJUU29DSTU1WXpBRXNCQVhUcWc?oc=5",
-          "published_at": "2026-12-03T15:00:00+00:00",
-          "excerpt": "What AI Overviews mean for every stage of the paid search funnel Search Engine Land",
-          "fetched_at": "2026-12-04T05:24:22.355278+00:00"
-        },
-        {
           "title": "Before you buy ChatGPT ads, fix what AI says about you",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUjJFcm4wTEQtNFZ3czd1b3NWVXN6RGNWUm1sMUlmZjc3U1dpSnNoRlhLTjk1QVcySDEtRmxvOVYtdS1zQU5salRha1ZhaC1ZckJWMWp3YXdYM0F3dzZmcEZRVmoyRjVITDF6d0lBZ21aTEVWNDY2R1c1U1lEQnM0VWdhTjRTRTFn?oc=5",
           "published_at": "2026-12-03T14:00:00+00:00",
@@ -4972,6 +5014,13 @@
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQU2Vqc0daVmxGMUlwS3lnWkNibUJaWXlVMGNZMUJfYzFYZlNNZXRiaHpWcmVHVmdMQlQwU2FRSEFDMGQySHZxWWpPRlpadVpzdHI1WXBKSGNHd3hBbjZGVmM3Z01RSTI5UlR6eVoxZExRWWFyNGROaUpLWERyYWI2RA?oc=5",
           "published_at": "2026-12-03T08:00:00+00:00",
           "excerpt": "Google’s new AI search metrics: What they can (and can’t) tell you Search Engine Land",
+          "fetched_at": "2026-12-04T05:24:22.355278+00:00"
+        },
+        {
+          "title": "What AI Overviews mean for every stage of the paid search funnel",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMnpaaTBaMjhqMFZHcTgzY1pWTDl5alRQcGd0TWIybW8zLVB0M1g3cnB3WTNNdmJFZS00eHZfczZ5ejlRaWtYcS1iV3lFTnpyRkk3NlBHanV0ZnN4YllNamNOYklhNzBfU3AzSThoV0t6QXpYX2lpbTh5NnJySkpSb193OFVDTlg3Zk5BRGMwclJUU29DSTU1WXpBRXNCQVhUcWc?oc=5",
+          "published_at": "2026-12-03T08:00:00+00:00",
+          "excerpt": "What AI Overviews mean for every stage of the paid search funnel Search Engine Land",
           "fetched_at": "2026-12-04T05:24:22.355278+00:00"
         },
         {
@@ -5038,13 +5087,6 @@
           "fetched_at": "2026-12-01T22:54:56.749269+00:00"
         },
         {
-          "title": "Internal site search is your new landing page: An optimization playbook for AI referral traffic",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd3BtYTRTUlpseUNmNjBCQ2Iwb0J1bkJCUHFsbjRGaW9oV3hoM0phN0xlQnRZNlZsX09uQ3ZfV2JzYU1TQ0oycUJqVHFjaTZxMmtOdTBGYzhkWUhURlgxX2lBcUVvNElLNVpjb1pXZk9pQ2tMQXktUFpuSl82ODRxM0VMR0trVnM4cjZRR28xSVduRmtoY2JZU1NTVk9tRXpOWnE3bUxn?oc=5",
-          "published_at": "2026-12-01T18:23:24+00:00",
-          "excerpt": "Internal site search is your new landing page: An optimization playbook for AI referral traffic Search Engine Land",
-          "fetched_at": "2026-12-01T22:54:56.749269+00:00"
-        },
-        {
           "title": "Google simplifies YouTube and Discover Feed ad requirements",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY1hLY3hmZTZacFdSWnZocks2YU1BYkpTWTdOU3ZSWC00aEczWlBVcVZFQkRHSEhoOFdVbTZrWUV0MjV5TXpLc1Utc3BYUVp3Q2tTanhKcTM1dGV2ek5ycXltaHRMTC00SXBvaVJDVk1PM005eV9uVC1BZEFXRnB2XzlUcmFVX2U5UnJocjk4VEpwbm16ZUhvWmpPbw?oc=5",
           "published_at": "2026-12-01T17:57:38+00:00",
@@ -5073,13 +5115,6 @@
           "fetched_at": "2026-12-01T22:54:56.749269+00:00"
         },
         {
-          "title": "Google Search Profiles rolls out globally and gains insights analytics",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWnFhR1EwM0RYR3FoRXcxeWtXVDZyR2lCTGp4b29wdmNCYVE4eDk1ckgwc3Ytc0ZzenJLdzlXN2VjdkRSR1ZRUDlXSVhzUUgyTklheGZybXRCSzA1aVY5ZElTQTZWaTlMTkducV9HYWtuLXBGVGJWbmM4U0htVmlraE9KZ09adkMyZW0tUGd6ektZV012V2prS1o2ckVETEpiWk55a1RGVkNoZw?oc=5",
-          "published_at": "2026-12-01T13:30:00+00:00",
-          "excerpt": "Google Search Profiles rolls out globally and gains insights analytics Search Engine Land",
-          "fetched_at": "2026-12-01T22:54:56.749269+00:00"
-        },
-        {
           "title": "Google Search & Discover Favorites replaces preferred sources and follow",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMWlVWjZmcG4zbHRveWJMRkNOTzVvZVJTbWRXVU16Y1J3RGVRbUdlalZyN19fSlMyZVJZbERxbmJabXBCQWZZdGtIU3NWcjFiblFBLUMyaG5aUXUyV2hxZFF1c1VrNjJFdEo5TjRzZG1aQUN0WDZkUUZFX3I0dXp1MHJqUFFSdEdwd2g0eW1POE83QWRoemV2UDRNcWlwZGpWTWxzYTJzWXVwZw?oc=5",
           "published_at": "2026-12-01T13:30:00+00:00",
@@ -5098,6 +5133,20 @@
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS3JYajdrckdIT0hmQU1zUl9yaUNkN3pWOUVKeGxhQlZkRzRvOURpTEZhZFF4ZzNHVzcwUkVqbUlLdm1sd0tqeDlVNVFzMlFadnhJTjhxQi0yOTB0RWIwVmNObm9Za2VLZkEweUV4UzJuQ2toQy1YWUY2YUVDYktzNW5LQ3hfb0I0eXF3SUZwNHJkZ0F1TG5Dd1hpdWxvVllQcWNQVVhsZ0RaSFVwYUc3Qg?oc=5",
           "published_at": "2026-12-01T08:00:00+00:00",
           "excerpt": "Google Search Console adds AI click data, query groups, impression share & more Search Engine Land",
+          "fetched_at": "2026-12-01T22:54:56.749269+00:00"
+        },
+        {
+          "title": "Internal site search is your new landing page: An optimization playbook for AI referral traffic",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd3BtYTRTUlpseUNmNjBCQ2Iwb0J1bkJCUHFsbjRGaW9oV3hoM0phN0xlQnRZNlZsX09uQ3ZfV2JzYU1TQ0oycUJqVHFjaTZxMmtOdTBGYzhkWUhURlgxX2lBcUVvNElLNVpjb1pXZk9pQ2tMQXktUFpuSl82ODRxM0VMR0trVnM4cjZRR28xSVduRmtoY2JZU1NTVk9tRXpOWnE3bUxn?oc=5",
+          "published_at": "2026-12-01T08:00:00+00:00",
+          "excerpt": "Internal site search is your new landing page: An optimization playbook for AI referral traffic Search Engine Land",
+          "fetched_at": "2026-12-01T22:54:56.749269+00:00"
+        },
+        {
+          "title": "Google Search Profiles rolls out globally and gains insights analytics",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWnFhR1EwM0RYR3FoRXcxeWtXVDZyR2lCTGp4b29wdmNCYVE4eDk1ckgwc3Ytc0ZzenJLdzlXN2VjdkRSR1ZRUDlXSVhzUUgyTklheGZybXRCSzA1aVY5ZElTQTZWaTlMTkducV9HYWtuLXBGVGJWbmM4U0htVmlraE9KZ09adkMyZW0tUGd6ektZV012V2prS1o2ckVETEpiWk55a1RGVkNoZw?oc=5",
+          "published_at": "2026-12-01T08:00:00+00:00",
+          "excerpt": "Google Search Profiles rolls out globally and gains insights analytics Search Engine Land",
           "fetched_at": "2026-12-01T22:54:56.749269+00:00"
         },
         {
@@ -13453,6 +13502,34 @@
       "color": "#2458d3",
       "articles": [
         {
+          "title": "Google Sent A Smaller Share Of Verified Bot Traffic In 2026 via @sejournal, @MattGSouthern",
+          "url": "https://www.searchenginejournal.com/google-verified-bot-traffic-share-2026/601714/",
+          "published_at": "2026-12-16T14:00:45+00:00",
+          "excerpt": "New year-end bot data shows Google's share of verified bot traffic shrank, while search and AI training crawlers reached similar shares. The post Google Sent A Smaller Share Of Verified Bot Traffic In 2026 appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-16T15:30:45.164863+00:00"
+        },
+        {
+          "title": "AI SEO Tip: Google AI Search Likes Fresh Evergreen Content via @sejournal, @martinibuster",
+          "url": "https://www.searchenginejournal.com/ai-seo-tip-google-ai-search-likes-fresh-evergreen-content/601771/",
+          "published_at": "2026-12-16T13:16:20+00:00",
+          "excerpt": "Why evergreen articles can rank in Google's AI Overviews in less than 24 hours. The post AI SEO Tip: Google AI Search Likes Fresh Evergreen Content appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-16T15:30:45.164863+00:00"
+        },
+        {
+          "title": "Don’t Turn Off Paid Media On Dec. 26 – A Q5 Playbook For Post-Holiday Sales via @sejournal, @tonyadam",
+          "url": "https://www.searchenginejournal.com/dont-turn-off-paid-media-on-dec-26-a-q5-playbook-for-post-holiday-sales/601300/",
+          "published_at": "2026-12-16T13:00:16+00:00",
+          "excerpt": "Keep post-Christmas ads running to reach gift card shoppers and avoid spending January getting Google and Meta campaigns back up to speed. The post Don’t Turn Off Paid Media On Dec. 26 – A Q5 Playbook For Post-Holiday Sales appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-16T15:30:45.164863+00:00"
+        },
+        {
+          "title": "ChatGPT Business Hub Guide Says Agents Can Publish Automatically via @sejournal, @MattGSouthern",
+          "url": "https://www.searchenginejournal.com/chatgpt-business-hub-agents-publish-automatically/601707/",
+          "published_at": "2026-12-16T01:40:40+00:00",
+          "excerpt": "ChatGPT's Business Hub guide now says eligible agents can publish automatically. It also documents new routes in for local businesses and site owners. The post ChatGPT Business Hub Guide Says Agents Can Publish Automatically appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-16T15:30:45.164863+00:00"
+        },
+        {
           "title": "Google Ads Adds AI Max Filters & A Final URL Suffix Banner via @sejournal, @MattGSouthern",
           "url": "https://www.searchenginejournal.com/google-ads-adds-ai-max-filters-a-final-url-suffix-banner/601690/",
           "published_at": "2026-12-15T19:14:43+00:00",
@@ -13565,24 +13642,10 @@
           "fetched_at": "2026-12-12T19:53:59.502047+00:00"
         },
         {
-          "title": "Google Expands UCP Checkout To YouTube Ads And More Platforms via @sejournal, @brookeosmundson",
-          "url": "https://www.searchenginejournal.com/google-expands-ucp-checkout-youtube-ads-ecommerce-platforms/601252/",
-          "published_at": "2026-12-11T21:08:29+00:00",
-          "excerpt": "Google expands Universal Commerce Protocol (UCP) checkout to YouTube Ads. Learn about campaign eligibility, ecommerce integrations, and conversion tracking implications for advertisers. The post Google Expands UCP Checkout To YouTube Ads And More Platforms appeared first on Sear…",
-          "fetched_at": "2026-12-12T19:53:59.502047+00:00"
-        },
-        {
           "title": "Publisher Traffic During Google’s November Core Update – U.K. State Of Publishing 2026",
           "url": "https://www.searchenginejournal.com/publisher-traffic-during-googles-november-core-update-u-k-state-of-publishing-2026/600763/",
           "published_at": "2026-12-11T20:00:51+00:00",
           "excerpt": "Fifty-two U.K. publishers recorded 972 million visits in November. Regional news sites fell 7.4%, digital publishers rose 8.2%, and Google's core update rolled out mid-month. The post Publisher Traffic During Google’s November Core Update – U.K. State Of Publishing 2026 appeared…",
-          "fetched_at": "2026-12-11T21:07:57.708367+00:00"
-        },
-        {
-          "title": "YouTube Says Culture Starts Online – Paid Search Teams Hear About It Last via @sejournal, @gregjarboe",
-          "url": "https://www.searchenginejournal.com/youtube-says-culture-starts-online-paid-search-teams-hear-about-it-last/600507/",
-          "published_at": "2026-12-11T18:00:06+00:00",
-          "excerpt": "YouTube's Culture & Trends report maps where demand builds before it becomes a keyword. Here's how PPC teams use it, and which numbers to check. The post YouTube Says Culture Starts Online – Paid Search Teams Hear About It Last appeared first on Search Engine Journal .",
           "fetched_at": "2026-12-11T21:07:57.708367+00:00"
         },
         {
@@ -13619,6 +13682,20 @@
           "published_at": "2026-12-11T05:05:47+00:00",
           "excerpt": "Updated Google search rater guidelines add a section on outdated content, covering fake dates and when old pages can still earn high ratings. The post Google’s Rater Guidelines Add Guidance On Old Pages & Fake Dates appeared first on Search Engine Journal .",
           "fetched_at": "2026-12-11T21:07:57.708367+00:00"
+        },
+        {
+          "title": "YouTube Says Culture Starts Online – Paid Search Teams Hear About It Last",
+          "url": "https://www.searchenginejournal.com/youtube-says-culture-starts-online-paid-search-teams-hear-about-it-last/600507/",
+          "published_at": "2026-12-11T00:00:00+00:00",
+          "excerpt": "YouTube's Culture & Trends report maps where demand builds before it becomes a keyword. Here's how PPC teams use it, and which numbers to check. The post YouTube Says Culture Starts Online – Paid Search Teams Hear About It Last appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-11T21:07:57.708367+00:00"
+        },
+        {
+          "title": "Google Expands UCP Checkout To YouTube Ads And More Platforms",
+          "url": "https://www.searchenginejournal.com/google-expands-ucp-checkout-youtube-ads-ecommerce-platforms/601252/",
+          "published_at": "2026-12-11T00:00:00+00:00",
+          "excerpt": "Google expands Universal Commerce Protocol (UCP) checkout to YouTube Ads. Learn about campaign eligibility, ecommerce integrations, and conversion tracking implications for advertisers. The post Google Expands UCP Checkout To YouTube Ads And More Platforms appeared first on Sear…",
+          "fetched_at": "2026-12-12T19:53:59.502047+00:00"
         },
         {
           "title": "11 Common Robots.txt Issues And How To Fix Them via @sejournal, @TaylorDanRW",
@@ -20918,6 +20995,13 @@
           "published_at": "2026-12-15T00:00:00+00:00",
           "excerpt": "HubSpot data enrichment won't add new accounts, people or buying signals. See which fields it fills, why records stay blank and how to cover the gaps.",
           "fetched_at": "2026-12-16T00:35:07.802779+00:00"
+        },
+        {
+          "title": "How to Sync HubSpot Lists to LinkedIn Audiences (and What Native Sync Misses)",
+          "url": "https://www.factors.ai/blog/sync-hubspot-lists-to-linkedin-audiences",
+          "published_at": "2026-12-15T00:00:00+00:00",
+          "excerpt": "How to sync HubSpot lists to LinkedIn audiences, why non-marketing contacts never make it across, and how to target accounts that aren't in HubSpot yet.",
+          "fetched_at": "2026-12-16T15:30:52.382391+00:00"
         },
         {
           "title": "Dreamdata limitations and why B2B teams move away from it",
