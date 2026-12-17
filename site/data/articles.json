@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T11:07:23.767153+00:00",
+  "last_updated": "2026-12-17T17:58:55.805592+00:00",
   "run_status": "success",
   "sources": {
     "ahrefs": {
@@ -40,6 +40,13 @@
       "archive_titles_canonical": true,
       "color": "#ff6b35",
       "articles": [
+        {
+          "title": "7 Ways to Reverse Engineer Any Company’s Marketing (Traffic Explorer Use Cases)",
+          "url": "https://ahrefs.com/blog/traffic-explorer-use-cases/",
+          "published_at": "2026-12-17T12:05:06+00:00",
+          "excerpt": "Now you can go beyond organic search, and estimate almost any website’s performance across other crucial online channels: AI, social, paid ads, display, email, newsletters, referrals, and direct. Find your competitor’s hottest social content, track down the niche communities ear…",
+          "fetched_at": "2026-12-17T17:58:29.103429+00:00"
+        },
         {
           "title": "Everything Old in SEO Is New Again",
           "url": "https://ahrefs.com/blog/everything-old-in-seo-is-new-again/",
@@ -4660,6 +4667,13 @@
           "fetched_at": "2026-12-16T15:30:31.771153+00:00"
         },
         {
+          "title": "Your guide to easy affiliate marketing for beginners",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZNkNJem5hdTlHWmx2WERLVWJTZ05ESF91aHNsbVRRZmdfSklpSHpibHdxMENOVTJBaXMxY05LbENUWWhlWWhVd3p6dlRNWTNkaTNiQ1NaekJpaEtpRmVDbGpWQk5pd3VtYUhqel9IcU1KZ3hPMmJz?oc=5",
+          "published_at": "2026-12-14T16:30:31+00:00",
+          "excerpt": "Your guide to easy affiliate marketing for beginners Search Engine Land",
+          "fetched_at": "2026-12-17T17:58:30.392888+00:00"
+        },
+        {
           "title": "5 priorities for building a search strategy in 2027",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOUZ0ejFDU0dXTElhTWVZRnFmallwUHBzSUVwUF9OaDZPTVBkak1YbUo4RkhRbEE1WWRvcDlleVR0QWUyU0F2NFQtU05lMzZRakZZb3k0cFdoa0tQSDBTaW44MWtpX3g4S0dQVU55b3BDT2NMZVpKSzEteXJVbzBXSzl3?oc=5",
           "published_at": "2026-12-14T15:00:00+00:00",
@@ -4879,7 +4893,7 @@
         {
           "title": "Google reveals the top trending searches of 2026",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZT3dzN0pEcWFBTEZTYy1RbHd5eHM4TEE5R1lpMFR1YjFwMl9DNFY1SkFaMXNnWXNUeDhlb1M2cGx3c2lRU2JOVzk4eW1zb0hfejhlY05xNGNtR3V0QlBCcnRhUThJcHg5dGFxWEx0MXRvUkctU01KRA?oc=5",
-          "published_at": "2026-12-09T08:01:00+00:00",
+          "published_at": "2026-12-09T08:00:00+00:00",
           "excerpt": "Google reveals the top trending searches of 2026 Search Engine Land",
           "fetched_at": "2026-12-09T18:07:56.222485+00:00"
         },
@@ -4975,13 +4989,6 @@
           "fetched_at": "2026-12-08T15:44:12.233801+00:00"
         },
         {
-          "title": "Google prepares to bring ads to the Gemini app",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdk9jU0lSXzJYLS1qVTNUXzlDQkV5OVBZd3huTUpUR0xpZW5uTjl5a19xYV8xdmxHaXRVWVYtNDBEWHBlYVVSclhIVjFxRzJ2S19rY0FVdG5hcVFDQnNHSFlIaWk2MFl5UDM0WEJtU0hBcTNQUWZJbFlQenpfYzg2QTVpa0FsWFJsd1E?oc=5",
-          "published_at": "2026-12-07T16:04:57+00:00",
-          "excerpt": "Google prepares to bring ads to the Gemini app Search Engine Land",
-          "fetched_at": "2026-12-08T15:44:12.233801+00:00"
-        },
-        {
           "title": "What should AI search do with products you can’t buy anymore?",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42Q0kxbHJIcW9kc2JyVG9sNGgyLVB2UDE4cUlLcnhmMXFBa0ItRkJBY0c1OHZVTEQyNWJWYWZzNzdlaU9TNDYybmpUR2dHVTNZX3lFZExzcG1JQXVDT21EeDA0bDJPalBmMVIxZDdzb1Q?oc=5",
           "published_at": "2026-12-07T16:00:00+00:00",
@@ -5001,6 +5008,13 @@
           "published_at": "2026-12-07T13:00:00+00:00",
           "excerpt": "How to holiday-proof your ad accounts Search Engine Land",
           "fetched_at": "2026-12-09T18:07:56.222485+00:00"
+        },
+        {
+          "title": "Google prepares to bring ads to the Gemini app",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdk9jU0lSXzJYLS1qVTNUXzlDQkV5OVBZd3huTUpUR0xpZW5uTjl5a19xYV8xdmxHaXRVWVYtNDBEWHBlYVVSclhIVjFxRzJ2S19rY0FVdG5hcVFDQnNHSFlIaWk2MFl5UDM0WEJtU0hBcTNQUWZJbFlQenpfYzg2QTVpa0FsWFJsd1E?oc=5",
+          "published_at": "2026-12-07T08:00:00+00:00",
+          "excerpt": "Google prepares to bring ads to the Gemini app Search Engine Land",
+          "fetched_at": "2026-12-08T15:44:12.233801+00:00"
         },
         {
           "title": "What Google’s new AI search click data reveals across 52 websites",
@@ -5374,13 +5388,6 @@
           "fetched_at": "2026-11-26T14:05:37.453790+00:00"
         },
         {
-          "title": "How many products does an ecommerce category page need? Data from 100 stores",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWnhWSXJoVHk1Z1RYTXJjQ3RTZzJiV1JGbk5nTFBkVnlwVHNyWWNPMTZWYWZUOFE1ZzRlNTUxcGhPNUdIcW9EbjV3d2lPWE1OOGlHc3k4WDN0MHdQckJTck5pelhCbDdIbWIzNGI4bDB1dmpnYmNWWkw4QUdMMEZMeDVyU3U2b1lyaTBR?oc=5",
-          "published_at": "2026-11-24T14:00:00+00:00",
-          "excerpt": "How many products does an ecommerce category page need? Data from 100 stores Search Engine Land",
-          "fetched_at": "2026-11-25T14:41:42.158355+00:00"
-        },
-        {
           "title": "How to use prediction intervals to forecast organic traffic",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWTdOSTM3dE5wV29aYjRyd0lDT0JEQ1lrcTROOWlwblZUX2RRMHZmQUZYWVFuUEVTTllNTlRoRUk5QmlZX3BIcFlzNnVQWVJzWnlyN3dUdkE5cE42aXh5X2pnVjR1Qmc1ZDN5REVRSnlabXA1dVFuUFprN0pQeHgzYkt1ZnV2X2lq?oc=5",
           "published_at": "2026-11-24T13:00:00+00:00",
@@ -5420,6 +5427,13 @@
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSDhhNGx6OHJwVExGVkdLaXFPN2t3bFNhZnBkclNfMVVCZjB0UUpqaGNkUWFjcFdTRXF2YUY1Z3BiT2RjU3llRWdhbmpVUlZzX1pBYUNRcHdVX0kxM1FsT1V6STJQbmFPZGc2WlAzZjRUWThqdVEzNDhwZzRYSUZKQzFQQURVQmtpeGtmUnlKSkZBNnVmNU9oTEpUeW1uVTN0RWZzNy1iOTNmVlpuTS1ZU0k0REpTLXp0Znc?oc=5",
           "published_at": "2026-11-24T08:00:00+00:00",
           "excerpt": "Google preannounces December 2026 core update Search Engine Land",
+          "fetched_at": "2026-11-25T14:41:42.158355+00:00"
+        },
+        {
+          "title": "How many products does an ecommerce category page need? Data from 100 stores",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWnhWSXJoVHk1Z1RYTXJjQ3RTZzJiV1JGbk5nTFBkVnlwVHNyWWNPMTZWYWZUOFE1ZzRlNTUxcGhPNUdIcW9EbjV3d2lPWE1OOGlHc3k4WDN0MHdQckJTck5pelhCbDdIbWIzNGI4bDB1dmpnYmNWWkw4QUdMMEZMeDVyU3U2b1lyaTBR?oc=5",
+          "published_at": "2026-11-24T08:00:00+00:00",
+          "excerpt": "How many products does an ecommerce category page need? Data from 100 stores Search Engine Land",
           "fetched_at": "2026-11-25T14:41:42.158355+00:00"
         },
         {
@@ -13565,6 +13579,20 @@
       "color": "#2458d3",
       "articles": [
         {
+          "title": "Google Now Counts The Clicks From AI Answers – I Said It Wouldn’t via @sejournal, @DuaneForrester",
+          "url": "https://www.searchenginejournal.com/google-now-counts-the-clicks-from-ai-answers-i-said-it-wouldnt/601378/",
+          "published_at": "2026-12-17T16:00:56+00:00",
+          "excerpt": "Google now counts three of five steps between an AI answer and revenue. Here is where Search Console's AI click data stops. The post Google Now Counts The Clicks From AI Answers – I Said It Wouldn’t appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-17T17:58:43.657367+00:00"
+        },
+        {
+          "title": "What To Keep & Drop In AI Search For 2027 – Google, ChatGPT & Agents via @sejournal, @MattGSouthern",
+          "url": "https://www.searchenginejournal.com/what-to-keep-drop-in-ai-search-for-2027-google-chatgpt-agents/601602/",
+          "published_at": "2026-12-17T13:00:13+00:00",
+          "excerpt": "SEJ panelists sort this year's AI search changes into what to keep and drop next year, from tracking and ads to agents and brand pages. The post What To Keep & Drop In AI Search For 2027 – Google, ChatGPT & Agents appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-17T17:58:43.657367+00:00"
+        },
+        {
           "title": "Google Rank Trackers Hit A Sign-In Wall After 30 Results via @sejournal, @MattGSouthern",
           "url": "https://www.searchenginejournal.com/google-rank-trackers-hit-a-sign-in-wall-after-30-results/601921/",
           "published_at": "2026-12-17T01:36:10+00:00",
@@ -19528,6 +19556,13 @@
       "color": "#8b5cf6",
       "articles": [
         {
+          "title": "Create an AI Brand Visibility Report [+ Template]",
+          "url": "https://www.semrush.com/blog/create-ai-seo-search-marketing-report/",
+          "published_at": "2026-12-17T10:24:00+00:00",
+          "excerpt": "Pair AI share of voice, citations, and sentiment with GA4 conversions in one report leadership can act on. Free template and Semrush steps included.",
+          "fetched_at": "2026-09-02T16:43:08.063580+00:00"
+        },
+        {
           "title": "What is answer engine optimization (and how to do it)",
           "url": "https://www.semrush.com/blog/answer-engine-optimization/",
           "published_at": "2026-12-17T09:59:00+00:00",
@@ -19684,7 +19719,7 @@
         {
           "title": "How to choose an AI visibility platform with a pilot test",
           "url": "https://www.semrush.com/blog/choosing-ai-visibility-provider/",
-          "published_at": "2026-12-02T12:23:00+00:00",
+          "published_at": "2026-12-02T00:00:00+00:00",
           "excerpt": "Learn how to choose an AI visibility platform with a one-week pilot: what to check, what to ask in demos, and a free scorecard to compare your list.",
           "fetched_at": "2026-12-03T04:02:50.288733+00:00"
         },
@@ -20303,13 +20338,6 @@
           "published_at": "2026-09-03T00:00:00+00:00",
           "excerpt": "Use long-tail keywords to drive quality traffic to your site from search and AI. Here’s how.",
           "fetched_at": "2026-09-03T16:34:16.548789+00:00"
-        },
-        {
-          "title": "Create an AI Brand Visibility Report [+ Template]",
-          "url": "https://www.semrush.com/blog/create-ai-seo-search-marketing-report/",
-          "published_at": "2026-09-02T00:00:00+00:00",
-          "excerpt": "Pair AI share of voice, citations, and sentiment with GA4 conversions in one report leadership can act on. Free template and Semrush steps included.",
-          "fetched_at": "2026-09-02T16:43:08.063580+00:00"
         },
         {
           "title": "How to prepare your site for AI agents",
@@ -22728,6 +22756,13 @@
       "color": "#34a853",
       "articles": [
         {
+          "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
+          "url": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
+          "published_at": "2026-12-17T00:00:00+00:00",
+          "excerpt": "Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators without standing up a standalone A2A server. This guide covers the managed A2A 0.3.0 (HTTP+JSON) pr…",
+          "fetched_at": "2026-12-17T17:58:54.935369+00:00"
+        },
+        {
           "title": "Evaluating sandbox agents with Harbor on Gemini platform",
           "url": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
           "published_at": "2026-12-16T00:00:00+00:00",
@@ -23572,6 +23607,48 @@
       ],
       "color": "#ea4335",
       "articles": [
+        {
+          "title": "Google.org supports pediatric literacy in Georgia.",
+          "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/wellstar-small-talk-georgia-literacy/",
+          "published_at": "2026-12-17T17:00:00+00:00",
+          "excerpt": "Google.org is granting $2M to expand Wellstar's Small TALK pediatric literacy program across Georgia. See how this funding helps families.",
+          "fetched_at": "2026-12-17T17:58:55.802376+00:00"
+        },
+        {
+          "title": "Google Play introduced more ways to reach, build, and grow in 2026.",
+          "url": "https://blog.google/products-and-platforms/platforms/google-play/2026-wrapped/",
+          "published_at": "2026-12-17T17:00:00+00:00",
+          "excerpt": "Google Play grew in 2026 with features like Play Shorts, Ask Play, and new developer tools. Watch the recap video for key updates.",
+          "fetched_at": "2026-12-17T17:58:55.802376+00:00"
+        },
+        {
+          "title": "A new fund to help scientists validate AI-generated ideas",
+          "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+          "published_at": "2026-12-17T17:00:00+00:00",
+          "excerpt": "Two people in lab coats standing at a lab bench holding lab equipment",
+          "fetched_at": "2026-12-17T17:58:55.802376+00:00"
+        },
+        {
+          "title": "Introducing EmbeddingGemma for Biomedicine",
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+          "published_at": "2026-12-17T17:00:00+00:00",
+          "excerpt": "EmbeddingGemma for Biomedicine",
+          "fetched_at": "2026-12-17T17:58:55.802376+00:00"
+        },
+        {
+          "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+          "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+          "published_at": "2026-12-17T17:00:00+00:00",
+          "excerpt": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+          "fetched_at": "2026-12-17T17:58:55.802376+00:00"
+        },
+        {
+          "title": "What artists taught us about creative tools in 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+          "published_at": "2026-12-17T14:00:00+00:00",
+          "excerpt": "Scrolling collage of various artistic works",
+          "fetched_at": "2026-12-17T17:58:55.802376+00:00"
+        },
         {
           "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
