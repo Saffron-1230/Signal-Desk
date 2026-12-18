@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T17:58:55.805592+00:00",
+  "last_updated": "2026-12-18T10:41:26.160345+00:00",
   "run_status": "success",
   "sources": {
     "ahrefs": {
@@ -4527,6 +4527,13 @@
       "color": "#18a66a",
       "articles": [
         {
+          "title": "Google expands Smart Bidding Exploration to Shopping campaigns",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQN0NhV04yWkliTkFfMkNFM3hqdjEyRGUxZHBJNXJYT0hMb1plQzRHaGhkNTdMM2ZQaHdUOTZQYlZvZVcyaXY0UHN2b2F4M1diMFBxUXVXbjNieU1fQVpPRUhJYmtqWGV5N1J5NGZ1bEtIdW9Ga0hKd2xQajMxSXI5Ul9SQmU5QUxBUVZaaUdpZlBuSXVOU2RCVjFqa3pZcnc?oc=5",
+          "published_at": "2026-12-17T17:39:47+00:00",
+          "excerpt": "Google expands Smart Bidding Exploration to Shopping campaigns Search Engine Land",
+          "fetched_at": "2026-12-18T10:41:01.342409+00:00"
+        },
+        {
           "title": "Google preannounces January 2027 core update",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSjIwdkR2U0FHQXJBY3FHYktOQXJYSmMzc1NVamhCN1gwYS1sVDdMWE9CSEFlVVBKYXVBN1JETGIxRnFWSk55eWZMOXUwWkVEMlBBN1BPVVFWX3FLLXpnMEVObGUtakF5MjRUc2hmU1gtOU0tN0JfNVVqbjhyMGhlSy1WUW10RUE?oc=5",
           "published_at": "2026-12-16T23:24:35+00:00",
@@ -4651,6 +4658,13 @@
           "published_at": "2026-12-14T16:58:45+00:00",
           "excerpt": "33 top digital marketing tools for every budget Search Engine Land",
           "fetched_at": "2026-10-27T18:07:49.942633+00:00"
+        },
+        {
+          "title": "AI Overviews tools and software for optimizing and tracking results",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LNXBzMkpCM3p2dTNxaDFWYkx6NUhVXzFwLTQyMk8yaVFGOW1TWjQzNy1IeU9qM2wwMWtYT2EyYnVpamt1UXVfUl8xRHNmVTRCVHhMWDBseVkzSjhucTNBRlVCWnJJSDlucjRYZFZLaw?oc=5",
+          "published_at": "2026-12-14T16:54:31+00:00",
+          "excerpt": "AI Overviews tools and software for optimizing and tracking results Search Engine Land",
+          "fetched_at": "2026-12-18T10:41:01.342409+00:00"
         },
         {
           "title": "Google Analytics introduces multi-source event deduplication",
@@ -4835,20 +4849,6 @@
           "fetched_at": "2026-12-13T19:18:35.731002+00:00"
         },
         {
-          "title": "ChatGPT Ads lets advertisers enable sponsored agent chats",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdVd3RG81amQ1Sk1DNTliczFHMnhUUnR4eEhoTTFMXzFPanA1dHNGcXhTaUZuTW54LWJNNDJZUHZBVTEzUF9wX1l3YnptcnQ2cGhxVWxwS1l5MHN6anNTZWI1cUN5LU9WdF8xVjhHNmhNa1FYNnFEZDV5M0VsbFBHQUlIM1JSY21NSExKQ21PVTZtUkdWSk1iYQ?oc=5",
-          "published_at": "2026-12-09T18:00:08+00:00",
-          "excerpt": "ChatGPT Ads lets advertisers enable sponsored agent chats Search Engine Land",
-          "fetched_at": "2026-12-10T19:56:18.120159+00:00"
-        },
-        {
-          "title": "Advertiser-created ad copy outperforms Google AI Max assets, study finds",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaV96TnFOYVg5U2VQbURRNHBQSXp4RzVmRmo1UmRId0J2LWVjbHlyZVMtOGJ5RkxJUV9vX00xT2twNU5lMTV1dW5hWXNIS051X2Y0aUV4NlpZTTlGcWhnX1hGN2RWQlNxcm9PVzhWYmcwR09qWUlCVlNTVWJBVm1LTlEzUWkzdFpraEU2N0JQbndGR1hobnFZd0kxWjBuX2t4bi1nN1pPclk4M1U?oc=5",
-          "published_at": "2026-12-09T16:59:16+00:00",
-          "excerpt": "Advertiser-created ad copy outperforms Google AI Max assets, study finds Search Engine Land",
-          "fetched_at": "2026-12-10T19:56:18.120159+00:00"
-        },
-        {
           "title": "Google begins testing new discovery ads format as AI reshapes Search",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTzB5MHkwQ0hBRTNDb0ZBaFRtb2pNWTA4N1NHTWVZZUVzMkx2blFEQTdfLXhqZnF6aUJLZEg5M3l0SEtiZGpDUV9YbWhzZUMzbmhSbWZESENvdGhISG5FZ3NGcW5VWHZqMjRTT1RqUmhQNE0wRC1vS1JsbEpKX1haSk13akgxeDBJN0VqU1AzR3ROSDlZQjRMeg?oc=5",
           "published_at": "2026-12-09T16:05:58+00:00",
@@ -4863,13 +4863,6 @@
           "fetched_at": "2026-12-09T18:07:56.222485+00:00"
         },
         {
-          "title": "Google Search Console API gains AI performance data and platform properties support",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNmhhOEg0Vmtfc2xPcW42MzRDMXdLRHRJaFhPU1VYeEllSlhYVHc1T1VlVG5MZk1BbW14M3pFT28zUEZ6SmtqOUFJRG44aDdSZjRTakkyMWd0WWxSRkRUUU1tVkdWLU5VQmpPZG11LURWWmpPTnJ6NUoxMHdJMUl0MmpQMExlNVBXcTVZbDJ4MzFsYjdYTzF5d3ZrRWNFSDRrbmpWNjFoalFNb2t5alpoVlZZQmRIMHRNVnFN?oc=5",
-          "published_at": "2026-12-09T14:41:28+00:00",
-          "excerpt": "Google Search Console API gains AI performance data and platform properties support Search Engine Land",
-          "fetched_at": "2026-12-09T18:07:56.222485+00:00"
-        },
-        {
           "title": "Should you optimize Google Ads for view-through conversions?",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUFV2WTBSUm5zUERrWmlXWFdJSC1JWDZDR3ZEMzJGa1o5UlhwV0tTU2xZNm1kYmJFUG9Ga0N4eXRERmNnNGNNTmhsRnlXMUN3aEU5RnhHRFdxdkI3NXlCVDM1R2pBLUlJS24tU0tzTEs4YW5xUVlWYXpvRUxveHFrMEVNVi1abzQ?oc=5",
           "published_at": "2026-12-09T14:00:00+00:00",
@@ -4877,25 +4870,46 @@
           "fetched_at": "2026-12-10T19:56:18.120159+00:00"
         },
         {
-          "title": "Everything we ever wanted to know about AI clicks on Google",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83NUJSSzBtMWVWMTlXUHlhT1RjSTVGU2NUWmFnMGNxLVZmeTVNTHBlQ1JNemxxNVg5aUN1LVRrODJpSWp6LWZtVlNBS3JraVd4ZU9zVHNZRkZxbFpwRGVMNWpYSGhJaTVqblVMOHlzMlo?oc=5",
-          "published_at": "2026-12-09T13:00:00+00:00",
-          "excerpt": "Everything we ever wanted to know about AI clicks on Google Search Engine Land",
-          "fetched_at": "2026-12-10T19:56:18.120159+00:00"
-        },
-        {
-          "title": "Google December 2026 spam update done rolling out",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSHVsU3JRbUdJVjE4RWtOeVNPa1h1ZkVoQnVhX0NudS0wRTBTdUd4QzgxOFJWd3ltMmhQLVhtN3E1X1VDM1ItSnltQ2UtS0psX05NOE9hWGRETFg3UFZRcS13eThSYnQyOW1vdW1PR3h3QmFSYnRtMTlXUjZrU3o5Z1BXbVV0a053T0daN3NR?oc=5",
-          "published_at": "2026-12-09T12:51:30+00:00",
-          "excerpt": "Google December 2026 spam update done rolling out Search Engine Land",
-          "fetched_at": "2026-12-11T21:07:46.087450+00:00"
-        },
-        {
           "title": "Google reveals the top trending searches of 2026",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZT3dzN0pEcWFBTEZTYy1RbHd5eHM4TEE5R1lpMFR1YjFwMl9DNFY1SkFaMXNnWXNUeDhlb1M2cGx3c2lRU2JOVzk4eW1zb0hfejhlY05xNGNtR3V0QlBCcnRhUThJcHg5dGFxWEx0MXRvUkctU01KRA?oc=5",
           "published_at": "2026-12-09T08:00:00+00:00",
           "excerpt": "Google reveals the top trending searches of 2026 Search Engine Land",
           "fetched_at": "2026-12-09T18:07:56.222485+00:00"
+        },
+        {
+          "title": "Google Search Console API gains AI performance data and platform properties support",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNmhhOEg0Vmtfc2xPcW42MzRDMXdLRHRJaFhPU1VYeEllSlhYVHc1T1VlVG5MZk1BbW14M3pFT28zUEZ6SmtqOUFJRG44aDdSZjRTakkyMWd0WWxSRkRUUU1tVkdWLU5VQmpPZG11LURWWmpPTnJ6NUoxMHdJMUl0MmpQMExlNVBXcTVZbDJ4MzFsYjdYTzF5d3ZrRWNFSDRrbmpWNjFoalFNb2t5alpoVlZZQmRIMHRNVnFN?oc=5",
+          "published_at": "2026-12-09T08:00:00+00:00",
+          "excerpt": "Google Search Console API gains AI performance data and platform properties support Search Engine Land",
+          "fetched_at": "2026-12-09T18:07:56.222485+00:00"
+        },
+        {
+          "title": "Everything we ever wanted to know about AI clicks on Google",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83NUJSSzBtMWVWMTlXUHlhT1RjSTVGU2NUWmFnMGNxLVZmeTVNTHBlQ1JNemxxNVg5aUN1LVRrODJpSWp6LWZtVlNBS3JraVd4ZU9zVHNZRkZxbFpwRGVMNWpYSGhJaTVqblVMOHlzMlo?oc=5",
+          "published_at": "2026-12-09T08:00:00+00:00",
+          "excerpt": "Everything we ever wanted to know about AI clicks on Google Search Engine Land",
+          "fetched_at": "2026-12-10T19:56:18.120159+00:00"
+        },
+        {
+          "title": "ChatGPT Ads lets advertisers enable sponsored agent chats",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdVd3RG81amQ1Sk1DNTliczFHMnhUUnR4eEhoTTFMXzFPanA1dHNGcXhTaUZuTW54LWJNNDJZUHZBVTEzUF9wX1l3YnptcnQ2cGhxVWxwS1l5MHN6anNTZWI1cUN5LU9WdF8xVjhHNmhNa1FYNnFEZDV5M0VsbFBHQUlIM1JSY21NSExKQ21PVTZtUkdWSk1iYQ?oc=5",
+          "published_at": "2026-12-09T08:00:00+00:00",
+          "excerpt": "ChatGPT Ads lets advertisers enable sponsored agent chats Search Engine Land",
+          "fetched_at": "2026-12-10T19:56:18.120159+00:00"
+        },
+        {
+          "title": "Advertiser-created ad copy outperforms Google AI Max assets, study finds",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaV96TnFOYVg5U2VQbURRNHBQSXp4RzVmRmo1UmRId0J2LWVjbHlyZVMtOGJ5RkxJUV9vX00xT2twNU5lMTV1dW5hWXNIS051X2Y0aUV4NlpZTTlGcWhnX1hGN2RWQlNxcm9PVzhWYmcwR09qWUlCVlNTVWJBVm1LTlEzUWkzdFpraEU2N0JQbndGR1hobnFZd0kxWjBuX2t4bi1nN1pPclk4M1U?oc=5",
+          "published_at": "2026-12-09T08:00:00+00:00",
+          "excerpt": "Advertiser-created ad copy outperforms Google AI Max assets, study finds Search Engine Land",
+          "fetched_at": "2026-12-10T19:56:18.120159+00:00"
+        },
+        {
+          "title": "Google December 2026 spam update done rolling out",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSHVsU3JRbUdJVjE4RWtOeVNPa1h1ZkVoQnVhX0NudS0wRTBTdUd4QzgxOFJWd3ltMmhQLVhtN3E1X1VDM1ItSnltQ2UtS0psX05NOE9hWGRETFg3UFZRcS13eThSYnQyOW1vdW1PR3h3QmFSYnRtMTlXUjZrU3o5Z1BXbVV0a053T0daN3NR?oc=5",
+          "published_at": "2026-12-09T08:00:00+00:00",
+          "excerpt": "Google December 2026 spam update done rolling out Search Engine Land",
+          "fetched_at": "2026-12-11T21:07:46.087450+00:00"
         },
         {
           "title": "Prime local SEO tips and tricks that impact organic and AI search",
@@ -4989,13 +5003,6 @@
           "fetched_at": "2026-12-08T15:44:12.233801+00:00"
         },
         {
-          "title": "What should AI search do with products you can’t buy anymore?",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42Q0kxbHJIcW9kc2JyVG9sNGgyLVB2UDE4cUlLcnhmMXFBa0ItRkJBY0c1OHZVTEQyNWJWYWZzNzdlaU9TNDYybmpUR2dHVTNZX3lFZExzcG1JQXVDT21EeDA0bDJPalBmMVIxZDdzb1Q?oc=5",
-          "published_at": "2026-12-07T16:00:00+00:00",
-          "excerpt": "What should AI search do with products you can’t buy anymore? Search Engine Land",
-          "fetched_at": "2026-12-08T15:44:12.233801+00:00"
-        },
-        {
           "title": "YouTube creative: Which best practices hold up?",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYi15VmVOSk1LWlJ0M3VWbGFjS1A0VlF3Y1BoVTJlUFB6QWpVRVNKb3YxNnlrblRpZ004b20xYWd2Yk90MlVQTDJhREF1TnJXRk9HaElTS0lxdWxGckNDTkhVMzRlSmo5Ykg1VjltUVdHQzduM3pmdXFfM0Q4ZFFpU1BmUzhpV0po?oc=5",
           "published_at": "2026-12-07T14:00:00+00:00",
@@ -5021,6 +5028,13 @@
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTEhFdVVjMHhxWUUzS3pKM2Raam1TZUdRV0dkZERrQ1lORUdDTDVNWUM1czlrTU03WlBpX2NXZmI4Y2dtUG00clpGdnh1UDJlaWd5QkJ4VDF2cUUtazg0Rms1cUN2N29zYmZSeFpuZWdjMDMxTHd5Vl9Xa3d6UUlsZ0lybnk4bGM?oc=5",
           "published_at": "2026-12-07T08:00:00+00:00",
           "excerpt": "What Google’s new AI search click data reveals across 52 websites Search Engine Land",
+          "fetched_at": "2026-12-08T15:44:12.233801+00:00"
+        },
+        {
+          "title": "What should AI search do with products you can’t buy anymore?",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42Q0kxbHJIcW9kc2JyVG9sNGgyLVB2UDE4cUlLcnhmMXFBa0ItRkJBY0c1OHZVTEQyNWJWYWZzNzdlaU9TNDYybmpUR2dHVTNZX3lFZExzcG1JQXVDT21EeDA0bDJPalBmMVIxZDdzb1Q?oc=5",
+          "published_at": "2026-12-07T08:00:00+00:00",
+          "excerpt": "What should AI search do with products you can’t buy anymore? Search Engine Land",
           "fetched_at": "2026-12-08T15:44:12.233801+00:00"
         },
         {
@@ -13579,6 +13593,13 @@
       "color": "#2458d3",
       "articles": [
         {
+          "title": "How To Handle Temporarily Out-Of-Stock Products Without Losing Visibility via @sejournal, @rollerblader",
+          "url": "https://www.searchenginejournal.com/ask-an-seo-how-to-handle-temporarily-out-of-stock-products-without-losing-visibility/595978/",
+          "published_at": "2026-12-17T18:00:58+00:00",
+          "excerpt": "Give shoppers a reason to return to out-of-stock product pages with restock alerts, and tell search engines when inventory is back. The post How To Handle Temporarily Out-Of-Stock Products Without Losing Visibility appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-18T10:41:13.229114+00:00"
+        },
+        {
           "title": "Google Now Counts The Clicks From AI Answers – I Said It Wouldn’t via @sejournal, @DuaneForrester",
           "url": "https://www.searchenginejournal.com/google-now-counts-the-clicks-from-ai-answers-i-said-it-wouldnt/601378/",
           "published_at": "2026-12-17T16:00:56+00:00",
@@ -13593,7 +13614,7 @@
           "fetched_at": "2026-12-17T17:58:43.657367+00:00"
         },
         {
-          "title": "Google Rank Trackers Hit A Sign-In Wall After 30 Results via @sejournal, @MattGSouthern",
+          "title": "Google’s Sign-In Wall Stops Some Rank Checks At Position 30 via @sejournal, @MattGSouthern",
           "url": "https://www.searchenginejournal.com/google-rank-trackers-hit-a-sign-in-wall-after-30-results/601921/",
           "published_at": "2026-12-17T01:36:10+00:00",
           "excerpt": "Rank tracking vendors say their signed-out checks of Google now hit a sign-in page instead of deeper results, after the first few pages. The post Google Rank Trackers Hit A Sign-In Wall After 30 Results appeared first on Search Engine Journal .",
@@ -13642,7 +13663,7 @@
           "fetched_at": "2026-12-17T11:07:11.903610+00:00"
         },
         {
-          "title": "Google AI Overviews Linked Product Pages Ahead Of Lists In 64 Searches via @sejournal, @MattGSouthern",
+          "title": "Self-Promoting Software Lists Fell To 2% Of Links In 64 AI Overviews via @sejournal, @MattGSouthern",
           "url": "https://www.searchenginejournal.com/google-ai-overviews-linked-product-pages-ahead-of-lists-in-64-searches/601815/",
           "published_at": "2026-12-16T16:03:28+00:00",
           "excerpt": "In one comparison of 64 U.S. software searches, Google's AI Overviews almost stopped linking \"best\" lists that name their publisher's own product. The post Google AI Overviews Linked Product Pages Ahead Of Lists In 64 Searches appeared first on Search Engine Journal .",
@@ -13712,7 +13733,7 @@
           "fetched_at": "2026-12-16T00:35:02.212912+00:00"
         },
         {
-          "title": "Who Owns AI Search And How To Rethink Marketing Roles via @sejournal, @hethr_campbell",
+          "title": "Who Owns AI Search And How To Rethink Marketing Roles",
           "url": "https://www.searchenginejournal.com/who-owns-ai-search-and-how-to-rethink-marketing-budgets/597922/",
           "published_at": "2026-12-15T13:00:25+00:00",
           "excerpt": "Nobody on most marketing teams owns AI search visibility. Jason Shafton explains how to fix that without adding headcount or abandoning SEO. The post Who Owns AI Search And How To Rethink Marketing Roles appeared first on Search Engine Journal .",
@@ -13815,6 +13836,13 @@
           "published_at": "2026-12-11T13:00:51+00:00",
           "excerpt": "ChatGPT lets businesses claim a profile. Here's what a team can adapt from Google and how to report both sets of numbers side by side. The post Google Business Profile Vs. ChatGPT Business Hub – Ratings, Access & Reporting Compared appeared first on Search Engine Journal .",
           "fetched_at": "2026-12-11T21:07:57.708367+00:00"
+        },
+        {
+          "title": "Paid Media in 2027: The Agency Playbook",
+          "url": "https://www.searchenginejournal.com/partner-resources/paid-media-in-2027-the-agency-playbook/?itm_source=website&itm_medium=home-page&itm_campaign=synd-lunio-121126",
+          "published_at": "2026-12-11T09:39:11+00:00",
+          "excerpt": "Use Lunio’s five paid media checklists to assess lead quality, spot wasted ad spend, and decide when to raise a client’s budget or run a separately funded test.",
+          "fetched_at": "2026-12-18T10:41:13.229114+00:00"
         },
         {
           "title": "AI Overview & AI Mode Clicks Now Show Up In GA4 & Search Console API via @sejournal, @MattGSouthern",
@@ -21172,18 +21200,25 @@
       "color": "#6757d9",
       "articles": [
         {
+          "title": "Top LinkedIn Ads Agencies",
+          "url": "https://www.factors.ai/blog/top-linkedin-ads-agencies",
+          "published_at": "2026-12-18T00:00:00+00:00",
+          "excerpt": "Discover top LinkedIn ads agencies: HeyDigital, Impactable, B2Linked, TripleDart, and New North. Get insights and optimize your LinkedIn with Factors.ai.",
+          "fetched_at": "2026-11-11T11:59:07.223626+00:00"
+        },
+        {
+          "title": "How to Sync HubSpot Lists to LinkedIn Audiences (and What Native Sync Misses)",
+          "url": "https://www.factors.ai/blog/sync-hubspot-lists-to-linkedin-audiences",
+          "published_at": "2026-12-16T00:00:00+00:00",
+          "excerpt": "How to sync HubSpot lists to LinkedIn audiences, why non-marketing contacts never make it across, and how to target accounts that aren't in HubSpot yet.",
+          "fetched_at": "2026-12-16T15:30:52.382391+00:00"
+        },
+        {
           "title": "How HubSpot Data Enrichment Works (and Where It Falls Short)",
           "url": "https://www.factors.ai/blog/hubspot-data-enrichment",
           "published_at": "2026-12-15T00:00:00+00:00",
           "excerpt": "HubSpot data enrichment won't add new accounts, people or buying signals. See which fields it fills, why records stay blank and how to cover the gaps.",
           "fetched_at": "2026-12-16T00:35:07.802779+00:00"
-        },
-        {
-          "title": "How to Sync HubSpot Lists to LinkedIn Audiences (and What Native Sync Misses)",
-          "url": "https://www.factors.ai/blog/sync-hubspot-lists-to-linkedin-audiences",
-          "published_at": "2026-12-15T00:00:00+00:00",
-          "excerpt": "How to sync HubSpot lists to LinkedIn audiences, why non-marketing contacts never make it across, and how to target accounts that aren't in HubSpot yet.",
-          "fetched_at": "2026-12-16T15:30:52.382391+00:00"
         },
         {
           "title": "Dreamdata limitations and why B2B teams move away from it",
@@ -21331,13 +21366,6 @@
           "published_at": "2026-11-13T00:00:00+00:00",
           "excerpt": "Looking for Dealfront (Now Leadfeeder) competitors? Discover the top 10 alternatives, such as to improve your lead generation efforts.",
           "fetched_at": "2026-10-28T18:24:37.237638+00:00"
-        },
-        {
-          "title": "Top LinkedIn Ads Agencies",
-          "url": "https://www.factors.ai/blog/top-linkedin-ads-agencies",
-          "published_at": "2026-11-12T00:00:00+00:00",
-          "excerpt": "Discover top LinkedIn ads agencies: HeyDigital, Impactable, B2Linked, TripleDart, and New North. Get insights and optimize your LinkedIn with Factors.ai.",
-          "fetched_at": "2026-11-11T11:59:07.223626+00:00"
         },
         {
           "title": "Common Room Pros and Cons to Consider Before You Buy",
@@ -22763,6 +22791,13 @@
           "fetched_at": "2026-12-17T17:58:54.935369+00:00"
         },
         {
+          "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+          "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+          "published_at": "2026-12-17T00:00:00+00:00",
+          "excerpt": "LiteRT is expanding Gemma 4 acceleration on desktop across three vendor-native backends: NVIDIA TensorRT RTX, Apple Core AI, and OpenVINO™. Desktop-grade models are now available on Hugging Face and runnable with the Google AI Edge stack. Read on for hardware benchmarks and demo…",
+          "fetched_at": "2026-12-18T10:41:25.322891+00:00"
+        },
+        {
           "title": "Evaluating sandbox agents with Harbor on Gemini platform",
           "url": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
           "published_at": "2026-12-16T00:00:00+00:00",
@@ -23641,6 +23676,20 @@
           "published_at": "2026-12-17T17:00:00+00:00",
           "excerpt": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
           "fetched_at": "2026-12-17T17:58:55.802376+00:00"
+        },
+        {
+          "title": "Here’s how we help cities time traffic lights to cut emissions.",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video/",
+          "published_at": "2026-12-17T17:00:00+00:00",
+          "excerpt": "In a new episode of our “Ask a Scientist” video series, Google Research software engineer Shai Ferster explains how our Green Light initiative helps cities time their tr…",
+          "fetched_at": "2026-12-18T10:41:26.156726+00:00"
+        },
+        {
+          "title": "Inside our project to curb stop-and-go traffic",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/",
+          "published_at": "2026-12-17T17:00:00+00:00",
+          "excerpt": "Animated illustration of cars driving along a city street under a row of glowing traffic lights",
+          "fetched_at": "2026-12-18T10:41:26.156726+00:00"
         },
         {
           "title": "What artists taught us about creative tools in 2026",
