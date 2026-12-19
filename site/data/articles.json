@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T17:46:56.702601+00:00",
+  "last_updated": "2026-12-19T10:12:16.651137+00:00",
   "run_status": "success",
   "sources": {
     "ahrefs": {
@@ -4527,6 +4527,13 @@
       "color": "#18a66a",
       "articles": [
         {
+          "title": "Google drops lawsuit against SerpApi",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1rNkp6bkxpLUV1RGFMRlZUWDRySzJud0xTU0t4cGlwTU9DSk9ndnVEZ29JYlhvRHRqbHcwcDNPaTNIM2drV0YzbUJWV01YeWZscXM0RVd3RWl4a0ZQR3puVXFfaUc5Zi1vNU5TYm5tbVI1YWlJTXF6Y2hzMFM?oc=5",
+          "published_at": "2026-12-18T14:08:31+00:00",
+          "excerpt": "Google drops lawsuit against SerpApi Search Engine Land",
+          "fetched_at": "2026-12-19T10:11:54.229902+00:00"
+        },
+        {
           "title": "Why the three pillars of SEO are no longer enough",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QeDRNZTZZVmRVNVAtaURneGpTZjViblFGcmNzMTk4d0lhbWxkRXRfX1ZfSmZVUkhXRkQ4Vlk0bENXNjg3YlBRbGh6SDhWRzk4RnN2dktTT1gtMm9TOTlWbjZvdWc0NGI0UlNKMVJOWVVyZw?oc=5",
           "published_at": "2026-12-18T13:00:00+00:00",
@@ -4553,6 +4560,13 @@
           "published_at": "2026-12-17T17:39:47+00:00",
           "excerpt": "Google expands Smart Bidding Exploration to Shopping campaigns Search Engine Land",
           "fetched_at": "2026-12-18T10:41:01.342409+00:00"
+        },
+        {
+          "title": "We’re now paying out your bonus in CTR & impressions",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBQcEZ6b1hDaDEyNFYyRWhPX3FDTlpoWk5tUUdiWFZ5eG95MzAyMmRVM0ZDTXBqNmF1VHR3VmY0WnBoNmFibkw3Mm5QZ1FPak1MZGdObHY0SjNhNmg4ZUpuemVHWkN4RkV0WE9aRjlzT0oyQQ?oc=5",
+          "published_at": "2026-12-17T16:00:00+00:00",
+          "excerpt": "We’re now paying out your bonus in CTR & impressions Search Engine Land",
+          "fetched_at": "2026-12-19T10:11:54.229902+00:00"
         },
         {
           "title": "Before you cut your Google Ads budget, check your CRM",
@@ -4625,6 +4639,13 @@
           "fetched_at": "2026-12-16T15:30:31.771153+00:00"
         },
         {
+          "title": "How to use AI for SEO (without hallucinations)",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9tT08wU2VvMEdJTGk1UHY3bE9TOXpWS3lJWHF2RVJDdFFWUVFnVGNjd214MXByODkzVjQ0TUlmaXZMQTRVV2JsUlRLUGlVUkYtRlVDTEpranozdVRQVnUtbURHUm5Wd3M?oc=5",
+          "published_at": "2026-12-15T17:57:29+00:00",
+          "excerpt": "How to use AI for SEO (without hallucinations) Search Engine Land",
+          "fetched_at": "2026-12-19T10:11:54.229902+00:00"
+        },
+        {
           "title": "Google rolling out Insights in Search profiles globally",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZUl0bE1hbDZzMEF2WjlSQnRNLUVNak5UVFBpR2poNG9ZVWUza1NTV05EYmdYRkdNdUdpUzFGV09qNWpxcTNmVFVWcGlQcmF3eUVyVU5OVWR1SjJ2a2taZUdJR3FTczJfSGhmTmdkODF3amY2dnFEelM5TVFNamlkMjVjXzF4RHJaZm5WaENhblY3cDV1WHc?oc=5",
           "published_at": "2026-12-15T17:14:20+00:00",
@@ -4688,20 +4709,6 @@
           "fetched_at": "2026-12-16T00:34:53.300521+00:00"
         },
         {
-          "title": "33 top digital marketing tools for every budget",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lYjhUTElqT09xZmJydXZZckVpYW5qN2J3cUpwajRGRU05NF91YWxUcGV6dmVLS2V3bW5RTFVXeDJHLTVWRUdnTnd1dFJsWUpLd1NnQklpb2xKTjhYMUk5Wk5PRlNGOHdyTFlONFZ6ODk?oc=5",
-          "published_at": "2026-12-14T16:58:45+00:00",
-          "excerpt": "33 top digital marketing tools for every budget Search Engine Land",
-          "fetched_at": "2026-10-27T18:07:49.942633+00:00"
-        },
-        {
-          "title": "AI Overviews tools and software for optimizing and tracking results",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LNXBzMkpCM3p2dTNxaDFWYkx6NUhVXzFwLTQyMk8yaVFGOW1TWjQzNy1IeU9qM2wwMWtYT2EyYnVpamt1UXVfUl8xRHNmVTRCVHhMWDBseVkzSjhucTNBRlVCWnJJSDlucjRYZFZLaw?oc=5",
-          "published_at": "2026-12-14T16:54:31+00:00",
-          "excerpt": "AI Overviews tools and software for optimizing and tracking results Search Engine Land",
-          "fetched_at": "2026-12-18T10:41:01.342409+00:00"
-        },
-        {
           "title": "Google Analytics introduces multi-source event deduplication",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNU9aTExYV2xuYTFac0E0d3VORDVqUE5qRlM1d09SdXo0dDlKdzZieHY1TWg4QlRRdVY0ZmhQaEMtZ3NZNWFibU4zb3QxOVUtb0tvc0wxNTZXQ2M2a21lLTBOQzBYbnNmaFhsZ2w3TjhoRGxzLXhBeHFHLTVUUG9tMkV0RkhtLVpjdTcyWXg3UnVSdDJnVUtpUHJ2Q1I?oc=5",
           "published_at": "2026-12-14T16:45:03+00:00",
@@ -4714,13 +4721,6 @@
           "published_at": "2026-12-14T16:42:25+00:00",
           "excerpt": "65% of U.S. searches end without a click to a website: Report Search Engine Land",
           "fetched_at": "2026-12-16T15:30:31.771153+00:00"
-        },
-        {
-          "title": "Your guide to easy affiliate marketing for beginners",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZNkNJem5hdTlHWmx2WERLVWJTZ05ESF91aHNsbVRRZmdfSklpSHpibHdxMENOVTJBaXMxY05LbENUWWhlWWhVd3p6dlRNWTNkaTNiQ1NaekJpaEtpRmVDbGpWQk5pd3VtYUhqel9IcU1KZ3hPMmJz?oc=5",
-          "published_at": "2026-12-14T16:30:31+00:00",
-          "excerpt": "Your guide to easy affiliate marketing for beginners Search Engine Land",
-          "fetched_at": "2026-12-17T17:58:30.392888+00:00"
         },
         {
           "title": "5 priorities for building a search strategy in 2027",
@@ -4821,31 +4821,10 @@
           "fetched_at": "2026-12-13T19:18:35.731002+00:00"
         },
         {
-          "title": "Google Ads Asset Studio now supports human faces in AI-generated videos",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ2o5T3VXQ21SZEU3SWplaVR2RUNYRUxTMERkRkd4aFhEVm1kS3prWUs0Wm8wSld2NjVqaHBxRUVzN09jRFVQQTJqb3h6YTBuV0xNS3laV1RseTNPd3E3VnVFT2dzWmhzR0ppUVZMZFpsZ29sOGN3ZFljR1Nqa0l1UnE4Mmk2bnVkWHJfYnpMYVVQV1lXMnhrSWo0Vi1HZTBrOHR0YXJYdVU0Mnc?oc=5",
-          "published_at": "2026-12-10T17:57:02+00:00",
-          "excerpt": "Google Ads Asset Studio now supports human faces in AI-generated videos Search Engine Land",
-          "fetched_at": "2026-12-11T21:07:46.087450+00:00"
-        },
-        {
           "title": "Google Analytics introduces new \"Unassigned imported\" traffic channel",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX1NqQlFjT2RCSlFCdDdndVdXTURzeHQwWWk3QUtxdE9GREhuMDRGelp2T0I3eElIX2RDbUZaME00SnhKazBFNndnRV9razdkM1l2aVJrYUd6b2tZQzJSSUtBdlUyN1BXaWxpbDhwa3Z0bWd1bWVFQ0FMRnFlUU1MRzlzUnlJekdtc01kemZWSGRwMkNDMkYzM1ZOUGxCUHRQNGgyUmpB?oc=5",
           "published_at": "2026-12-10T17:10:28+00:00",
           "excerpt": "Google Analytics introduces new \"Unassigned imported\" traffic channel Search Engine Land",
-          "fetched_at": "2026-12-11T21:07:46.087450+00:00"
-        },
-        {
-          "title": "Google brings direct checkout to YouTube Ads and expands ecommerce integrations",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON3R2WmFlUFRJTjR0QUNYcFBEa2lCdzhGSERMYTVOUjh5SXZnUVEtLTlYWV9fazRHek53YWd2Q0dCQ3F4OEpVYzFCbWdKQWhVcFdXUVRsV3NBM3p3RnYyekl2akpqM3BsWG5xUjZYWERTRFliUnVIWngzR3VtejA1LWVfQ0lfSVFsMHF6ZUpnWFVpS2FvcmlnOU1VMXRiYlVoM3Y5RGktd1NHLWh5YkE5cVd4N0Q1QQ?oc=5",
-          "published_at": "2026-12-10T17:00:00+00:00",
-          "excerpt": "Google brings direct checkout to YouTube Ads and expands ecommerce integrations Search Engine Land",
-          "fetched_at": "2026-12-11T21:07:46.087450+00:00"
-        },
-        {
-          "title": "Google search quality raters guidelines updated for multipart queries",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUmhVcFdZc1E2cE5SMnhIZkYyR19CR2I0cnBaSlFxS2F5Rkk4THVFZERGZFdHa1lPR1BOdmpSa1ZIMjcwOXluUGNKWWNvaUVSVlgydDJsZmM0M1ZSUUQ2NEZaNGdDaTU1amVIYTZ3SDkxVllnbmtNTzZ3RlBjNVozbVRZZ3ZXWkhlQ1d2ZWpsbUNkXy1ZcTA0SFd0NlYtNUlOUkJJUTdWa2hvdWgwMHBnTXk0RQ?oc=5",
-          "published_at": "2026-12-10T17:00:00+00:00",
-          "excerpt": "Google search quality raters guidelines updated for multipart queries Search Engine Land",
           "fetched_at": "2026-12-11T21:07:46.087450+00:00"
         },
         {
@@ -4856,18 +4835,18 @@
           "fetched_at": "2026-12-11T21:07:46.087450+00:00"
         },
         {
-          "title": "Google researchers develop system to combat AI search spam",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBxSnpkQ0I1RW11OTRxUWF4dlh3WWtMS0tHRHZtOGxjMG5zTEhJYU1wZXVkUFhBUjgyRHFUb0VCT0pKaFFHUXo5WmhzckoyaDhDVXJ2amRTbFpDT28zZEZHbXNmZzVDdXZRb29pbjJXak11eU41bC1BTFlicw?oc=5",
-          "published_at": "2026-12-10T14:35:27+00:00",
-          "excerpt": "Google researchers develop system to combat AI search spam Search Engine Land",
-          "fetched_at": "2026-12-12T19:53:49.198502+00:00"
-        },
-        {
           "title": "Can your SEO recommendations pass this simple AI test?",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kNk9sOVN2LW93LW94dGs5THNPRDZkVDF0Z01oZDRQUjFwbnJhc1hzRkdGVGd0QXA0Y2xaLXpoUEl0akhhUWNHMWlHYVRQZGJMZXBhOTBzbnVqMThwaUlYQnd3Z0ZmMXVlLWVta2tvZ2M?oc=5",
           "published_at": "2026-12-10T13:00:00+00:00",
           "excerpt": "Can your SEO recommendations pass this simple AI test? Search Engine Land",
           "fetched_at": "2026-12-13T19:18:35.731002+00:00"
+        },
+        {
+          "title": "Google brings direct checkout to YouTube Ads and expands ecommerce integrations",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON3R2WmFlUFRJTjR0QUNYcFBEa2lCdzhGSERMYTVOUjh5SXZnUVEtLTlYWV9fazRHek53YWd2Q0dCQ3F4OEpVYzFCbWdKQWhVcFdXUVRsV3NBM3p3RnYyekl2akpqM3BsWG5xUjZYWERTRFliUnVIWngzR3VtejA1LWVfQ0lfSVFsMHF6ZUpnWFVpS2FvcmlnOU1VMXRiYlVoM3Y5RGktd1NHLWh5YkE5cVd4N0Q1QQ?oc=5",
+          "published_at": "2026-12-10T08:00:00+00:00",
+          "excerpt": "Google brings direct checkout to YouTube Ads and expands ecommerce integrations Search Engine Land",
+          "fetched_at": "2026-12-11T21:07:46.087450+00:00"
         },
         {
           "title": "Google Analytics adds Search Generative AI report",
@@ -4877,11 +4856,32 @@
           "fetched_at": "2026-12-11T21:07:46.087450+00:00"
         },
         {
+          "title": "Google search quality raters guidelines updated for multipart queries",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUmhVcFdZc1E2cE5SMnhIZkYyR19CR2I0cnBaSlFxS2F5Rkk4THVFZERGZFdHa1lPR1BOdmpSa1ZIMjcwOXluUGNKWWNvaUVSVlgydDJsZmM0M1ZSUUQ2NEZaNGdDaTU1amVIYTZ3SDkxVllnbmtNTzZ3RlBjNVozbVRZZ3ZXWkhlQ1d2ZWpsbUNkXy1ZcTA0SFd0NlYtNUlOUkJJUTdWa2hvdWgwMHBnTXk0RQ?oc=5",
+          "published_at": "2026-12-10T08:00:00+00:00",
+          "excerpt": "Google search quality raters guidelines updated for multipart queries Search Engine Land",
+          "fetched_at": "2026-12-11T21:07:46.087450+00:00"
+        },
+        {
+          "title": "Google Ads Asset Studio now supports human faces in AI-generated videos",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ2o5T3VXQ21SZEU3SWplaVR2RUNYRUxTMERkRkd4aFhEVm1kS3prWUs0Wm8wSld2NjVqaHBxRUVzN09jRFVQQTJqb3h6YTBuV0xNS3laV1RseTNPd3E3VnVFT2dzWmhzR0ppUVZMZFpsZ29sOGN3ZFljR1Nqa0l1UnE4Mmk2bnVkWHJfYnpMYVVQV1lXMnhrSWo0Vi1HZTBrOHR0YXJYdVU0Mnc?oc=5",
+          "published_at": "2026-12-10T08:00:00+00:00",
+          "excerpt": "Google Ads Asset Studio now supports human faces in AI-generated videos Search Engine Land",
+          "fetched_at": "2026-12-11T21:07:46.087450+00:00"
+        },
+        {
           "title": "How AI search engines discover, retrieve, and cite LinkedIn content",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRTlNWlY5V3B3VnFFakF6Z2FRX1FQWGpHUWM4SXFtNWxlWDdEei04UHppU3BZMlFaQTRsRDNKRkN4Q0tPX2N6T1QzU3Q0SUdaQm9XVUtkU3RDU2VoZUVkOFRfVk1QUjFrTUwxZHFFUXhZWENsVUJNVUotMFNDaG1XUDBQTlJadG5IYU1zSlJR?oc=5",
           "published_at": "2026-12-10T08:00:00+00:00",
           "excerpt": "How AI search engines discover, retrieve, and cite LinkedIn content Search Engine Land",
           "fetched_at": "2026-12-11T21:07:46.087450+00:00"
+        },
+        {
+          "title": "Google researchers develop system to combat AI search spam",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBxSnpkQ0I1RW11OTRxUWF4dlh3WWtMS0tHRHZtOGxjMG5zTEhJYU1wZXVkUFhBUjgyRHFUb0VCT0pKaFFHUXo5WmhzckoyaDhDVXJ2amRTbFpDT28zZEZHbXNmZzVDdXZRb29pbjJXak11eU41bC1BTFlicw?oc=5",
+          "published_at": "2026-12-10T08:00:00+00:00",
+          "excerpt": "Google researchers develop system to combat AI search spam Search Engine Land",
+          "fetched_at": "2026-12-12T19:53:49.198502+00:00"
         },
         {
           "title": "Should you optimize Google Ads for view-through conversions?",
@@ -4998,7 +4998,7 @@
         {
           "title": "Google releases December 2026 spam update",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV2VoVnhERHJWZ2Z0c01VbFpPNDZPeWFvLVZ1cEstclVuVzZGM0VzODFLYkh5LTYzaUF4V01kYnN4bkNWT3NQNEJlM0x2M2tlaG96dDZOX0RiS3JYSmVkakZEbG9SRVVZbzdCeWdZRU1kZGxWdTJIUXJyeDNKRkxtbGxWOA?oc=5",
-          "published_at": "2026-12-08T10:55:14+00:00",
+          "published_at": "2026-12-08T08:00:00+00:00",
           "excerpt": "Google releases December 2026 spam update Search Engine Land",
           "fetched_at": "2026-12-08T15:44:12.233801+00:00"
         },
@@ -5015,13 +5015,6 @@
           "published_at": "2026-12-08T08:00:00+00:00",
           "excerpt": "Google clarifies how Italy’s Shopping ads suspension will impact PMax Search Engine Land",
           "fetched_at": "2026-12-10T19:56:18.120159+00:00"
-        },
-        {
-          "title": "AI answer ads forecast to double to $22.9 billion in 2027",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1uZlExbmdGbkRNNkpTYmd5eFlKV296SHBlUVB3TDA2NGs3NEoxcFd0QmVJTGZ2d19ONzlnd3BVWlhja0xrZXRPcXpJcXhGa0NwaVNmSWlkQ0hPLU9DT1hfdTM2WTV5YkpIeHpfR1JDNDNTZlR4TWZvcG9R?oc=5",
-          "published_at": "2026-12-07T21:28:04+00:00",
-          "excerpt": "AI answer ads forecast to double to $22.9 billion in 2027 Search Engine Land",
-          "fetched_at": "2026-12-08T15:44:12.233801+00:00"
         },
         {
           "title": "Google Search Console performance report decline in branded queries",
@@ -5050,6 +5043,13 @@
           "published_at": "2026-12-07T13:00:00+00:00",
           "excerpt": "How to holiday-proof your ad accounts Search Engine Land",
           "fetched_at": "2026-12-09T18:07:56.222485+00:00"
+        },
+        {
+          "title": "AI answer ads forecast to double to $22.9 billion in 2027",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1uZlExbmdGbkRNNkpTYmd5eFlKV296SHBlUVB3TDA2NGs3NEoxcFd0QmVJTGZ2d19ONzlnd3BVWlhja0xrZXRPcXpJcXhGa0NwaVNmSWlkQ0hPLU9DT1hfdTM2WTV5YkpIeHpfR1JDNDNTZlR4TWZvcG9R?oc=5",
+          "published_at": "2026-12-07T08:00:00+00:00",
+          "excerpt": "AI answer ads forecast to double to $22.9 billion in 2027 Search Engine Land",
+          "fetched_at": "2026-12-08T15:44:12.233801+00:00"
         },
         {
           "title": "Google prepares to bring ads to the Gemini app",
@@ -5248,13 +5248,6 @@
           "fetched_at": "2026-12-01T22:54:56.749269+00:00"
         },
         {
-          "title": "Google Search & Discover Favorites replaces preferred sources and follow",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMWlVWjZmcG4zbHRveWJMRkNOTzVvZVJTbWRXVU16Y1J3RGVRbUdlalZyN19fSlMyZVJZbERxbmJabXBCQWZZdGtIU3NWcjFiblFBLUMyaG5aUXUyV2hxZFF1c1VrNjJFdEo5TjRzZG1aQUN0WDZkUUZFX3I0dXp1MHJqUFFSdEdwd2g0eW1POE83QWRoemV2UDRNcWlwZGpWTWxzYTJzWXVwZw?oc=5",
-          "published_at": "2026-12-01T13:30:00+00:00",
-          "excerpt": "Google Search & Discover Favorites replaces preferred sources and follow Search Engine Land",
-          "fetched_at": "2026-12-01T22:54:56.749269+00:00"
-        },
-        {
           "title": "How to automate SEO without losing your brand’s voice",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14MVdscUtwVmR2Z09HdTI2amlsSXIzYVItUHcxbWZleTZyTmtydkxYNndydlhPOER2OFNVR3lFS25XUGVIMk5ObW9jQ1cxcjlmZWdySXduOURTZmZxT3o1czZ2ZVhXNHlVT3VvUw?oc=5",
           "published_at": "2026-12-01T13:00:00+00:00",
@@ -5280,6 +5273,13 @@
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWnFhR1EwM0RYR3FoRXcxeWtXVDZyR2lCTGp4b29wdmNCYVE4eDk1ckgwc3Ytc0ZzenJLdzlXN2VjdkRSR1ZRUDlXSVhzUUgyTklheGZybXRCSzA1aVY5ZElTQTZWaTlMTkducV9HYWtuLXBGVGJWbmM4U0htVmlraE9KZ09adkMyZW0tUGd6ektZV012V2prS1o2ckVETEpiWk55a1RGVkNoZw?oc=5",
           "published_at": "2026-12-01T08:00:00+00:00",
           "excerpt": "Google Search Profiles rolls out globally and gains insights analytics Search Engine Land",
+          "fetched_at": "2026-12-01T22:54:56.749269+00:00"
+        },
+        {
+          "title": "Google Search & Discover Favorites replaces preferred sources and follow",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMWlVWjZmcG4zbHRveWJMRkNOTzVvZVJTbWRXVU16Y1J3RGVRbUdlalZyN19fSlMyZVJZbERxbmJabXBCQWZZdGtIU3NWcjFiblFBLUMyaG5aUXUyV2hxZFF1c1VrNjJFdEo5TjRzZG1aQUN0WDZkUUZFX3I0dXp1MHJqUFFSdEdwd2g0eW1POE83QWRoemV2UDRNcWlwZGpWTWxzYTJzWXVwZw?oc=5",
+          "published_at": "2026-12-01T08:00:00+00:00",
+          "excerpt": "Google Search & Discover Favorites replaces preferred sources and follow Search Engine Land",
           "fetched_at": "2026-12-01T22:54:56.749269+00:00"
         },
         {
@@ -5407,13 +5407,6 @@
           "published_at": "2026-11-25T08:00:00+00:00",
           "excerpt": "Google upgrades iOS App campaigns with value-based bidding and improved measurement Search Engine Land",
           "fetched_at": "2026-11-26T14:05:37.453790+00:00"
-        },
-        {
-          "title": "Google Ads optimization: What to stop, start, and continue in 2027",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaUNZRG9UdHoyd1hDVGczZTh3dzRwdnRvTE8wQTlkYm5hbEZmblVDR1hubjJzQi05djFqS1ZUMmRaelRVUHc3bTQ1UzlhS01wdk1wX05ZRERoZWxPRk5aUlR2LUNJMUJzd0toaUdsRWNfTkY2OFctYnRLeXRtX3NTaS00WTlydw?oc=5",
-          "published_at": "2026-11-25T08:00:00+00:00",
-          "excerpt": "Google Ads optimization: What to stop, start, and continue in 2027 Search Engine Land",
-          "fetched_at": "2026-11-29T13:37:30.886227+00:00"
         },
         {
           "title": "Microsoft Advertising adds messaging guidelines for AI-generated ad copy to its API",
@@ -13597,6 +13590,48 @@
           "published_at": "2009-09-15T00:18:50+00:00",
           "excerpt": "Search Engine Land | SEO, PPC & AI Search News for Marketers Search Engine Land",
           "fetched_at": "2026-10-07T11:11:48.929180+00:00"
+        },
+        {
+          "title": "33 top digital marketing tools for every budget",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lYjhUTElqT09xZmJydXZZckVpYW5qN2J3cUpwajRGRU05NF91YWxUcGV6dmVLS2V3bW5RTFVXeDJHLTVWRUdnTnd1dFJsWUpLd1NnQklpb2xKTjhYMUk5Wk5PRlNGOHdyTFlONFZ6ODk?oc=5",
+          "published_at": "1970-01-01T00:00:00+00:00",
+          "excerpt": "33 top digital marketing tools for every budget Search Engine Land",
+          "fetched_at": "2026-10-27T18:07:49.942633+00:00"
+        },
+        {
+          "title": "Google Ads optimization: What to stop, start, and continue in 2027",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaUNZRG9UdHoyd1hDVGczZTh3dzRwdnRvTE8wQTlkYm5hbEZmblVDR1hubjJzQi05djFqS1ZUMmRaelRVUHc3bTQ1UzlhS01wdk1wX05ZRERoZWxPRk5aUlR2LUNJMUJzd0toaUdsRWNfTkY2OFctYnRLeXRtX3NTaS00WTlydw?oc=5",
+          "published_at": "1970-01-01T00:00:00+00:00",
+          "excerpt": "Google Ads optimization: What to stop, start, and continue in 2027 Search Engine Land",
+          "fetched_at": "2026-11-29T13:37:30.886227+00:00"
+        },
+        {
+          "title": "Your guide to easy affiliate marketing for beginners",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZNkNJem5hdTlHWmx2WERLVWJTZ05ESF91aHNsbVRRZmdfSklpSHpibHdxMENOVTJBaXMxY05LbENUWWhlWWhVd3p6dlRNWTNkaTNiQ1NaekJpaEtpRmVDbGpWQk5pd3VtYUhqel9IcU1KZ3hPMmJz?oc=5",
+          "published_at": "1970-01-01T00:00:00+00:00",
+          "excerpt": "Your guide to easy affiliate marketing for beginners Search Engine Land",
+          "fetched_at": "2026-12-17T17:58:30.392888+00:00"
+        },
+        {
+          "title": "AI Overviews tools and software for optimizing and tracking results",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LNXBzMkpCM3p2dTNxaDFWYkx6NUhVXzFwLTQyMk8yaVFGOW1TWjQzNy1IeU9qM2wwMWtYT2EyYnVpamt1UXVfUl8xRHNmVTRCVHhMWDBseVkzSjhucTNBRlVCWnJJSDlucjRYZFZLaw?oc=5",
+          "published_at": "1970-01-01T00:00:00+00:00",
+          "excerpt": "AI Overviews tools and software for optimizing and tracking results Search Engine Land",
+          "fetched_at": "2026-12-18T10:41:01.342409+00:00"
+        },
+        {
+          "title": "AI visibility tools: How to track and grow your presence in AI search",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXQXV3blhiYWRoVnV3RUdieFJnc3VpNEN0U1pQRTRJZmtQLTM4MVNsS29KWVZlSklCczFoYkRScjJOaVNxTFNEZWdoNVZ3RlVvOHBxTHRncDVndTFDRW9WYkFYbjl4LXM?oc=5",
+          "published_at": "1970-01-01T00:00:00+00:00",
+          "excerpt": "AI visibility tools: How to track and grow your presence in AI search Search Engine Land",
+          "fetched_at": "2026-12-19T10:11:54.229902+00:00"
+        },
+        {
+          "title": "Semantic depth in SEO: Go beyond keywords to rank higher",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RNjZ0R0N6WThRd2NWaTdienE2aEMzUENQTmxNTWR2eUtYMm9weHl5bXdFZFV5QlQ0a3JCMnNERWhGTXhOMWpscDc3WFFwSTRtWlQwcFBiaWJQVU5jOXc?oc=5",
+          "published_at": "1970-01-01T00:00:00+00:00",
+          "excerpt": "Semantic depth in SEO: Go beyond keywords to rank higher Search Engine Land",
+          "fetched_at": "2026-12-19T10:11:54.229902+00:00"
         }
       ]
     },
@@ -13628,7 +13663,14 @@
       "color": "#2458d3",
       "articles": [
         {
-          "title": "Google, Bing & ChatGPT Count AI Visibility 3 Different Ways – None Show The Prompt via @sejournal, @TaylorDanRW",
+          "title": "US State Of Publishing (Nov. 2026) – Search Isn’t Dead Yet",
+          "url": "https://www.searchenginejournal.com/us-state-of-publishing-nov-2026-search-isnt-dead-yet/601746/",
+          "published_at": "2026-12-18T18:00:47+00:00",
+          "excerpt": "U.S. publishers grew daily visits 9.4% in November as the midterms sent search demand soaring. Broadcasters won biggest. Search isn't dead yet. The post US State Of Publishing (Nov. 2026) – Search Isn’t Dead Yet appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-19T10:12:04.685488+00:00"
+        },
+        {
+          "title": "3 AI Visibility Reports Measure 3 Different Things – None Show What Users Asked via @sejournal, @TaylorDanRW",
           "url": "https://www.searchenginejournal.com/google-bing-chatgpt-count-ai-visibility-3-different-ways-none-show-the-prompt/600603/",
           "published_at": "2026-12-18T15:00:08+00:00",
           "excerpt": "Mixing Google clicks, Bing citations, and ChatGPT mentions skews AI visibility reporting, and none of the three shows what users asked. The post Google, Bing & ChatGPT Count AI Visibility 3 Different Ways – None Show The Prompt appeared first on Search Engine Journal .",
@@ -22868,6 +22910,13 @@
           "fetched_at": "2026-12-18T17:46:55.772993+00:00"
         },
         {
+          "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
+          "url": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
+          "published_at": "2026-12-18T00:00:00+00:00",
+          "excerpt": "This post details how Google used end-to-end reinforcement learning (RL) with Group Relative Policy Optimization (GRPO) to fine-tune Gemma 4 31B for BigQuery Conversational Analytics. Using Google Tunix on Cloud TPU v6e (Trillium), the team achieved a 44.4% reduction in mean thi…",
+          "fetched_at": "2026-12-19T10:12:15.789573+00:00"
+        },
+        {
           "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
           "url": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
           "published_at": "2026-12-17T00:00:00+00:00",
@@ -23732,6 +23781,13 @@
           "published_at": "2026-12-18T16:00:00+00:00",
           "excerpt": "a hero image that reads Gemini Helium",
           "fetched_at": "2026-12-18T17:46:56.699703+00:00"
+        },
+        {
+          "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+          "published_at": "2026-12-18T16:00:00+00:00",
+          "excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+          "fetched_at": "2026-12-19T10:12:16.647934+00:00"
         },
         {
           "title": "Google.org supports pediatric literacy in Georgia.",
