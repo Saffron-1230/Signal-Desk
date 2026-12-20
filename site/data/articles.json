@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T17:13:50.345717+00:00",
+  "last_updated": "2026-12-20T10:16:36.789977+00:00",
   "run_status": "success",
   "sources": {
     "ahrefs": {
@@ -4744,6 +4744,13 @@
           "fetched_at": "2026-12-18T10:41:01.342409+00:00"
         },
         {
+          "title": "SEO gap analysis: How to find content and keyword gaps",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80TGhRcDdmTjJ0UTVzM1lYZTNwdXg2QTF3T1Ryc24xc2k3ak5aVTFiZGtIb2pwQlZnbzQzZGcxbS03SUF3S0lfay1TWENycWpJWmJjaEQ4dUw3TFU?oc=5",
+          "published_at": "2026-12-14T16:47:19+00:00",
+          "excerpt": "SEO gap analysis: How to find content and keyword gaps Search Engine Land",
+          "fetched_at": "2026-12-20T10:16:22.628566+00:00"
+        },
+        {
           "title": "Google Analytics introduces multi-source event deduplication",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNU9aTExYV2xuYTFac0E0d3VORDVqUE5qRlM1d09SdXo0dDlKdzZieHY1TWg4QlRRdVY0ZmhQaEMtZ3NZNWFibU4zb3QxOVUtb0tvc0wxNTZXQ2M2a21lLTBOQzBYbnNmaFhsZ2w3TjhoRGxzLXhBeHFHLTVUUG9tMkV0RkhtLVpjdTcyWXg3UnVSdDJnVUtpUHJ2Q1I?oc=5",
           "published_at": "2026-12-14T16:45:03+00:00",
@@ -4756,6 +4763,13 @@
           "published_at": "2026-12-14T16:42:25+00:00",
           "excerpt": "65% of U.S. searches end without a click to a website: Report Search Engine Land",
           "fetched_at": "2026-12-16T15:30:31.771153+00:00"
+        },
+        {
+          "title": "Semantic depth in SEO: Go beyond keywords to rank higher",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RNjZ0R0N6WThRd2NWaTdienE2aEMzUENQTmxNTWR2eUtYMm9weHl5bXdFZFV5QlQ0a3JCMnNERWhGTXhOMWpscDc3WFFwSTRtWlQwcFBiaWJQVU5jOXc?oc=5",
+          "published_at": "2026-12-14T16:34:02+00:00",
+          "excerpt": "Semantic depth in SEO: Go beyond keywords to rank higher Search Engine Land",
+          "fetched_at": "2026-12-19T10:11:54.229902+00:00"
         },
         {
           "title": "Your guide to easy affiliate marketing for beginners",
@@ -4863,13 +4877,6 @@
           "fetched_at": "2026-12-12T19:53:49.198502+00:00"
         },
         {
-          "title": "Google Analytics introduces new \"Unassigned imported\" traffic channel",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX1NqQlFjT2RCSlFCdDdndVdXTURzeHQwWWk3QUtxdE9GREhuMDRGelp2T0I3eElIX2RDbUZaME00SnhKazBFNndnRV9razdkM1l2aVJrYUd6b2tZQzJSSUtBdlUyN1BXaWxpbDhwa3Z0bWd1bWVFQ0FMRnFlUU1MRzlzUnlJekdtc01kemZWSGRwMkNDMkYzM1ZOUGxCUHRQNGgyUmpB?oc=5",
-          "published_at": "2026-12-10T17:10:28+00:00",
-          "excerpt": "Google Analytics introduces new \"Unassigned imported\" traffic channel Search Engine Land",
-          "fetched_at": "2026-12-11T21:07:46.087450+00:00"
-        },
-        {
           "title": "Anatomy of a SaaS feature page built for SEO and AI search",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SUEZOdWpYTndaQlYzc01OUFBUd2pJUTR6V1cyZHk2T2UwNm13MnZ5dnQ2emdvZEVaTkVOTko2WG0wMjNXTzAxRWg3bVduNjAtSzlTSk9Qa1UzdUthaHdlb0JXZ2dsZnVidHlKODFySG1CekVNSWc?oc=5",
           "published_at": "2026-12-10T15:00:00+00:00",
@@ -4916,6 +4923,13 @@
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRTlNWlY5V3B3VnFFakF6Z2FRX1FQWGpHUWM4SXFtNWxlWDdEei04UHppU3BZMlFaQTRsRDNKRkN4Q0tPX2N6T1QzU3Q0SUdaQm9XVUtkU3RDU2VoZUVkOFRfVk1QUjFrTUwxZHFFUXhZWENsVUJNVUotMFNDaG1XUDBQTlJadG5IYU1zSlJR?oc=5",
           "published_at": "2026-12-10T08:00:00+00:00",
           "excerpt": "How AI search engines discover, retrieve, and cite LinkedIn content Search Engine Land",
+          "fetched_at": "2026-12-11T21:07:46.087450+00:00"
+        },
+        {
+          "title": "Google Analytics introduces new \"Unassigned imported\" traffic channel",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX1NqQlFjT2RCSlFCdDdndVdXTURzeHQwWWk3QUtxdE9GREhuMDRGelp2T0I3eElIX2RDbUZaME00SnhKazBFNndnRV9razdkM1l2aVJrYUd6b2tZQzJSSUtBdlUyN1BXaWxpbDhwa3Z0bWd1bWVFQ0FMRnFlUU1MRzlzUnlJekdtc01kemZWSGRwMkNDMkYzM1ZOUGxCUHRQNGgyUmpB?oc=5",
+          "published_at": "2026-12-10T08:00:00+00:00",
+          "excerpt": "Google Analytics introduces new \"Unassigned imported\" traffic channel Search Engine Land",
           "fetched_at": "2026-12-11T21:07:46.087450+00:00"
         },
         {
@@ -5227,13 +5241,6 @@
           "fetched_at": "2026-12-03T04:02:38.691629+00:00"
         },
         {
-          "title": "3 Meta Ads challenges you can address with search data",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zRW5CbHowcG94cUxFRldtdUlTY2RFUWxuQ3VYa20xQU9XMmMwT18tOG1pSUQtdUhEeGZoMU9hV3dySFNqMzc3dmNMVmxHV0p0QThpSW1nX2lNME9jcjZxWDUwSUVRUml0dkVQX2ZQeEZJTS1rX3c?oc=5",
-          "published_at": "2026-12-02T14:00:00+00:00",
-          "excerpt": "3 Meta Ads challenges you can address with search data Search Engine Land",
-          "fetched_at": "2026-12-03T04:02:38.691629+00:00"
-        },
-        {
           "title": "The impact of blocking AI training bots",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZeXN3U3B5N0hLbFg1MWVkWl9ZbTFVTDNtZ1dkU3QwMTBlZk1RY2hHdFpJYllpay14TGM1Tlk1bEo2S1NMTmtsM2FMZWlIYkQxcGpMYXNOdU55cWJaUnduSFNUbEdSSHFWVzRqc0wwb2hyUXQ5OG1v?oc=5",
           "published_at": "2026-12-02T13:00:00+00:00",
@@ -5245,6 +5252,13 @@
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTFpjTnNoUjN6bEdRRDFfVTk3ZGVNY0NTeTQ1QnBUUy1yenhTTXZxeXZBc2VRZ3NNNndqUnVwQ0JrRUhhZ2JHSVM2WF8tNUlYWjNoNlpjV0FtWHREUzlZazEwaVY0SkV0VWJzeFJhcTJpZVhZWmw2TC1STnNia0RMbg?oc=5",
           "published_at": "2026-12-02T08:00:00+00:00",
           "excerpt": "Google AI Mode usage jumps 478%, driven by AI Overviews Search Engine Land",
+          "fetched_at": "2026-12-03T04:02:38.691629+00:00"
+        },
+        {
+          "title": "3 Meta Ads challenges you can address with search data",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zRW5CbHowcG94cUxFRldtdUlTY2RFUWxuQ3VYa20xQU9XMmMwT18tOG1pSUQtdUhEeGZoMU9hV3dySFNqMzc3dmNMVmxHV0p0QThpSW1nX2lNME9jcjZxWDUwSUVRUml0dkVQX2ZQeEZJTS1rX3c?oc=5",
+          "published_at": "2026-12-02T08:00:00+00:00",
+          "excerpt": "3 Meta Ads challenges you can address with search data Search Engine Land",
           "fetched_at": "2026-12-03T04:02:38.691629+00:00"
         },
         {
@@ -13639,13 +13653,6 @@
           "published_at": "2009-09-15T00:18:50+00:00",
           "excerpt": "Search Engine Land | SEO, PPC & AI Search News for Marketers Search Engine Land",
           "fetched_at": "2026-10-07T11:11:48.929180+00:00"
-        },
-        {
-          "title": "Semantic depth in SEO: Go beyond keywords to rank higher",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RNjZ0R0N6WThRd2NWaTdienE2aEMzUENQTmxNTWR2eUtYMm9weHl5bXdFZFV5QlQ0a3JCMnNERWhGTXhOMWpscDc3WFFwSTRtWlQwcFBiaWJQVU5jOXc?oc=5",
-          "published_at": "1970-01-01T00:00:00+00:00",
-          "excerpt": "Semantic depth in SEO: Go beyond keywords to rank higher Search Engine Land",
-          "fetched_at": "2026-12-19T10:11:54.229902+00:00"
         }
       ]
     },
