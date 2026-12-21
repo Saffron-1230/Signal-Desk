@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T12:05:58.116973+00:00",
+  "last_updated": "2026-12-21T21:11:40.100569+00:00",
   "run_status": "success",
   "sources": {
     "ahrefs": {
@@ -4527,6 +4527,20 @@
       "color": "#18a66a",
       "articles": [
         {
+          "title": "6 times it makes sense to relax your PPC efficiency goals",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TSWR2NTA3cXdQcnk5bXNwQ0NfVWkzbFBLZWF1QnRmTGNfNEttNzA2SEF4cFdCbUZma2VlUmZuSTBMdjg1RDhmS1BBZjdvcV9FaUV2djQ5VVNKNUZXSGt4dUo0YUVhMmlSWS1la0pydw?oc=5",
+          "published_at": "2026-12-21T15:00:00+00:00",
+          "excerpt": "6 times it makes sense to relax your PPC efficiency goals Search Engine Land",
+          "fetched_at": "2026-12-21T21:11:17.095204+00:00"
+        },
+        {
+          "title": "How to optimize ecommerce category pages for AI search",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS0tUUzdRQkt3SkVpeDFWRWxRd2hLOWlvVDNlM01RSHRtZmxqVnNZTlUxWkx2dDlUUnhmTzZZRGVtc2hYZXBzeUZRLTVPWTkweWxuZVA1Z1hNTHZpSk0wcE1JWFVIY01QZVQwRzB4WEJVUTROUlF2MWU4RHNiaGFhR0M3MWJ6dw?oc=5",
+          "published_at": "2026-12-21T14:00:00+00:00",
+          "excerpt": "How to optimize ecommerce category pages for AI search Search Engine Land",
+          "fetched_at": "2026-12-21T21:11:17.095204+00:00"
+        },
+        {
           "title": "Google to introduce standalone Commerce Audiences advertising policy",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQmdaZ211TFdQQl91ZWt5MGVObHlDR1lVdnVpT2JoYUMyT21FWnFmSTVaNFRBTVRCMFlIeG84Tm9PUDVhTVVlZGZLNlF1dGwzWUVPT1diZlVTLXpRdWFTaHI1LUNXNjVsVjV4WlRWNWVIRGxwcFdCdkRjaS01TUE2bm5qRElXVHp6TVp5V1RqZkdKUUhMSVF2Q2JKUDVYSk5pNS1FMV9zUQ?oc=5",
           "published_at": "2026-12-18T17:13:28+00:00",
@@ -4856,13 +4870,6 @@
           "fetched_at": "2026-12-12T19:53:49.198502+00:00"
         },
         {
-          "title": "Google Ads AI Max: What to watch as the rollout expands",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbVpnNE41M2lHajZFNmN4QjJEQ0k4UXc2bXd2RDNCd1hhVkdrdjFvTjB6VnpKNTQxRUtoZmFFdWI0OUtKMEQ3d0FJZDBCU3M1cXFlLVJ3V1RNbTVWVzdrUzMxZW1HekpLbnJ0aEZIbVA5S2tWRURuUXJnalJlQWlzbw?oc=5",
-          "published_at": "2026-12-11T14:00:00+00:00",
-          "excerpt": "Google Ads AI Max: What to watch as the rollout expands Search Engine Land",
-          "fetched_at": "2026-12-12T19:53:49.198502+00:00"
-        },
-        {
           "title": "Why SEO must earn the trust of buyers’ AI agents",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52UTdkS0kxOWlXQkdrMjFaMDFmeGNXQ19IYkl1ZllPMFNfLXl0UEQwM3NKYWRtVmp1Wk1XQmIwNmVRTkpFeWRqMmdEYnplN21qVEZZbjZGeHFqVlVyWEw4RlQ0VFJOZ1pmb2pLX1lmRG9sU3pzQ3c?oc=5",
           "published_at": "2026-12-11T13:00:00+00:00",
@@ -4888,6 +4895,13 @@
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORFVNa1pCSXZOSVhEUUxsTzA2cEtSWU9TQ1VkYi10NVFBcVhzY0tKUEpfQ2lERkc0NjhpTVNTdmY4NjI2R1V4a0hVSzN4NUdVNmR6cVFhWVdRalpjNXM0SUZuWmpKUlY4WEJycENNVzJRdFBjUUdNMzhGaUlNRktuRlZkb0g0bVBMS00zNUt3dnZVOHNCS1J1WXhJVVpSYUZmdGFadEkydkFFNGc?oc=5",
           "published_at": "2026-12-11T08:00:00+00:00",
           "excerpt": "ChatGPT now lets users turn AI-generated images into custom merchandise Search Engine Land",
+          "fetched_at": "2026-12-12T19:53:49.198502+00:00"
+        },
+        {
+          "title": "Google Ads AI Max: What to watch as the rollout expands",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbVpnNE41M2lHajZFNmN4QjJEQ0k4UXc2bXd2RDNCd1hhVkdrdjFvTjB6VnpKNTQxRUtoZmFFdWI0OUtKMEQ3d0FJZDBCU3M1cXFlLVJ3V1RNbTVWVzdrUzMxZW1HekpLbnJ0aEZIbVA5S2tWRURuUXJnalJlQWlzbw?oc=5",
+          "published_at": "2026-12-11T08:00:00+00:00",
+          "excerpt": "Google Ads AI Max: What to watch as the rollout expands Search Engine Land",
           "fetched_at": "2026-12-12T19:53:49.198502+00:00"
         },
         {
@@ -13698,7 +13712,28 @@
       "color": "#2458d3",
       "articles": [
         {
-          "title": "Google Cloud Tells Sites To Publish Markdown & llms.txt For AI Bots via @sejournal, @MattGSouthern",
+          "title": "WordPress SEO Checklist For 2027 – 14 Steps Before You Launch via @sejournal, @MattGSouthern",
+          "url": "https://www.searchenginejournal.com/wordpress-seo/site-launch-checklist/",
+          "published_at": "2026-12-21T18:00:46+00:00",
+          "excerpt": "Learn the WordPress SEO fundamentals that separate high-performing sites from those buried in search results. The post WordPress SEO Checklist For 2027 – 14 Steps Before You Launch appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-21T21:11:28.337912+00:00"
+        },
+        {
+          "title": "Smart Bidding Needs Clean Conversion Data – 6 Checks Before You Switch via @sejournal, @timothyjjensen",
+          "url": "https://www.searchenginejournal.com/smart-bidding-needs-clean-conversion-data-6-checks-before-you-switch/597982/",
+          "published_at": "2026-12-21T15:00:35+00:00",
+          "excerpt": "Walk through the conversion setup areas you should check to ensure proper performance of smart bidding in Google Ads The post Smart Bidding Needs Clean Conversion Data – 6 Checks Before You Switch appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-21T21:11:28.337912+00:00"
+        },
+        {
+          "title": "20 SEO & AI Search Experts’ Advice For 2027: What To Stop Doing & What To Do Instead via @sejournal, @theshelleywalsh",
+          "url": "https://www.searchenginejournal.com/20-seo-experts-offer-their-advice-for-2027/601797/",
+          "published_at": "2026-12-21T13:00:03+00:00",
+          "excerpt": "We asked 20 SEO and AI search experts for the one thing to stop doing in 2027. Their answers favor fundamentals, honest measurement, and brand. The post 20 SEO & AI Search Experts’ Advice For 2027: What To Stop Doing & What To Do Instead appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-21T21:11:28.337912+00:00"
+        },
+        {
+          "title": "Google Cloud Recommends A Tactic Mueller Called ‘A Stupid Idea’ via @sejournal, @MattGSouthern",
           "url": "https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/",
           "published_at": "2026-12-20T13:04:43+00:00",
           "excerpt": "Google Cloud recommends Markdown pages and llms.txt for AI crawlers, but says there's no public evidence yet Markdown changes how often AI answers cite pages. The post Google Cloud Tells Sites To Publish Markdown & llms.txt For AI Bots appeared first on Search Engine Journal .",
@@ -13992,7 +14027,7 @@
           "fetched_at": "2026-12-11T21:07:57.708367+00:00"
         },
         {
-          "title": "Paid Media in 2027: The Agency Playbook",
+          "title": "Paid Media In 2027: 5 Platform Checklists For Agency Teams",
           "url": "https://www.searchenginejournal.com/partner-resources/paid-media-in-2027-the-agency-playbook/?itm_source=website&itm_medium=home-page&itm_campaign=synd-lunio-121126",
           "published_at": "2026-12-11T09:39:11+00:00",
           "excerpt": "Use Lunio’s five paid media checklists to assess lead quality, spot wasted ad spend, and decide when to raise a client’s budget or run a separately funded test.",
@@ -19738,6 +19773,13 @@
       "color": "#8b5cf6",
       "articles": [
         {
+          "title": "Find the top AI-cited sources in your market with Semrush [New feature]",
+          "url": "https://www.semrush.com/blog/find-top-ai-cited-sources-in-your-market-sources-overview/",
+          "published_at": "2026-12-21T13:28:00+00:00",
+          "excerpt": "Semrush Sources Overview shows the domains and pages LLMs cite in recommendations related to your business. Benchmark your citations against competitors and get a top sources list.",
+          "fetched_at": "2026-12-21T21:11:33.360120+00:00"
+        },
+        {
           "title": "Create an AI Brand Visibility Report [+ Template]",
           "url": "https://www.semrush.com/blog/create-ai-seo-search-marketing-report/",
           "published_at": "2026-12-17T10:24:00+00:00",
@@ -21979,6 +22021,13 @@
       "color": "#178bd4",
       "articles": [
         {
+          "title": "3 Exclusions That Stop Display Ads From Wasting Your Budget",
+          "url": "https://www.webfx.com/blog/ppc/display-ad-exclusions/",
+          "published_at": "2026-12-15T12:54:40+00:00",
+          "excerpt": "The post 3 Exclusions That Stop Display Ads From Wasting Your Budget appeared first on WebFX .",
+          "fetched_at": "2026-12-21T21:11:35.887473+00:00"
+        },
+        {
           "title": "Blog Search Traffic Down 53%, Home Pages 8% [783-Site Study]",
           "url": "https://www.webfx.com/blog/ai/blog-search-traffic-decline/",
           "published_at": "2026-12-14T14:00:00+00:00",
@@ -22938,6 +22987,13 @@
       "color": "#34a853",
       "articles": [
         {
+          "title": "Using decision models with A2UI",
+          "url": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
+          "published_at": "2026-12-21T00:00:00+00:00",
+          "excerpt": "A2UI is an open protocol that lets an AI agent show a user interface instead of only text. The agent...",
+          "fetched_at": "2026-12-21T21:11:39.240217+00:00"
+        },
+        {
           "title": "Self evolving AI in practice: Six emerging enterprise patterns",
           "url": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
           "published_at": "2026-12-18T00:00:00+00:00",
@@ -23824,6 +23880,20 @@
       ],
       "color": "#ea4335",
       "articles": [
+        {
+          "title": "Spot market shifts faster with Google Trends in Ask Advisor.",
+          "url": "https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/",
+          "published_at": "2026-12-21T17:00:00+00:00",
+          "excerpt": "Spot market shifts using Google Trends in Ask Advisor in Google Analytics to analyze search interest metrics. See what's new.",
+          "fetched_at": "2026-12-21T21:11:40.097736+00:00"
+        },
+        {
+          "title": "70 of our most helpful tips and prompts of 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+          "published_at": "2026-12-21T16:00:00+00:00",
+          "excerpt": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+          "fetched_at": "2026-12-21T21:11:40.097736+00:00"
+        },
         {
           "title": "Introducing Gemini Helium",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
