@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T17:26:15.329659+00:00",
+  "last_updated": "2026-12-21T12:05:58.116973+00:00",
   "run_status": "success",
   "sources": {
     "ahrefs": {
@@ -4541,11 +4541,25 @@
           "fetched_at": "2026-08-05T13:29:53.097013+05:30"
         },
         {
+          "title": "Martin Splitt has left the Google Search team",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZ2wwVjVEbTA1enMwUUFuNUF3SXg1ZzNjdWI5OWxLLV9XRGVkdlVMalE3bTFwdzMzUFlJclNjQlFzV0JwQmxkdXd1R2c5UHhnU19sUlZKUWJ1SktNVElkN21UUHdNN1ZidGxTbEd0b2lhNEtnMWFtdmloVTJKZkVwRTVCOHNyV3lW?oc=5",
+          "published_at": "2026-12-18T15:43:53+00:00",
+          "excerpt": "Martin Splitt has left the Google Search team Search Engine Land",
+          "fetched_at": "2026-12-21T12:05:33.906708+00:00"
+        },
+        {
           "title": "Google drops lawsuit against SerpApi",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1rNkp6bkxpLUV1RGFMRlZUWDRySzJud0xTU0t4cGlwTU9DSk9ndnVEZ29JYlhvRHRqbHcwcDNPaTNIM2drV0YzbUJWV01YeWZscXM0RVd3RWl4a0ZQR3puVXFfaUc5Zi1vNU5TYm5tbVI1YWlJTXF6Y2hzMFM?oc=5",
           "published_at": "2026-12-18T14:08:31+00:00",
           "excerpt": "Google drops lawsuit against SerpApi Search Engine Land",
           "fetched_at": "2026-12-19T10:11:54.229902+00:00"
+        },
+        {
+          "title": "Ads in AI Overviews: What you can and can’t measure",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mdk1RLTltSWh6aHhfTzJMSENkZHMxa25mbnZrZzJFRHRHS1BaUlhvTk9wTkh2em5MZS1lUFZYanNrUldwRExxdG5ZSER6ekp4N0x1TU1rVDdnOXE1Tk9NTHVZVlFza0MyWTlGNA?oc=5",
+          "published_at": "2026-12-18T14:00:00+00:00",
+          "excerpt": "Ads in AI Overviews: What you can and can’t measure Search Engine Land",
+          "fetched_at": "2026-12-21T12:05:33.906708+00:00"
         },
         {
           "title": "Why the three pillars of SEO are no longer enough",
@@ -5360,13 +5374,6 @@
           "fetched_at": "2026-12-01T22:54:56.749269+00:00"
         },
         {
-          "title": "AI search traffic by industry: How does your site compare?",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1RZDBMVDgtaDNUdG5fcF9ja19tOXFqN0k4U2pHMk1wUkJFcFFRZVItLTZfMjJSN0UySDNJVS1yV3N1bGJCOTNaSl91VU1KYlRtTVVKVUx1X2tYaW85c0dyT3FfN3dZV2dXaUYzNXJJTzRnVHc?oc=5",
-          "published_at": "2026-11-30T16:00:00+00:00",
-          "excerpt": "AI search traffic by industry: How does your site compare? Search Engine Land",
-          "fetched_at": "2026-12-01T22:54:56.749269+00:00"
-        },
-        {
           "title": "Where Google Maps gets lost — and AI search does better",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNGRRLXBZdWt5S1lLdTM4R2ZwRDR2TlNJMmtwZWp6S2VZZUwwTFY1RnB6aGk2UWFFLW1MMlJpOXhUdWxnU1A3UmtnRHRfanBGNXJXLU91VmJDUjR6NElPTEczMjV5VHMzOFRZMzh5OWhMVU10RlEwUUlSWW93WXBxbU9lV3owbVRPVXVqb09HQlozOGM?oc=5",
           "published_at": "2026-11-30T15:00:00+00:00",
@@ -5393,6 +5400,13 @@
           "published_at": "2026-11-30T08:00:00+00:00",
           "excerpt": "Report: Google to revamp Search into personal knowledge agent in 2027 Search Engine Land",
           "fetched_at": "2026-11-30T15:52:24.712482+00:00"
+        },
+        {
+          "title": "AI search traffic by industry: How does your site compare?",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1RZDBMVDgtaDNUdG5fcF9ja19tOXFqN0k4U2pHMk1wUkJFcFFRZVItLTZfMjJSN0UySDNJVS1yV3N1bGJCOTNaSl91VU1KYlRtTVVKVUx1X2tYaW85c0dyT3FfN3dZV2dXaUYzNXJJTzRnVHc?oc=5",
+          "published_at": "2026-11-30T08:00:00+00:00",
+          "excerpt": "AI search traffic by industry: How does your site compare? Search Engine Land",
+          "fetched_at": "2026-12-01T22:54:56.749269+00:00"
         },
         {
           "title": "Google Ads introduces $5 daily minimum for Demand Gen campaigns",
@@ -21340,6 +21354,20 @@
       "color": "#6757d9",
       "articles": [
         {
+          "title": "Vector.co Pricing in 2027: Plans, Credits, Reviews, and Is It Worth $36,000 a Year?",
+          "url": "https://www.factors.ai/blog/vector-co-pricing",
+          "published_at": "2026-12-21T00:00:00+00:00",
+          "excerpt": "Vector.co pricing ranges from $36,000 to $96,000 a year, decided by your site traffic and ad spend. We break down the plans, credits and what users say.",
+          "fetched_at": "2026-11-19T13:37:43.818053+00:00"
+        },
+        {
+          "title": "Which Companies Saw or Clicked Your LinkedIn Ads? A Step-by-Step Guide",
+          "url": "https://www.factors.ai/blog/companies-that-saw-or-clicked-linkedin-ads",
+          "published_at": "2026-12-21T00:00:00+00:00",
+          "excerpt": "See which companies saw or clicked your LinkedIn ads, why LinkedIn misses some target accounts, and how Factors.ai links ad views to site visits.",
+          "fetched_at": "2026-11-27T14:03:51.454219+00:00"
+        },
+        {
           "title": "Top LinkedIn Ads Agencies",
           "url": "https://www.factors.ai/blog/top-linkedin-ads-agencies",
           "published_at": "2026-12-18T00:00:00+00:00",
@@ -21396,13 +21424,6 @@
           "fetched_at": "2026-12-03T04:02:51.998744+00:00"
         },
         {
-          "title": "Which Companies Saw or Clicked Your LinkedIn Ads? A Step-by-Step Guide",
-          "url": "https://www.factors.ai/blog/companies-that-saw-or-clicked-linkedin-ads",
-          "published_at": "2026-11-30T00:00:00+00:00",
-          "excerpt": "See which companies saw or clicked your LinkedIn ads, why LinkedIn misses some target accounts, and how Factors.ai links ad views to site visits.",
-          "fetched_at": "2026-11-27T14:03:51.454219+00:00"
-        },
-        {
           "title": "HubSpot ABM vs Demandbase for Buyer Intent, Ads, and Attribution",
           "url": "https://www.factors.ai/blog/hubspot-abm-vs-demandbase",
           "published_at": "2026-11-30T00:00:00+00:00",
@@ -21450,13 +21471,6 @@
           "published_at": "2026-11-23T00:00:00+00:00",
           "excerpt": "Compare 8 Vector.co alternatives for ABM, website visitor identification, and attribution. Explore features, pricing, strengths, and drawbacks.",
           "fetched_at": "2026-11-23T15:03:21.344590+00:00"
-        },
-        {
-          "title": "Vector.co Pricing in 2027: Plans, Credits, Reviews, and Is It Worth $36,000 a Year?",
-          "url": "https://www.factors.ai/blog/vector-co-pricing",
-          "published_at": "2026-11-20T00:00:00+00:00",
-          "excerpt": "Vector.co pricing ranges from $36,000 to $96,000 a year, decided by your site traffic and ad spend. We break down the plans, credits and what users say.",
-          "fetched_at": "2026-11-19T13:37:43.818053+00:00"
         },
         {
           "title": "8 Vector.co Alternatives for ABM, Visitor ID, and Attribution (2026)",
