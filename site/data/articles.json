@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T21:11:40.100569+00:00",
+  "last_updated": "2026-12-22T11:52:42.777060+00:00",
   "run_status": "success",
   "sources": {
     "ahrefs": {
@@ -4534,11 +4534,25 @@
           "fetched_at": "2026-12-21T21:11:17.095204+00:00"
         },
         {
+          "title": "Google removes blog post saying it broke the contract with the web",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd2N6ZzlCM0c1YzZqWjVqYVJhSlZxdUQ1NmdONTJTRGxXVlhlTV8zdzNqRk1CLWJMMmF6WkxoWXNINHRBX2lzMm93dDdRTmxuczdJTWFjOGdENDQxR21ITXBaVDdpTDVFUTZHeVh6RDVpYklxZXNOcXFFWmh1TnNGTjc1MnFjcDg3SzBURGV2dzRaZ2VESzBSeVBjamgxYWw3THpsYg?oc=5",
+          "published_at": "2026-12-21T14:44:11+00:00",
+          "excerpt": "Google removes blog post saying it broke the contract with the web Search Engine Land",
+          "fetched_at": "2026-12-22T11:52:22.932409+00:00"
+        },
+        {
           "title": "How to optimize ecommerce category pages for AI search",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS0tUUzdRQkt3SkVpeDFWRWxRd2hLOWlvVDNlM01RSHRtZmxqVnNZTlUxWkx2dDlUUnhmTzZZRGVtc2hYZXBzeUZRLTVPWTkweWxuZVA1Z1hNTHZpSk0wcE1JWFVIY01QZVQwRzB4WEJVUTROUlF2MWU4RHNiaGFhR0M3MWJ6dw?oc=5",
           "published_at": "2026-12-21T14:00:00+00:00",
           "excerpt": "How to optimize ecommerce category pages for AI search Search Engine Land",
           "fetched_at": "2026-12-21T21:11:17.095204+00:00"
+        },
+        {
+          "title": "Google’s November 2026 core update hit smaller B2B sites hard",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUnkzRnlPb1J1SEpYWk96eUxEeFVZUXZET19lZG91VUxyQjBOYklUUmpVb3Roa3ZrZG91LXhkU1hsaDVJX3dqMFZlMGpPa3h0emx0TnZWV0k4YTZUWkdTN3RtWnQ5eUZNYmZjUWNxWWh4WmpnZVdyWWJOYy1hQ1FaMjVnN0h2QQ?oc=5",
+          "published_at": "2026-12-21T13:00:00+00:00",
+          "excerpt": "Google’s November 2026 core update hit smaller B2B sites hard Search Engine Land",
+          "fetched_at": "2026-12-22T11:52:22.932409+00:00"
         },
         {
           "title": "Google to introduce standalone Commerce Audiences advertising policy",
@@ -4553,6 +4567,13 @@
           "published_at": "2026-12-18T16:59:00+00:00",
           "excerpt": "The latest jobs in search marketing Search Engine Land",
           "fetched_at": "2026-08-05T13:29:53.097013+05:30"
+        },
+        {
+          "title": "Melissa Mackey shares how she overspent a client’s PPC budget by $30,000",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN2xQQUlISlBwektrX0tDeEJkYU5vb2J4cGtuUU54ZTRwUzQ2ZlE3S0VvN3h1S2VqM3RHTVEyYUhCQldUZ3ljQjdSLU5Gd2FmdWFuVDVQTXlCcXVKaW1peDdiTkJEaXl4TFNTNGZYNGVqMktoNkpUSk5tYXJOZFhYYWhnYnViVnBneUJaX1dubFowVTBrN1ctVTVHWjA3X0RtRlpKWER3eWg?oc=5",
+          "published_at": "2026-12-18T16:51:15+00:00",
+          "excerpt": "Melissa Mackey shares how she overspent a client’s PPC budget by $30,000 Search Engine Land",
+          "fetched_at": "2026-12-22T11:52:22.932409+00:00"
         },
         {
           "title": "Martin Splitt has left the Google Search team",
@@ -13712,6 +13733,27 @@
       "color": "#2458d3",
       "articles": [
         {
+          "title": "Traffic Drop Or Market Dip? Google Analytics’ AI Adds Trends Data via @sejournal, @MattGSouthern",
+          "url": "https://www.searchenginejournal.com/traffic-drop-or-market-dip-google-analytics-ai-adds-trends-data/602564/",
+          "published_at": "2026-12-21T23:26:35+00:00",
+          "excerpt": "Google Analytics' AI assistant now pulls in Google Trends data, letting you ask whether an organic traffic drop matches lower search interest in your category. The post Traffic Drop Or Market Dip? Google Analytics’ AI Adds Trends Data appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-22T11:52:33.616175+00:00"
+        },
+        {
+          "title": "Google Says Some AI Overviews Can Reflect The Web’s Slant via @sejournal, @MattGSouthern",
+          "url": "https://www.searchenginejournal.com/google-says-some-ai-overviews-can-reflect-the-webs-slant/602547/",
+          "published_at": "2026-12-21T22:15:22+00:00",
+          "excerpt": "Google says AI Overviews can reflect the web's slant on some open-ended questions. The post Google Says Some AI Overviews Can Reflect The Web’s Slant appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-22T11:52:33.616175+00:00"
+        },
+        {
+          "title": "Your Direct Traffic May Be Mostly Link Clicks, Google’s Mueller Says via @sejournal, @MattGSouthern",
+          "url": "https://www.searchenginejournal.com/your-direct-traffic-may-be-mostly-link-clicks-googles-mueller-says/602541/",
+          "published_at": "2026-12-21T21:23:20+00:00",
+          "excerpt": "A Google Search Advocate thinks most direct traffic outside big brands is probably link clicks, and he'd rather study attributed visits than extrapolate. The post Your Direct Traffic May Be Mostly Link Clicks, Google’s Mueller Says appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-22T11:52:33.616175+00:00"
+        },
+        {
           "title": "WordPress SEO Checklist For 2027 – 14 Steps Before You Launch via @sejournal, @MattGSouthern",
           "url": "https://www.searchenginejournal.com/wordpress-seo/site-launch-checklist/",
           "published_at": "2026-12-21T18:00:46+00:00",
@@ -13719,7 +13761,7 @@
           "fetched_at": "2026-12-21T21:11:28.337912+00:00"
         },
         {
-          "title": "Smart Bidding Needs Clean Conversion Data – 6 Checks Before You Switch via @sejournal, @timothyjjensen",
+          "title": "6 Conversion Setup Checks To Run Before Turning On Smart Bidding via @sejournal, @timothyjjensen",
           "url": "https://www.searchenginejournal.com/smart-bidding-needs-clean-conversion-data-6-checks-before-you-switch/597982/",
           "published_at": "2026-12-21T15:00:35+00:00",
           "excerpt": "Walk through the conversion setup areas you should check to ensure proper performance of smart bidding in Google Ads The post Smart Bidding Needs Clean Conversion Data – 6 Checks Before You Switch appeared first on Search Engine Journal .",
@@ -13733,7 +13775,7 @@
           "fetched_at": "2026-12-21T21:11:28.337912+00:00"
         },
         {
-          "title": "Google Cloud Recommends A Tactic Mueller Called ‘A Stupid Idea’ via @sejournal, @MattGSouthern",
+          "title": "Google Apologizes For Post Telling Sites To Use Markdown For AI Bots via @sejournal, @MattGSouthern",
           "url": "https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/",
           "published_at": "2026-12-20T13:04:43+00:00",
           "excerpt": "Google Cloud recommends Markdown pages and llms.txt for AI crawlers, but says there's no public evidence yet Markdown changes how often AI answers cite pages. The post Google Cloud Tells Sites To Publish Markdown & llms.txt For AI Bots appeared first on Search Engine Journal .",
@@ -13831,13 +13873,6 @@
           "fetched_at": "2026-12-17T11:07:11.903610+00:00"
         },
         {
-          "title": "Google Ads Accounts Can Be Over-Optimized – 4 Signs Efficiency Is Costing You Growth",
-          "url": "https://www.searchenginejournal.com/google-ads-accounts-can-be-over-optimized-4-signs-efficiency-is-costing-you-growth/598151/",
-          "published_at": "2026-12-16T20:00:37+00:00",
-          "excerpt": "Spot when tight Google Ads controls stall growth and use a dedicated test budget to reach new customers. The post Google Ads Accounts Can Be Over-Optimized – 4 Signs Efficiency Is Costing You Growth appeared first on Search Engine Journal .",
-          "fetched_at": "2026-12-17T11:07:11.903610+00:00"
-        },
-        {
           "title": "Integrated Marketing Starts With One Market Story – The Work Most Often Left Undone",
           "url": "https://www.searchenginejournal.com/integrated-marketing-starts-with-one-market-story-most-teams-skip-it/597441/",
           "published_at": "2026-12-16T18:00:00+00:00",
@@ -13892,6 +13927,13 @@
           "published_at": "2026-12-16T00:00:00+00:00",
           "excerpt": "Keep post-Christmas ads running to reach gift card shoppers and avoid spending January getting Google and Meta campaigns back up to speed. The post Don’t Turn Off Paid Media On Dec. 26 – A Q5 Playbook For Post-Holiday Sales appeared first on Search Engine Journal .",
           "fetched_at": "2026-12-16T15:30:45.164863+00:00"
+        },
+        {
+          "title": "Google Ads Accounts Can Be Over-Optimized – 4 Signs Efficiency Is Costing You Growth",
+          "url": "https://www.searchenginejournal.com/google-ads-accounts-can-be-over-optimized-4-signs-efficiency-is-costing-you-growth/598151/",
+          "published_at": "2026-12-16T00:00:00+00:00",
+          "excerpt": "Spot when tight Google Ads controls stall growth and use a dedicated test budget to reach new customers. The post Google Ads Accounts Can Be Over-Optimized – 4 Signs Efficiency Is Costing You Growth appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-17T11:07:11.903610+00:00"
         },
         {
           "title": "Google Merchant Center Image Fixes Turn On Jan. 14 via @sejournal, @MattGSouthern",
@@ -21395,6 +21437,13 @@
       "listing_container_self": true,
       "color": "#6757d9",
       "articles": [
+        {
+          "title": "Influ2 Review 2027 With Pros, Cons and Who It Suits",
+          "url": "https://www.factors.ai/blog/influ2-reviews",
+          "published_at": "2026-12-22T00:00:00+00:00",
+          "excerpt": "Users rate Influ2’s person-based ads highly, but channel reporting, setup time and LinkedIn’s 300-person minimum draw complaints.",
+          "fetched_at": "2026-12-22T11:52:39.167251+00:00"
+        },
         {
           "title": "Vector.co Pricing in 2027: Plans, Credits, Reviews, and Is It Worth $36,000 a Year?",
           "url": "https://www.factors.ai/blog/vector-co-pricing",
