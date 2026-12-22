@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T11:52:42.777060+00:00",
+  "last_updated": "2026-12-22T19:29:53.198879+00:00",
   "run_status": "success",
   "sources": {
     "ahrefs": {
@@ -40,6 +40,13 @@
       "archive_titles_canonical": true,
       "color": "#ff6b35",
       "articles": [
+        {
+          "title": "AI Shopping: How AI Assistants Pick Products (and How to Get Yours Picked)",
+          "url": "https://ahrefs.com/blog/ai-shopping/",
+          "published_at": "2026-12-22T12:40:08+00:00",
+          "excerpt": "When we asked that exact question in five AI assistants, logged out from the US, all five named Sony first. After Sony, the lists split. ChatGPT and AI Overviews each named six brands, while Gemini named 11. Only Gemini mentioned … Read more ›",
+          "fetched_at": "2026-12-22T19:29:32.367652+00:00"
+        },
         {
           "title": "7 Ways to Reverse Engineer Any Company’s Marketing (Traffic Explorer Use Cases)",
           "url": "https://ahrefs.com/blog/traffic-explorer-use-cases/",
@@ -4527,6 +4534,13 @@
       "color": "#18a66a",
       "articles": [
         {
+          "title": "Google’s Danny Sullivan on local visibility in AI search",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZ3BVMGl2TzhrRDVidkZqZEhUQ3pwVWRVaUxVcUZTX1dzVEFMQWYtdWJmVy1DeEE3UjVYVmhPaF9FZHdtZkt0SG43Ty1MWklqbWtWUU4tSVhyNXIwamFwTV9iMHhlb29oOVlQZ3lZMDktbW1xa1R4bUdqTFZ3aTVKdldoaHViNUJsZl9pMg?oc=5",
+          "published_at": "2026-12-22T13:00:00+00:00",
+          "excerpt": "Google’s Danny Sullivan on local visibility in AI search Search Engine Land",
+          "fetched_at": "2026-12-22T19:29:33.621367+00:00"
+        },
+        {
           "title": "6 times it makes sense to relax your PPC efficiency goals",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TSWR2NTA3cXdQcnk5bXNwQ0NfVWkzbFBLZWF1QnRmTGNfNEttNzA2SEF4cFdCbUZma2VlUmZuSTBMdjg1RDhmS1BBZjdvcV9FaUV2djQ5VVNKNUZXSGt4dUo0YUVhMmlSWS1la0pydw?oc=5",
           "published_at": "2026-12-21T15:00:00+00:00",
@@ -4602,6 +4616,13 @@
           "published_at": "2026-12-18T13:00:00+00:00",
           "excerpt": "Why the three pillars of SEO are no longer enough Search Engine Land",
           "fetched_at": "2026-12-18T17:46:28.965105+00:00"
+        },
+        {
+          "title": "Making defensible AI visibility decisions with imperfect QFO data",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeDZObTN2TF8yNTNrS191aEVQNVZEZUVYWHRhMER0WkdONFFKTXNYZ3hQOGhTSU5fWTBtZ015aDIzalJTMUNpRUN2Tk85cHJUcElFLV9sUzFaSTh5c3dqNkRpMFJwSVg4dnJGeUxsUzRyUGFaMXRCdXBLTlBzRDR4RHBkR19ZUjVocVZvdlRlSXNaeXQ1SFdELTRrUnhmX1hsaUpr?oc=5",
+          "published_at": "2026-12-18T12:00:00+00:00",
+          "excerpt": "Making defensible AI visibility decisions with imperfect QFO data Search Engine Land",
+          "fetched_at": "2026-12-22T19:29:33.621367+00:00"
         },
         {
           "title": "Google December 2026 core update rollout is now complete",
@@ -4868,6 +4889,13 @@
           "published_at": "2026-12-14T12:00:00+00:00",
           "excerpt": "2027 Marketing Predictions: Why Cheap Content Can Get Expensive Search Engine Land",
           "fetched_at": "2026-12-14T21:18:23.105510+00:00"
+        },
+        {
+          "title": "11 awesome ChatGPT alternatives to try + 17 runner ups",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yU05KSVNSS3hfYXhHWm5iNG5NMW1veHE1VlgwczRoMmg1aXFIZWpLUHlqcUhHdmdMdFdhNTdWNTdfUkNPMG51SXMtbnR1Q2dXRGR4R2s4NFFtMGFtUExHOUhpSUhpZw?oc=5",
+          "published_at": "2026-12-14T08:00:00+00:00",
+          "excerpt": "11 awesome ChatGPT alternatives to try + 17 runner ups Search Engine Land",
+          "fetched_at": "2026-09-29T10:48:12.552095+00:00"
         },
         {
           "title": "Xanthe Pickford-Avery shares how a local PPC campaign accidentally targeted the entire world",
@@ -8620,13 +8648,6 @@
           "published_at": "2026-09-25T07:00:00+00:00",
           "excerpt": "When more PPC budget doesn’t equal more leads Search Engine Land",
           "fetched_at": "2026-09-28T11:05:12.335424+00:00"
-        },
-        {
-          "title": "11 awesome ChatGPT alternatives to try + 17 runner ups",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yU05KSVNSS3hfYXhHWm5iNG5NMW1veHE1VlgwczRoMmg1aXFIZWpLUHlqcUhHdmdMdFdhNTdWNTdfUkNPMG51SXMtbnR1Q2dXRGR4R2s4NFFtMGFtUExHOUhpSUhpZw?oc=5",
-          "published_at": "2026-09-25T07:00:00+00:00",
-          "excerpt": "11 awesome ChatGPT alternatives to try + 17 runner ups Search Engine Land",
-          "fetched_at": "2026-09-29T10:48:12.552095+00:00"
         },
         {
           "title": "The trust crisis: SEO desperately needs accreditation",
@@ -13733,6 +13754,27 @@
       "color": "#2458d3",
       "articles": [
         {
+          "title": "1 PMax Campaign, 3 ROAS Numbers – How We Use Each One",
+          "url": "https://www.searchenginejournal.com/1-pmax-campaign-3-roas-numbers-how-we-use-each-one/600917/",
+          "published_at": "2026-12-22T18:00:38+00:00",
+          "excerpt": "A geographic holdout test gave one advertiser reason to halve PMax spend and raise bidding targets after the ads appeared to fall short of break-even. The post 1 PMax Campaign, 3 ROAS Numbers – How We Use Each One appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-22T19:29:42.736234+00:00"
+        },
+        {
+          "title": "How Multi-Location Brands Can Prepare For Scale In ChatGPT Business Hub via @sejournal, @krystal_taing",
+          "url": "https://www.searchenginejournal.com/how-multi-location-brands-can-prepare-for-scale-in-chatgpt-business-hub/600374/",
+          "published_at": "2026-12-22T15:00:57+00:00",
+          "excerpt": "Set ownership rules and test verification with a mix of franchise and corporate locations before rolling out ChatGPT Business Hub across your network. The post How Multi-Location Brands Can Prepare For Scale In ChatGPT Business Hub appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-22T19:29:42.736234+00:00"
+        },
+        {
+          "title": "AI Can’t Recommend What It Can’t Verify – AI Visibility Is A Vanity Metric via @sejournal, @theshelleywalsh",
+          "url": "https://www.searchenginejournal.com/ai-cant-recommend-what-it-cant-verify-ai-visibility-is-a-vanity-metric/601664/",
+          "published_at": "2026-12-22T13:00:32+00:00",
+          "excerpt": "AI mentions don't show foot traffic. At SEJ Live, Steve Wiideman and Allison Townsend shared what local businesses can track instead. The post AI Can’t Recommend What It Can’t Verify – AI Visibility Is A Vanity Metric appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-22T19:29:42.736234+00:00"
+        },
+        {
           "title": "Traffic Drop Or Market Dip? Google Analytics’ AI Adds Trends Data via @sejournal, @MattGSouthern",
           "url": "https://www.searchenginejournal.com/traffic-drop-or-market-dip-google-analytics-ai-adds-trends-data/602564/",
           "published_at": "2026-12-21T23:26:35+00:00",
@@ -13740,7 +13782,7 @@
           "fetched_at": "2026-12-22T11:52:33.616175+00:00"
         },
         {
-          "title": "Google Says Some AI Overviews Can Reflect The Web’s Slant via @sejournal, @MattGSouthern",
+          "title": "LLMs ‘Aren’t Great’ At Some AI Overview Questions, Google Says via @sejournal, @MattGSouthern",
           "url": "https://www.searchenginejournal.com/google-says-some-ai-overviews-can-reflect-the-webs-slant/602547/",
           "published_at": "2026-12-21T22:15:22+00:00",
           "excerpt": "Google says AI Overviews can reflect the web's slant on some open-ended questions. The post Google Says Some AI Overviews Can Reflect The Web’s Slant appeared first on Search Engine Journal .",
@@ -13852,13 +13894,6 @@
           "fetched_at": "2026-12-17T11:07:11.903610+00:00"
         },
         {
-          "title": "Google Ads Rolls Out New Search Insights Report via @sejournal, @brookeosmundson",
-          "url": "https://www.searchenginejournal.com/google-ads-rolls-out-new-search-insights-report/601886/",
-          "published_at": "2026-12-16T23:50:38+00:00",
-          "excerpt": "The new Google Ads Search Insights report connects search terms, ad copy, and landing pages, showing where Google AI changed what advertisers served. The post Google Ads Rolls Out New Search Insights Report appeared first on Search Engine Journal .",
-          "fetched_at": "2026-12-17T11:07:11.903610+00:00"
-        },
-        {
           "title": "Google Announces January Core Update With December’s Still Rolling Out via @sejournal, @MattGSouthern",
           "url": "https://www.searchenginejournal.com/google-january-2027-core-update/601905/",
           "published_at": "2026-12-16T23:20:13+00:00",
@@ -13927,6 +13962,13 @@
           "published_at": "2026-12-16T00:00:00+00:00",
           "excerpt": "Keep post-Christmas ads running to reach gift card shoppers and avoid spending January getting Google and Meta campaigns back up to speed. The post Don’t Turn Off Paid Media On Dec. 26 – A Q5 Playbook For Post-Holiday Sales appeared first on Search Engine Journal .",
           "fetched_at": "2026-12-16T15:30:45.164863+00:00"
+        },
+        {
+          "title": "Google Ads Rolls Out New Search Insights Report",
+          "url": "https://www.searchenginejournal.com/google-ads-rolls-out-new-search-insights-report/601886/",
+          "published_at": "2026-12-16T00:00:00+00:00",
+          "excerpt": "The new Google Ads Search Insights report connects search terms, ad copy, and landing pages, showing where Google AI changed what advertisers served. The post Google Ads Rolls Out New Search Insights Report appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-17T11:07:11.903610+00:00"
         },
         {
           "title": "Google Ads Accounts Can Be Over-Optimized – 4 Signs Efficiency Is Costing You Growth",
@@ -23036,6 +23078,13 @@
       "color": "#34a853",
       "articles": [
         {
+          "title": "Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU",
+          "url": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/",
+          "published_at": "2026-12-22T00:00:00+00:00",
+          "excerpt": "This technical deep dive explores serving GLM-5.3-Flash on Ironwood TPU using SGLang-TorchTPU. We details runtime kernel heuristics, targeted XLA fusions, and single-host prefill/decode topology choices that achieve up to 45k tok/s/chip—outperforming colocated setups by +15% to…",
+          "fetched_at": "2026-12-22T19:29:52.371405+00:00"
+        },
+        {
           "title": "Using decision models with A2UI",
           "url": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
           "published_at": "2026-12-21T00:00:00+00:00",
@@ -23929,6 +23978,27 @@
       ],
       "color": "#ea4335",
       "articles": [
+        {
+          "title": "How we got Gemini back to the frontier",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+          "published_at": "2026-12-22T19:20:00+00:00",
+          "excerpt": "Portrait of Melvin Johnson smiling, surrounded by Gemini model cards including Helium and Neon against a dark blue nebula.",
+          "fetched_at": "2026-12-22T19:29:53.195130+00:00"
+        },
+        {
+          "title": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+          "published_at": "2026-12-22T16:00:00+00:00",
+          "excerpt": "GM is building its new OnStar AI Assistant with Google Cloud and Gemini to power smarter, context-aware vehicle controls. Find out how.",
+          "fetched_at": "2026-12-22T19:29:53.195130+00:00"
+        },
+        {
+          "title": "Bringing real-time security oversight to AI agents",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+          "published_at": "2026-12-22T14:30:00+00:00",
+          "excerpt": "Google DeepMind built a security oversight agent that cuts prompt injections by nearly 3x on Gemini. Read the full post for details.",
+          "fetched_at": "2026-12-22T19:29:53.195130+00:00"
+        },
         {
           "title": "Spot market shifts faster with Google Trends in Ask Advisor.",
           "url": "https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/",
