@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T19:29:53.198879+00:00",
+  "last_updated": "2026-12-23T11:41:27.920842+00:00",
   "run_status": "success",
   "sources": {
     "ahrefs": {
@@ -4534,6 +4534,20 @@
       "color": "#18a66a",
       "articles": [
         {
+          "title": "ChatGPT Ads advertiser growth surges 300x, but U.S. adoption stalls",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObjd5anllVlNQYmpWRVVwX0tPeEVNWVJ2bzN3b0UxbUNzcW55YmpId0JUTlI3WTJQbE9uVUw2MERTMldMZk1yRDNaS3kwYmZOTFdNZzdnUi1QQnViTXNVd2hWeXJ6Nk81VDR1TzZ1OFN6UWpVTkZ4eU9TSGY5RUE4U1ZocFdrLU1sTWtSdTVLS1hscTl2cVFHeHE0Ym5nMmpLc2U0?oc=5",
+          "published_at": "2026-12-22T16:45:57+00:00",
+          "excerpt": "ChatGPT Ads advertiser growth surges 300x, but U.S. adoption stalls Search Engine Land",
+          "fetched_at": "2026-12-23T11:41:06.528638+00:00"
+        },
+        {
+          "title": "How to find AI search content gaps with custom taxonomies",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbWVEYlhsR1FzT3ZETkdaUFJ6S1VhbXFwR2RFTl9Bc3NveE9OWTBvQzl5clVDRWw3VHF0VEVZSVNZQVhmS1B4R2Iyd3lpdnF6eHU0b0N0aktXcG9SV3JxWjF0eXFzaGNLckh5d2NFdm9mZTU2bEtUZ19QaFF5YWpvX2RXeGQ5SDZr?oc=5",
+          "published_at": "2026-12-22T15:00:00+00:00",
+          "excerpt": "How to find AI search content gaps with custom taxonomies Search Engine Land",
+          "fetched_at": "2026-12-23T11:41:06.528638+00:00"
+        },
+        {
           "title": "Google’s Danny Sullivan on local visibility in AI search",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZ3BVMGl2TzhrRDVidkZqZEhUQ3pwVWRVaUxVcUZTX1dzVEFMQWYtdWJmVy1DeEE3UjVYVmhPaF9FZHdtZkt0SG43Ty1MWklqbWtWUU4tSVhyNXIwamFwTV9iMHhlb29oOVlQZ3lZMDktbW1xa1R4bUdqTFZ3aTVKdldoaHViNUJsZl9pMg?oc=5",
           "published_at": "2026-12-22T13:00:00+00:00",
@@ -5150,13 +5164,6 @@
           "fetched_at": "2026-12-10T19:56:18.120159+00:00"
         },
         {
-          "title": "Original GEO tactics deliver smaller AI visibility gains in new study",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZUE0S1J5SFBIcDNZS203NWd5Wk5tTVRaQy1tODRIZ1RyOVVtX0hla3J5WEVaWDZWR0dSd3ZfQXZJTmZwM244b2owcFhQMnd2VmhnNUtKLUFsNWVlSHpqd1pLSmhwQW8zZ0NGdjNCc0ZWSGtfWjJSeHV3eTVBS3Y5cVlNVUNnbFB5dm9OZmFKOFA4ajk1WmVNX2tR?oc=5",
-          "published_at": "2026-12-07T17:36:14+00:00",
-          "excerpt": "Original GEO tactics deliver smaller AI visibility gains in new study Search Engine Land",
-          "fetched_at": "2026-12-08T15:44:12.233801+00:00"
-        },
-        {
           "title": "YouTube creative: Which best practices hold up?",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYi15VmVOSk1LWlJ0M3VWbGFjS1A0VlF3Y1BoVTJlUFB6QWpVRVNKb3YxNnlrblRpZ004b20xYWd2Yk90MlVQTDJhREF1TnJXRk9HaElTS0lxdWxGckNDTkhVMzRlSmo5Ykg1VjltUVdHQzduM3pmdXFfM0Q4ZFFpU1BmUzhpV0po?oc=5",
           "published_at": "2026-12-07T14:00:00+00:00",
@@ -5182,6 +5189,13 @@
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdk9jU0lSXzJYLS1qVTNUXzlDQkV5OVBZd3huTUpUR0xpZW5uTjl5a19xYV8xdmxHaXRVWVYtNDBEWHBlYVVSclhIVjFxRzJ2S19rY0FVdG5hcVFDQnNHSFlIaWk2MFl5UDM0WEJtU0hBcTNQUWZJbFlQenpfYzg2QTVpa0FsWFJsd1E?oc=5",
           "published_at": "2026-12-07T08:00:00+00:00",
           "excerpt": "Google prepares to bring ads to the Gemini app Search Engine Land",
+          "fetched_at": "2026-12-08T15:44:12.233801+00:00"
+        },
+        {
+          "title": "Original GEO tactics deliver smaller AI visibility gains in new study",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZUE0S1J5SFBIcDNZS203NWd5Wk5tTVRaQy1tODRIZ1RyOVVtX0hla3J5WEVaWDZWR0dSd3ZfQXZJTmZwM244b2owcFhQMnd2VmhnNUtKLUFsNWVlSHpqd1pLSmhwQW8zZ0NGdjNCc0ZWSGtfWjJSeHV3eTVBS3Y5cVlNVUNnbFB5dm9OZmFKOFA4ajk1WmVNX2tR?oc=5",
+          "published_at": "2026-12-07T08:00:00+00:00",
+          "excerpt": "Original GEO tactics deliver smaller AI visibility gains in new study Search Engine Land",
           "fetched_at": "2026-12-08T15:44:12.233801+00:00"
         },
         {
@@ -13754,6 +13768,41 @@
       "color": "#2458d3",
       "articles": [
         {
+          "title": "Your WordPress New-Tab Links May Still Send No Referrer via @sejournal, @MattGSouthern",
+          "url": "https://www.searchenginejournal.com/your-wordpress-new-tab-links-may-still-send-no-referrer/602700/",
+          "published_at": "2026-12-23T00:30:00+00:00",
+          "excerpt": "WordPress 7.1 stopped the block editor from adding noreferrer to new-tab links, except in File blocks. Google's Mueller says noopener alone is probably fine. The post Your WordPress New-Tab Links May Still Send No Referrer appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-23T11:41:16.552663+00:00"
+        },
+        {
+          "title": "SEO & AI Search Jobs: 28% Of Titles Now Say AEO, GEO Or AI Search via @sejournal, @MattGSouthern",
+          "url": "https://www.searchenginejournal.com/seo-ai-search-jobs-28-of-titles-now-say-aeo-geo-or-ai-search/602690/",
+          "published_at": "2026-12-22T23:30:00+00:00",
+          "excerpt": "AI search labels are spreading in search job titles while openings stay about level. Most titles with new labels also name SEO or organic search. The post SEO & AI Search Jobs: 28% Of Titles Now Say AEO, GEO Or AI Search appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-23T11:41:16.552663+00:00"
+        },
+        {
+          "title": "Google Visibility In December: Reddit Down, Yelp And YouTube Up via @sejournal, @MattGSouthern",
+          "url": "https://www.searchenginejournal.com/google-visibility-in-december-reddit-down-yelp-and-youtube-up/602679/",
+          "published_at": "2026-12-22T22:30:00+00:00",
+          "excerpt": "One dataset shows how three big community sites moved in U.S. search across Google's latest core update, and how two have changed direction this year. The post Google Visibility In December: Reddit Down, Yelp And YouTube Up appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-23T11:41:16.552663+00:00"
+        },
+        {
+          "title": "Google Server Lets AI Assistants Query Search Console Data via @sejournal, @MattGSouthern",
+          "url": "https://www.searchenginejournal.com/google-server-lets-ai-assistants-query-search-console-data/602670/",
+          "published_at": "2026-12-22T21:09:52+00:00",
+          "excerpt": "Google runs a Search Console MCP server that lets AI assistants query performance data. It isn't on Google's list of supported MCP servers. The post Google Server Lets AI Assistants Query Search Console Data appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-23T11:41:16.552663+00:00"
+        },
+        {
+          "title": "Your AI Prompt Isn’t The Search Query via @sejournal, @chrisgreenseo",
+          "url": "https://www.searchenginejournal.com/your-ai-prompt-isnt-the-search-query/602358/",
+          "published_at": "2026-12-22T20:00:30+00:00",
+          "excerpt": "How much does ChatGPT memory change what gets recommended? Chris Green tested one prompt across four accounts with different histories. Here's what shifted. The post Your AI Prompt Isn’t The Search Query appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-23T11:41:16.552663+00:00"
+        },
+        {
           "title": "1 PMax Campaign, 3 ROAS Numbers – How We Use Each One",
           "url": "https://www.searchenginejournal.com/1-pmax-campaign-3-roas-numbers-how-we-use-each-one/600917/",
           "published_at": "2026-12-22T18:00:38+00:00",
@@ -13761,7 +13810,7 @@
           "fetched_at": "2026-12-22T19:29:42.736234+00:00"
         },
         {
-          "title": "How Multi-Location Brands Can Prepare For Scale In ChatGPT Business Hub via @sejournal, @krystal_taing",
+          "title": "Multi-Location Brands Can Prepare For Scale In ChatGPT Business Hub Now via @sejournal, @krystal_taing",
           "url": "https://www.searchenginejournal.com/how-multi-location-brands-can-prepare-for-scale-in-chatgpt-business-hub/600374/",
           "published_at": "2026-12-22T15:00:57+00:00",
           "excerpt": "Set ownership rules and test verification with a mix of franchise and corporate locations before rolling out ChatGPT Business Hub across your network. The post How Multi-Location Brands Can Prepare For Scale In ChatGPT Business Hub appeared first on Search Engine Journal .",
@@ -13775,7 +13824,7 @@
           "fetched_at": "2026-12-22T19:29:42.736234+00:00"
         },
         {
-          "title": "Traffic Drop Or Market Dip? Google Analytics’ AI Adds Trends Data via @sejournal, @MattGSouthern",
+          "title": "Google Adds Trends Search Interest To Ask Advisor In Analytics via @sejournal, @MattGSouthern",
           "url": "https://www.searchenginejournal.com/traffic-drop-or-market-dip-google-analytics-ai-adds-trends-data/602564/",
           "published_at": "2026-12-21T23:26:35+00:00",
           "excerpt": "Google Analytics' AI assistant now pulls in Google Trends data, letting you ask whether an organic traffic drop matches lower search interest in your category. The post Traffic Drop Or Market Dip? Google Analytics’ AI Adds Trends Data appeared first on Search Engine Journal .",
@@ -13789,7 +13838,7 @@
           "fetched_at": "2026-12-22T11:52:33.616175+00:00"
         },
         {
-          "title": "Your Direct Traffic May Be Mostly Link Clicks, Google’s Mueller Says via @sejournal, @MattGSouthern",
+          "title": "Most Direct Traffic Outside Big Brands Is Likely Link Clicks via @sejournal, @MattGSouthern",
           "url": "https://www.searchenginejournal.com/your-direct-traffic-may-be-mostly-link-clicks-googles-mueller-says/602541/",
           "published_at": "2026-12-21T21:23:20+00:00",
           "excerpt": "A Google Search Advocate thinks most direct traffic outside big brands is probably link clicks, and he'd rather study attributed visits than extrapolate. The post Your Direct Traffic May Be Mostly Link Clicks, Google’s Mueller Says appeared first on Search Engine Journal .",
@@ -13859,14 +13908,14 @@
           "fetched_at": "2026-12-18T17:46:40.781883+00:00"
         },
         {
-          "title": "How Many Conversions Sell A Car – The PPC Measurement Question To Ask via @sejournal, @gregjarboe",
+          "title": "How Many Conversions Sell A Car – The PPC Measurement Question To Ask",
           "url": "https://www.searchenginejournal.com/how-many-conversions-sell-a-car-the-ppc-measurement-question-to-ask/601361/",
-          "published_at": "2026-12-18T13:00:27+00:00",
+          "published_at": "2026-12-18T00:00:00+00:00",
           "excerpt": "Your cost per lead can drop while sales stall if Google Ads treats every form submission like a booked appointment. The post How Many Conversions Sell A Car – The PPC Measurement Question To Ask appeared first on Search Engine Journal .",
           "fetched_at": "2026-12-18T17:46:40.781883+00:00"
         },
         {
-          "title": "How To Handle Temporarily Out-Of-Stock Products Without Losing Visibility via @sejournal, @rollerblader",
+          "title": "How To Handle Temporarily Out-Of-Stock Products Without Losing Visibility",
           "url": "https://www.searchenginejournal.com/ask-an-seo-how-to-handle-temporarily-out-of-stock-products-without-losing-visibility/595978/",
           "published_at": "2026-12-17T18:00:58+00:00",
           "excerpt": "Give shoppers a reason to return to out-of-stock product pages with restock alerts, and tell search engines when inventory is back. The post How To Handle Temporarily Out-Of-Stock Products Without Losing Visibility appeared first on Search Engine Journal .",
@@ -21480,25 +21529,25 @@
       "color": "#6757d9",
       "articles": [
         {
-          "title": "Influ2 Review 2027 With Pros, Cons and Who It Suits",
-          "url": "https://www.factors.ai/blog/influ2-reviews",
-          "published_at": "2026-12-22T00:00:00+00:00",
-          "excerpt": "Users rate Influ2’s person-based ads highly, but channel reporting, setup time and LinkedIn’s 300-person minimum draw complaints.",
-          "fetched_at": "2026-12-22T11:52:39.167251+00:00"
-        },
-        {
           "title": "Vector.co Pricing in 2027: Plans, Credits, Reviews, and Is It Worth $36,000 a Year?",
           "url": "https://www.factors.ai/blog/vector-co-pricing",
-          "published_at": "2026-12-21T00:00:00+00:00",
+          "published_at": "2026-12-22T00:00:00+00:00",
           "excerpt": "Vector.co pricing ranges from $36,000 to $96,000 a year, decided by your site traffic and ad spend. We break down the plans, credits and what users say.",
           "fetched_at": "2026-11-19T13:37:43.818053+00:00"
         },
         {
           "title": "Which Companies Saw or Clicked Your LinkedIn Ads? A Step-by-Step Guide",
           "url": "https://www.factors.ai/blog/companies-that-saw-or-clicked-linkedin-ads",
-          "published_at": "2026-12-21T00:00:00+00:00",
+          "published_at": "2026-12-22T00:00:00+00:00",
           "excerpt": "See which companies saw or clicked your LinkedIn ads, why LinkedIn misses some target accounts, and how Factors.ai links ad views to site visits.",
           "fetched_at": "2026-11-27T14:03:51.454219+00:00"
+        },
+        {
+          "title": "Influ2 Review 2027 With Pros, Cons and Who It Suits",
+          "url": "https://www.factors.ai/blog/influ2-reviews",
+          "published_at": "2026-12-22T00:00:00+00:00",
+          "excerpt": "Users rate Influ2’s person-based ads highly, but channel reporting, setup time and LinkedIn’s 300-person minimum draw complaints.",
+          "fetched_at": "2026-12-22T11:52:39.167251+00:00"
         },
         {
           "title": "Top LinkedIn Ads Agencies",
@@ -23085,6 +23134,13 @@
           "fetched_at": "2026-12-22T19:29:52.371405+00:00"
         },
         {
+          "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+          "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+          "published_at": "2026-12-22T00:00:00+00:00",
+          "excerpt": "Reconciling 100+ data sources across Google's data center supply chain requires deterministic control and strict governance. This post walks through how we built a unified Agent Development Kit and Remote MCP platform over Spanner, BigQuery, and agent search in Gemini, serving b…",
+          "fetched_at": "2026-12-23T11:41:27.051798+00:00"
+        },
+        {
           "title": "Using decision models with A2UI",
           "url": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
           "published_at": "2026-12-21T00:00:00+00:00",
@@ -23978,6 +24034,13 @@
       ],
       "color": "#ea4335",
       "articles": [
+        {
+          "title": "How we’re partnering with Japan’s creative community to build AI responsibly",
+          "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/",
+          "published_at": "2026-12-23T02:00:00+00:00",
+          "excerpt": "A wooden desk with an embossed Google “G” logo and potted green plants in front of a backlit white backdrop reading “The Beyond Series — The Next Canvas.”",
+          "fetched_at": "2026-12-23T11:41:27.917238+00:00"
+        },
         {
           "title": "How we got Gemini back to the frontier",
           "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
