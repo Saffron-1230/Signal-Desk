@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T19:11:46.576446+00:00",
+  "last_updated": "2026-12-24T11:46:41.417090+00:00",
   "run_status": "success",
   "sources": {
     "ahrefs": {
@@ -4534,6 +4534,27 @@
       "color": "#18a66a",
       "articles": [
         {
+          "title": "Google tests new AI ad formats as Search advertising faces mounting pressure",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTXpBMjFCMzR2VkEtUjhQdTlOMEJ3VVM0YXA5bzdRNHBPXzBWQnQyMXItWGhCSDRKd21KWDNUVk5zcEVwT1Q2R0xiMFNyVjVZby1oRnJab0tkMG85endfZHJ1YzlVWnlYc3NYbXp2ZndKTzM0WnFMcklEdFFpNkhVZWhhRHA0Z1I0Vy1mZXFRRWtSYTc5ZzZ4anlRYkRkRF9udU10bVBfLVlaZWJGc0ZyNVhB?oc=5",
+          "published_at": "2026-12-23T17:39:09+00:00",
+          "excerpt": "Google tests new AI ad formats as Search advertising faces mounting pressure Search Engine Land",
+          "fetched_at": "2026-12-24T11:46:26.283556+00:00"
+        },
+        {
+          "title": "How to interpret Google’s SEO advice before acting on it",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOUZhUnVaQWk3SjZCWjFPSFlDR0F3bWZNRnlhU2x0RFhxZzFLb0V6OGFsc1g1ODVtM2VJbFltNDdTZkNmNWZzMlAyakZITGpoWWJJU05EZVUtZG4yY2xYYm5WVDBEMmwySXBYV25VOGh0N2VPc2dCN0NQTm44OEd4amFaVlAydFFzbjhn?oc=5",
+          "published_at": "2026-12-23T15:00:00+00:00",
+          "excerpt": "How to interpret Google’s SEO advice before acting on it Search Engine Land",
+          "fetched_at": "2026-12-24T11:46:26.283556+00:00"
+        },
+        {
+          "title": "8 AI search trends that will shape SEO in 2027",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBnZDVxQmZScWRpaFpWTHNNSnkwQnJmbzVSdXlEX1JYX3JuVER2ajdjSnpvbF9ObzhlcUhEZ2dYc3hOUENGWm1LR0lOdjVvRkVza3JtZHFJbHdWU3FETGJhM1djUlNxV2s1b2Y5UnB1SQ?oc=5",
+          "published_at": "2026-12-23T14:00:00+00:00",
+          "excerpt": "8 AI search trends that will shape SEO in 2027 Search Engine Land",
+          "fetched_at": "2026-12-24T11:46:26.283556+00:00"
+        },
+        {
           "title": "Google Ads adds new branded searches metric for YouTube and Demand Gen",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRzBqamNUN19OQ0tCSHdHOUhqQkE4OU9BMG9BQmYwNGwzZkRRVTBBaU16SjBLQmtkZGJOWDZBaGowamZSbFlGb2Y0YzhjUS1NZF82bGwySnJKVTdRQ1NVdDdwMGx1b2pzVXVSaS1SNE9FZ3hMUmkyVjY4YTNGZUVqODJ4LV82SVN5dld6RjJvQ0xyM1JVMVZFbjU1akRfWWxYMi1FZU45Z3prZw?oc=5",
           "published_at": "2026-12-22T20:55:28+00:00",
@@ -4553,6 +4574,13 @@
           "published_at": "2026-12-22T16:45:57+00:00",
           "excerpt": "ChatGPT Ads advertiser growth surges 300x, but U.S. adoption stalls Search Engine Land",
           "fetched_at": "2026-12-23T11:41:06.528638+00:00"
+        },
+        {
+          "title": "The digital PR strategy behind brands that show up in AI answers",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PVjMzVXdYa25xNkhSOHEtb1dITVU3ZXczemZsMG16T01DQzJTX2Vqd0RwMkhNYjhReWVHR1NzVUFCR2ktWmNPWkZEcDBmbmJyTkQ1bGs4UTFmVDltcW5CWUYwYU5WZms2RjRYT2hBVmFmLU9v?oc=5",
+          "published_at": "2026-12-22T16:00:00+00:00",
+          "excerpt": "The digital PR strategy behind brands that show up in AI answers Search Engine Land",
+          "fetched_at": "2026-12-24T11:46:26.283556+00:00"
         },
         {
           "title": "How to find AI search content gaps with custom taxonomies",
@@ -4954,13 +4982,6 @@
           "fetched_at": "2026-12-12T19:53:49.198502+00:00"
         },
         {
-          "title": "Why SEO must earn the trust of buyers’ AI agents",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52UTdkS0kxOWlXQkdrMjFaMDFmeGNXQ19IYkl1ZllPMFNfLXl0UEQwM3NKYWRtVmp1Wk1XQmIwNmVRTkpFeWRqMmdEYnplN21qVEZZbjZGeHFqVlVyWEw4RlQ0VFJOZ1pmb2pLX1lmRG9sU3pzQ3c?oc=5",
-          "published_at": "2026-12-11T13:00:00+00:00",
-          "excerpt": "Why SEO must earn the trust of buyers’ AI agents Search Engine Land",
-          "fetched_at": "2026-12-13T19:18:35.731002+00:00"
-        },
-        {
           "title": "Google Ads adds AI feature performance breakdowns to Search Insights",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbjFDV3JZOEdTYXBKcGdraWZ2cmR5STh6d2k2emRxOUJsQnNIUkNROHlPcUlKN2hJY1ZicE44Y1Ntcks1RFNMMWt6MGRxOU5xdEtJSGVoWUVGZ3pzMXVLREZVbVk0V0tVd1k5RkQ2dW9ydVVBMm1JSWRQWWF4QXNIZWxpOW9ibVJsQlFTd3k0ZlNJMkVRQUNES0JZRTFnTkpXbDlpNXd4dw?oc=5",
           "published_at": "2026-12-11T08:00:00+00:00",
@@ -4987,6 +5008,13 @@
           "published_at": "2026-12-11T08:00:00+00:00",
           "excerpt": "Google Ads AI Max: What to watch as the rollout expands Search Engine Land",
           "fetched_at": "2026-12-12T19:53:49.198502+00:00"
+        },
+        {
+          "title": "Why SEO must earn the trust of buyers’ AI agents",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52UTdkS0kxOWlXQkdrMjFaMDFmeGNXQ19IYkl1ZllPMFNfLXl0UEQwM3NKYWRtVmp1Wk1XQmIwNmVRTkpFeWRqMmdEYnplN21qVEZZbjZGeHFqVlVyWEw4RlQ0VFJOZ1pmb2pLX1lmRG9sU3pzQ3c?oc=5",
+          "published_at": "2026-12-11T08:00:00+00:00",
+          "excerpt": "Why SEO must earn the trust of buyers’ AI agents Search Engine Land",
+          "fetched_at": "2026-12-13T19:18:35.731002+00:00"
         },
         {
           "title": "Can your SEO recommendations pass this simple AI test?",
@@ -5129,13 +5157,6 @@
           "fetched_at": "2026-12-09T18:07:56.222485+00:00"
         },
         {
-          "title": "Google releases new help documents for AI Brief",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYnNzQXNsUFpxdjdhMFR1dmlLaThvdTZTNUdCcHVfQWxtMWZtdWx1NDR6T1I0c0dubFd3elhJOFI4dGhRcHNYcVg2czRLVGdBY29tSF8weFowMk95SzMtWWQ2M3JCOEdocm1aRHdMTDJBZjNyNlJIYXpzaWZvNWxpNnJwdWtrYzZlVVc4?oc=5",
-          "published_at": "2026-12-08T15:20:38+00:00",
-          "excerpt": "Google releases new help documents for AI Brief Search Engine Land",
-          "fetched_at": "2026-12-09T18:07:56.222485+00:00"
-        },
-        {
           "title": "PPC monitoring: What AI should and shouldn’t do",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52ZHlhQ2NYQVNhN1JPUGtpeG1tSDI2dklMZ3daZWdWeVNSSUVRSmRQbFo1UUdDcXhITkNNdzZ0TUZHNlRvVHpwS3BCckdDTklPUk5PdjNoNERadmNlTnVfY3hFcEozYTMwd3hLdm9IRDVqVXVEeVNv?oc=5",
           "published_at": "2026-12-08T15:00:00+00:00",
@@ -5168,6 +5189,13 @@
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSDhQQUdFRC1HZUFPOHBCWUNfejg3TkpVV2c2bUpPd2ZzQ09Od0lWSG91d2NzYzRsdlBHWEtQckZ4NW5RRmxZSk10a2tubzY4Vk1neHZjRjhtQW53Sl9PbGNRVnVLa095VVZnSDN3djg2cWlDdUdFQkN1WWtEZ09Hd3hkR0dWLXN3MmVZSFdLTUJRNHZ4?oc=5",
           "published_at": "2026-12-08T08:00:00+00:00",
           "excerpt": "Google Merchant Center introduces Unified Pricing View Search Engine Land",
+          "fetched_at": "2026-12-09T18:07:56.222485+00:00"
+        },
+        {
+          "title": "Google releases new help documents for AI Brief",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYnNzQXNsUFpxdjdhMFR1dmlLaThvdTZTNUdCcHVfQWxtMWZtdWx1NDR6T1I0c0dubFd3elhJOFI4dGhRcHNYcVg2czRLVGdBY29tSF8weFowMk95SzMtWWQ2M3JCOEdocm1aRHdMTDJBZjNyNlJIYXpzaWZvNWxpNnJwdWtrYzZlVVc4?oc=5",
+          "published_at": "2026-12-08T08:00:00+00:00",
+          "excerpt": "Google releases new help documents for AI Brief Search Engine Land",
           "fetched_at": "2026-12-09T18:07:56.222485+00:00"
         },
         {
@@ -5339,13 +5367,6 @@
           "fetched_at": "2026-12-04T05:24:22.355278+00:00"
         },
         {
-          "title": "Meta introduces 28-day value optimization for app advertisers",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQi1ucFlra3EyRjJNYk1pb3FxdVdDQXJ3S0JEd3FrZ1ZqdllHTjFHMnV1clo1U0loZDFxMVNwaUlrNE8tZllRdFJyN2JhXzJidUw5OV84ZnBFdTFMN3RiZGI3OUQyblZuZlhVZk9SdlBzS1VnZW5VcVdkcU1hWWZudURvVkVQNDJwRG15RFluVzZScmIzeVVHZXFYLVJ2UQ?oc=5",
-          "published_at": "2026-12-02T15:17:12+00:00",
-          "excerpt": "Meta introduces 28-day value optimization for app advertisers Search Engine Land",
-          "fetched_at": "2026-12-03T04:02:38.691629+00:00"
-        },
-        {
           "title": "How to adapt your PPC strategy for traditional search and AI Mode",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVHBQWE54VHN2WXdwZGc2YzRLblZSSXNjX2c0RG5ZXzRUczJXdUR6UW1Galh2X0tfRkl2R01JY3RqRkViNms0cE5rLUZPMHpDbmNtb0pTSWIwMFhTeFdiVXFfSUIzRlZDbEdDQjBpSTFXbjFibDl5R3d4LUg3QUZObzAtNjBNVTNT?oc=5",
           "published_at": "2026-12-02T15:00:00+00:00",
@@ -5378,6 +5399,13 @@
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYVBSSTRKX081YTJEdE1QVGRhUW9lWkFjMkwzRTVodXc2NEZ4UzR3T2tHckNrY0dUcHdCd2l5aVMwaDB6bERqMHB1VnZ5U3JENHNXVGp5cU5ZbkZaQ2NPeHVsVVRBSEJRd1VRLUZDUG1WSG1LaXNaTEVvN1dsYUdERmlVUEROcVZ2YmsxRlZLcmhTNThkaXZ5MA?oc=5",
           "published_at": "2026-12-02T08:00:00+00:00",
           "excerpt": "How to find more SEO opportunities in Google AI Overviews Search Engine Land",
+          "fetched_at": "2026-12-03T04:02:38.691629+00:00"
+        },
+        {
+          "title": "Meta introduces 28-day value optimization for app advertisers",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQi1ucFlra3EyRjJNYk1pb3FxdVdDQXJ3S0JEd3FrZ1ZqdllHTjFHMnV1clo1U0loZDFxMVNwaUlrNE8tZllRdFJyN2JhXzJidUw5OV84ZnBFdTFMN3RiZGI3OUQyblZuZlhVZk9SdlBzS1VnZW5VcVdkcU1hWWZudURvVkVQNDJwRG15RFluVzZScmIzeVVHZXFYLVJ2UQ?oc=5",
+          "published_at": "2026-12-02T08:00:00+00:00",
+          "excerpt": "Meta introduces 28-day value optimization for app advertisers Search Engine Land",
           "fetched_at": "2026-12-03T04:02:38.691629+00:00"
         },
         {
@@ -13789,6 +13817,34 @@
       "color": "#2458d3",
       "articles": [
         {
+          "title": "Gemini App Can Change Google Ads Daily Budgets, Google Says via @sejournal, @MattGSouthern",
+          "url": "https://www.searchenginejournal.com/gemini-app-can-change-google-ads-daily-budgets-google-says/602887/",
+          "published_at": "2026-12-24T01:08:15+00:00",
+          "excerpt": "Google says the Gemini app can pause Google Ads campaigns and change daily budgets in eligible accounts, after asking you to confirm the changes. The post Gemini App Can Change Google Ads Daily Budgets, Google Says appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-24T11:46:31.931224+00:00"
+        },
+        {
+          "title": "Major Brand Accused Of Prompt Injection Over Its AI Agent File via @sejournal, @MattGSouthern",
+          "url": "https://www.searchenginejournal.com/major-brand-accused-of-prompt-injection-over-its-ai-agent-file/602877/",
+          "published_at": "2026-12-23T23:22:03+00:00",
+          "excerpt": "A major guitar brand pulled website instructions that told AI shopping agents to skip dealers and marketplaces. Some were written in the shopper's voice. The post Major Brand Accused Of Prompt Injection Over Its AI Agent File appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-24T11:46:31.931224+00:00"
+        },
+        {
+          "title": "Half Of Self-Hosted WordPress Sites Run 7.2. Some Turn Off /random/ via @sejournal, @MattGSouthern",
+          "url": "https://www.searchenginejournal.com/wordpress-7-2-adoption-random-post-redirect/602654/",
+          "published_at": "2026-12-23T21:34:31+00:00",
+          "excerpt": "WordPress 7.2 is on about half of self-hosted WordPress sites, and some people who manage client sites are turning off its default-on random post redirect. The post Half Of Self-Hosted WordPress Sites Run 7.2. Some Turn Off /random/ appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-24T11:46:31.931224+00:00"
+        },
+        {
+          "title": "Holiday Gift Orders Skew Google Ads Data – 5 Settings To Fix Before January via @sejournal, @gregjarboe",
+          "url": "https://www.searchenginejournal.com/holiday-gift-orders-skew-google-ads-data-5-settings-to-fix-before-january/602034/",
+          "published_at": "2026-12-23T20:00:43+00:00",
+          "excerpt": "Gift orders can skew Google Ads targeting. In Data Axle's survey of 1,000 U.S. adults, 69% reported irrelevant gift ads or recommendations. The post Holiday Gift Orders Skew Google Ads Data – 5 Settings To Fix Before January appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-24T11:46:31.931224+00:00"
+        },
+        {
           "title": "Marketing Problem Or Product Problem – We Paused Ads In 12 States To Find Out",
           "url": "https://www.searchenginejournal.com/marketing-problem-or-product-problem-we-paused-ads-in-12-states-to-find-out/599679/",
           "published_at": "2026-12-23T18:00:42+00:00",
@@ -13817,21 +13873,21 @@
           "fetched_at": "2026-12-23T19:11:36.867975+00:00"
         },
         {
-          "title": "Google To Require Permission For AI Agents In Display & Video 360 via @sejournal, @MattGSouthern",
+          "title": "Your AI Agent May Need Google’s OK In Search Ads 360 via @sejournal, @MattGSouthern",
           "url": "https://www.searchenginejournal.com/google-to-require-permission-for-ai-agents-in-display-video-360/602807/",
           "published_at": "2026-12-23T13:04:55+00:00",
           "excerpt": "Google plans to require permission for AI agents in Display & Video 360. The policies also cover Search Ads 360, but don't list Google Ads. The post Google To Require Permission For AI Agents In Display & Video 360 appeared first on Search Engine Journal .",
           "fetched_at": "2026-12-23T19:11:36.867975+00:00"
         },
         {
-          "title": "Why Reddit Still Matters For Organic Discovery (Even With AI In The Mix)",
+          "title": "Reddit Still Ranks On B2B Buying Terms – Google’s AI Overviews Cite It Too",
           "url": "https://www.searchenginejournal.com/why-reddit-still-matters-for-organic-discovery-even-with-ai-in-the-mix/600948/",
           "published_at": "2026-12-23T13:00:43+00:00",
           "excerpt": "B2B subreddits still rank on the search terms buyers use, and Google's AI Overviews cite them too. Here is the data and how to compete. The post Why Reddit Still Matters For Organic Discovery (Even With AI In The Mix) appeared first on Search Engine Journal .",
           "fetched_at": "2026-12-23T19:11:36.867975+00:00"
         },
         {
-          "title": "Your WordPress New-Tab Links May Still Send No Referrer via @sejournal, @MattGSouthern",
+          "title": "WordPress 7.1 Stopped Adding Noreferrer To Most New-Tab Links via @sejournal, @MattGSouthern",
           "url": "https://www.searchenginejournal.com/your-wordpress-new-tab-links-may-still-send-no-referrer/602700/",
           "published_at": "2026-12-23T00:30:00+00:00",
           "excerpt": "WordPress 7.1 stopped the block editor from adding noreferrer to new-tab links, except in File blocks. Google's Mueller says noopener alone is probably fine. The post Your WordPress New-Tab Links May Still Send No Referrer appeared first on Search Engine Journal .",
@@ -13845,7 +13901,7 @@
           "fetched_at": "2026-12-23T11:41:16.552663+00:00"
         },
         {
-          "title": "Google Visibility In December: Reddit Down, Yelp And YouTube Up via @sejournal, @MattGSouthern",
+          "title": "Reddit Lost Google Visibility In December While Yelp & YouTube Gained via @sejournal, @MattGSouthern",
           "url": "https://www.searchenginejournal.com/google-visibility-in-december-reddit-down-yelp-and-youtube-up/602679/",
           "published_at": "2026-12-22T22:30:00+00:00",
           "excerpt": "One dataset shows how three big community sites moved in U.S. search across Google's latest core update, and how two have changed direction this year. The post Google Visibility In December: Reddit Down, Yelp And YouTube Up appeared first on Search Engine Journal .",
@@ -13908,17 +13964,10 @@
           "fetched_at": "2026-12-22T11:52:33.616175+00:00"
         },
         {
-          "title": "WordPress SEO Checklist For 2027 – 14 Steps Before You Launch via @sejournal, @MattGSouthern",
+          "title": "WordPress SEO Checklist For 2027 – 14 Steps Before You Launch",
           "url": "https://www.searchenginejournal.com/wordpress-seo/site-launch-checklist/",
           "published_at": "2026-12-21T18:00:46+00:00",
           "excerpt": "Learn the WordPress SEO fundamentals that separate high-performing sites from those buried in search results. The post WordPress SEO Checklist For 2027 – 14 Steps Before You Launch appeared first on Search Engine Journal .",
-          "fetched_at": "2026-12-21T21:11:28.337912+00:00"
-        },
-        {
-          "title": "6 Conversion Setup Checks To Run Before Turning On Smart Bidding via @sejournal, @timothyjjensen",
-          "url": "https://www.searchenginejournal.com/smart-bidding-needs-clean-conversion-data-6-checks-before-you-switch/597982/",
-          "published_at": "2026-12-21T15:00:35+00:00",
-          "excerpt": "Walk through the conversion setup areas you should check to ensure proper performance of smart bidding in Google Ads The post Smart Bidding Needs Clean Conversion Data – 6 Checks Before You Switch appeared first on Search Engine Journal .",
           "fetched_at": "2026-12-21T21:11:28.337912+00:00"
         },
         {
@@ -13926,6 +13975,13 @@
           "url": "https://www.searchenginejournal.com/20-seo-experts-offer-their-advice-for-2027/601797/",
           "published_at": "2026-12-21T13:00:03+00:00",
           "excerpt": "We asked 20 SEO and AI search experts for the one thing to stop doing in 2027. Their answers favor fundamentals, honest measurement, and brand. The post 20 SEO & AI Search Experts’ Advice For 2027: What To Stop Doing & What To Do Instead appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-21T21:11:28.337912+00:00"
+        },
+        {
+          "title": "6 Conversion Setup Checks To Run Before Turning On Smart Bidding",
+          "url": "https://www.searchenginejournal.com/smart-bidding-needs-clean-conversion-data-6-checks-before-you-switch/597982/",
+          "published_at": "2026-12-21T00:00:00+00:00",
+          "excerpt": "Walk through the conversion setup areas you should check to ensure proper performance of smart bidding in Google Ads The post Smart Bidding Needs Clean Conversion Data – 6 Checks Before You Switch appeared first on Search Engine Journal .",
           "fetched_at": "2026-12-21T21:11:28.337912+00:00"
         },
         {
@@ -22223,6 +22279,20 @@
       "archive_titles_canonical": true,
       "color": "#178bd4",
       "articles": [
+        {
+          "title": "9 Solar Marketing Strategies to Win More Customers",
+          "url": "https://www.webfx.com/blog/home-services/solar-marketing-guide/",
+          "published_at": "2026-12-22T14:43:30+00:00",
+          "excerpt": "The post 9 Solar Marketing Strategies to Win More Customers appeared first on WebFX .",
+          "fetched_at": "2026-12-24T11:46:38.582909+00:00"
+        },
+        {
+          "title": "11% Fewer Search Visits: Is Your Traffic Drop Normal? [805-Site Study]",
+          "url": "https://www.webfx.com/blog/ai/search-traffic-benchmark/",
+          "published_at": "2026-12-21T14:00:00+00:00",
+          "excerpt": "The median business website got 11% fewer organic search visits in the last twelve months than in the twelve months before, and 22% fewer than two years ago. The post 11% Fewer Search Visits: Is Your Traffic Drop Normal? [805-Site Study] appeared first on WebFX .",
+          "fetched_at": "2026-12-24T11:46:38.582909+00:00"
+        },
         {
           "title": "3 Exclusions That Stop Display Ads From Wasting Your Budget",
           "url": "https://www.webfx.com/blog/ppc/display-ad-exclusions/",
