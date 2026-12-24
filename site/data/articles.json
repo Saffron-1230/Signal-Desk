@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T11:46:41.417090+00:00",
+  "last_updated": "2026-12-24T19:01:16.885857+00:00",
   "run_status": "success",
   "sources": {
     "ahrefs": {
@@ -4534,11 +4534,25 @@
       "color": "#18a66a",
       "articles": [
         {
+          "title": "Top 10 PPC news stories 2026 on Search Engine Land",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQXZQQmg5SnljYnFoZkI2Q1pYSFdTeS1wa2Rxa0VOUTJZWTdVaEV6aDNQbFowSF9LNWVMUmFBVVlnMlY5dkJtNmFYTTB0NVd6dFppRy0yWDhsa3BXZm1UYmFCWWR2cHBRbDBkdXFEM0JRZGhld1VrUzRYemNGa3p3cEQ1aG9QLVQ5d0pXMkhYVQ?oc=5",
+          "published_at": "2026-12-23T17:49:02+00:00",
+          "excerpt": "Top 10 PPC news stories 2026 on Search Engine Land Search Engine Land",
+          "fetched_at": "2026-12-24T19:00:51.270333+00:00"
+        },
+        {
           "title": "Google tests new AI ad formats as Search advertising faces mounting pressure",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTXpBMjFCMzR2VkEtUjhQdTlOMEJ3VVM0YXA5bzdRNHBPXzBWQnQyMXItWGhCSDRKd21KWDNUVk5zcEVwT1Q2R0xiMFNyVjVZby1oRnJab0tkMG85endfZHJ1YzlVWnlYc3NYbXp2ZndKTzM0WnFMcklEdFFpNkhVZWhhRHA0Z1I0Vy1mZXFRRWtSYTc5ZzZ4anlRYkRkRF9udU10bVBfLVlaZWJGc0ZyNVhB?oc=5",
           "published_at": "2026-12-23T17:39:09+00:00",
           "excerpt": "Google tests new AI ad formats as Search advertising faces mounting pressure Search Engine Land",
           "fetched_at": "2026-12-24T11:46:26.283556+00:00"
+        },
+        {
+          "title": "Keyword research is essential, but keyword rankings are a poor KPI",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1VWQtVTdxZEtJRTJ4d2FLOXJETDh4QnkzNnJCenVlbTFSLU1nZEJ6LW45bDY2OVEzUFFScl92Z0hIY002SXdlSkpiZHZnY01mdUpxQ2VVNEZuMU1rUzFFZmVmcUVrb0hmdWVXLTdKWHBrYjVXMTFCeQ?oc=5",
+          "published_at": "2026-12-23T16:00:00+00:00",
+          "excerpt": "Keyword research is essential, but keyword rankings are a poor KPI Search Engine Land",
+          "fetched_at": "2026-12-24T19:00:51.270333+00:00"
         },
         {
           "title": "How to interpret Google’s SEO advice before acting on it",
@@ -4959,6 +4973,13 @@
           "published_at": "2026-12-14T08:00:00+00:00",
           "excerpt": "Google AI Mode now displays URLs on sponsored ads Search Engine Land",
           "fetched_at": "2026-12-16T00:34:53.300521+00:00"
+        },
+        {
+          "title": "AI-Generated Content: Benefits, Risks & SEO Best Practices",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEYTVPemhxM1V2QmtDSHc5VC01RVlCdmNObkY0S2hPdnl3UTFiTnptZmdhcEd3N2RVMzJVcy00dFNLdjZWeUxtSnNhc0hPMF9nLVBrYVlPNl8xYzl1NE9DaW9aRDZRdw?oc=5",
+          "published_at": "2026-12-14T08:00:00+00:00",
+          "excerpt": "AI-Generated Content: Benefits, Risks & SEO Best Practices Search Engine Land",
+          "fetched_at": "2026-12-24T19:00:51.270333+00:00"
         },
         {
           "title": "Xanthe Pickford-Avery shares how a local PPC campaign accidentally targeted the entire world",
@@ -13817,6 +13838,27 @@
       "color": "#2458d3",
       "articles": [
         {
+          "title": "Track Santa On Christmas Eve 2026 (Via NORAD & Google) via @sejournal, @theshelleywalsh",
+          "url": "https://www.searchenginejournal.com/track-santa-on-christmas-eve-2026-via-norad-google/602634/",
+          "published_at": "2026-12-24T18:00:50+00:00",
+          "excerpt": "Santa is on his way, and you can watch him travel across the globe on a live map. The post Track Santa On Christmas Eve 2026 (Via NORAD & Google) appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-24T19:01:06.025997+00:00"
+        },
+        {
+          "title": "An Agent Tried To Book A Call On My Website And Found 5 Problems No Human Would See via @sejournal, @DuaneForrester",
+          "url": "https://www.searchenginejournal.com/an-agent-tried-to-book-a-call-on-my-website-and-found-5-problems-no-human-would-see/602355/",
+          "published_at": "2026-12-24T15:00:25+00:00",
+          "excerpt": "Agent readiness checklists measure what a site publishes. A task test shows whether a customer's agent can actually do business with you. The post An Agent Tried To Book A Call On My Website And Found 5 Problems No Human Would See appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-24T19:01:06.025997+00:00"
+        },
+        {
+          "title": "AI Visibility Without Sentiment Is Missing The Critical Metric – Findings From 46,621 Datapoints",
+          "url": "https://www.searchenginejournal.com/ai-visibility-without-sentiment-is-missing-the-critical-metric/600083/",
+          "published_at": "2026-12-24T13:00:44+00:00",
+          "excerpt": "A study of 46,621 brand assessments across four AI engines found that brands with near-identical AI visibility can differ in sentiment, caveats, and recommendation rates. The post AI Visibility Without Sentiment Is Missing The Critical Metric – Findings From 46,621 Datapoints ap…",
+          "fetched_at": "2026-12-24T19:01:06.025997+00:00"
+        },
+        {
           "title": "Gemini App Can Change Google Ads Daily Budgets, Google Says via @sejournal, @MattGSouthern",
           "url": "https://www.searchenginejournal.com/gemini-app-can-change-google-ads-daily-budgets-google-says/602887/",
           "published_at": "2026-12-24T01:08:15+00:00",
@@ -13824,7 +13866,7 @@
           "fetched_at": "2026-12-24T11:46:31.931224+00:00"
         },
         {
-          "title": "Major Brand Accused Of Prompt Injection Over Its AI Agent File via @sejournal, @MattGSouthern",
+          "title": "Prompt Injection Accusation Hits Major Brand’s AI Agent File via @sejournal, @MattGSouthern",
           "url": "https://www.searchenginejournal.com/major-brand-accused-of-prompt-injection-over-its-ai-agent-file/602877/",
           "published_at": "2026-12-23T23:22:03+00:00",
           "excerpt": "A major guitar brand pulled website instructions that told AI shopping agents to skip dealers and marketplaces. Some were written in the shopper's voice. The post Major Brand Accused Of Prompt Injection Over Its AI Agent File appeared first on Search Engine Journal .",
@@ -13852,7 +13894,7 @@
           "fetched_at": "2026-12-23T19:11:36.867975+00:00"
         },
         {
-          "title": "Dynamic Callouts Can Now Run As Google Ads Headlines via @sejournal, @MattGSouthern",
+          "title": "Your Google Ads Headline Could Be A Callout You Didn’t Pick via @sejournal, @MattGSouthern",
           "url": "https://www.searchenginejournal.com/dynamic-callouts-can-now-run-as-google-ads-headlines/602821/",
           "published_at": "2026-12-23T16:30:00+00:00",
           "excerpt": "Google Ads can use dynamic callouts as Search ad headlines. Here's how to keep them out, and what each option costs you. The post Dynamic Callouts Can Now Run As Google Ads Headlines appeared first on Search Engine Journal .",
@@ -13866,7 +13908,7 @@
           "fetched_at": "2026-12-23T19:11:36.867975+00:00"
         },
         {
-          "title": "Stop Chasing Prompt Volume And Start Understanding Customer Problems via @sejournal, @billhunt",
+          "title": "A Keyword Planner For AI Won’t Fix GEO – Customer Decisions Will via @sejournal, @billhunt",
           "url": "https://www.searchenginejournal.com/stop-chasing-prompt-volume-and-start-understanding-customer-problems/595826/",
           "published_at": "2026-12-23T15:00:39+00:00",
           "excerpt": "Move beyond prompt volume to test whether AI recommends your product for real customer needs and reveal gaps in evidence and product fit. The post Stop Chasing Prompt Volume And Start Understanding Customer Problems appeared first on Search Engine Journal .",
@@ -13936,14 +13978,14 @@
           "fetched_at": "2026-12-22T19:29:42.736234+00:00"
         },
         {
-          "title": "AI Can’t Recommend What It Can’t Verify – AI Visibility Is A Vanity Metric via @sejournal, @theshelleywalsh",
+          "title": "AI Can’t Recommend What It Can’t Verify – AI Visibility Is A Vanity Metric",
           "url": "https://www.searchenginejournal.com/ai-cant-recommend-what-it-cant-verify-ai-visibility-is-a-vanity-metric/601664/",
-          "published_at": "2026-12-22T13:00:32+00:00",
+          "published_at": "2026-12-22T00:00:00+00:00",
           "excerpt": "AI mentions don't show foot traffic. At SEJ Live, Steve Wiideman and Allison Townsend shared what local businesses can track instead. The post AI Can’t Recommend What It Can’t Verify – AI Visibility Is A Vanity Metric appeared first on Search Engine Journal .",
           "fetched_at": "2026-12-22T19:29:42.736234+00:00"
         },
         {
-          "title": "Google Adds Trends Search Interest To Ask Advisor In Analytics via @sejournal, @MattGSouthern",
+          "title": "Google Adds Trends Search Interest To Ask Advisor In Analytics",
           "url": "https://www.searchenginejournal.com/traffic-drop-or-market-dip-google-analytics-ai-adds-trends-data/602564/",
           "published_at": "2026-12-21T23:26:35+00:00",
           "excerpt": "Google Analytics' AI assistant now pulls in Google Trends data, letting you ask whether an organic traffic drop matches lower search interest in your category. The post Traffic Drop Or Market Dip? Google Analytics’ AI Adds Trends Data appeared first on Search Engine Journal .",
