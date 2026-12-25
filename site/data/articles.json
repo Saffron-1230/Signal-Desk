@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T11:41:10.209033+00:00",
+  "last_updated": "2026-12-25T18:53:17.021533+00:00",
   "run_status": "success",
   "sources": {
     "ahrefs": {
@@ -13859,7 +13859,14 @@
       "color": "#2458d3",
       "articles": [
         {
-          "title": "OpenAI Explains How ChatGPT Search Ranks Web Results via @sejournal, @MattGSouthern",
+          "title": "All SEOs Want For Christmas – 6 More Things From Google via @sejournal, @MattGSouthern",
+          "url": "https://www.searchenginejournal.com/google-christmas-wish-list-2026/602044/",
+          "published_at": "2026-12-25T13:00:00+00:00",
+          "excerpt": "Our Thanksgiving wish came true within a week. So here's our Christmas list, from gift tags on AI clicks to page 4 of search results. The post All SEOs Want For Christmas – 6 More Things From Google appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-25T18:53:06.621280+00:00"
+        },
+        {
+          "title": "How To Check ChatGPT Search Without Memory, Per OpenAI’s Help Page via @sejournal, @MattGSouthern",
           "url": "https://www.searchenginejournal.com/openai-explains-how-chatgpt-search-ranks-web-results/603007/",
           "published_at": "2026-12-25T02:25:03+00:00",
           "excerpt": "OpenAI's help page names relevance, recency and intent as factors in ChatGPT search results and explains how Memory can change the searches ChatGPT runs. The post OpenAI Explains How ChatGPT Search Ranks Web Results appeared first on Search Engine Journal .",
@@ -13894,7 +13901,7 @@
           "fetched_at": "2026-12-24T19:01:06.025997+00:00"
         },
         {
-          "title": "AI Visibility Without Sentiment Is Missing The Critical Metric – Findings From 46,621 Datapoints",
+          "title": "AI Visibility Scores Hide Critical Brand Sentiment – Findings From 46,621 Datapoints",
           "url": "https://www.searchenginejournal.com/ai-visibility-without-sentiment-is-missing-the-critical-metric/600083/",
           "published_at": "2026-12-24T13:00:44+00:00",
           "excerpt": "A study of 46,621 brand assessments across four AI engines found that brands with near-identical AI visibility can differ in sentiment, caveats, and recommendation rates. The post AI Visibility Without Sentiment Is Missing The Critical Metric – Findings From 46,621 Datapoints ap…",
