@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T18:53:17.021533+00:00",
+  "last_updated": "2026-12-26T11:09:35.231427+00:00",
   "run_status": "success",
   "sources": {
     "ahrefs": {
@@ -4534,6 +4534,13 @@
       "color": "#18a66a",
       "articles": [
         {
+          "title": "Google Ads introduces dark mode to its web interface",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNUY4dHVyZ184Z0RZODViUFYxbnBqVFAxcVBPNHVsR3ZGQjd5UjliOV9wdmlvLUhpU1VkdUJlNnNOb3p5U0RTdlVlUmF3VW5yQ21Mbi16UjA1VkR0UjdUN2RibkluTmxPRExzQUdubklfWC10NVNhelo1bUJDYnpnQm5hWWxQWEF2Z3VpcXhPWE04dw?oc=5",
+          "published_at": "2026-12-24T23:20:50+00:00",
+          "excerpt": "Google Ads introduces dark mode to its web interface Search Engine Land",
+          "fetched_at": "2026-12-26T11:09:20.974757+00:00"
+        },
+        {
           "title": "Google tests detailed ad summaries in AI Overviews",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOREVwQnp6VWhVd0dsN3pEejgwMkFuS0hGM1k4RVIwdGZoZGxCMkFramkzT2R1NE9Mak9YODhLbzNyLU1sSzBhek5rNWVYQjhiaGhxb1BkRllRQllkNDV4UldaZWZzeEIxWTJEeUdnT3pUWDZZUVNnZ3hDYzZ3N05XOWV3dTByVDgxWUdTT0FHcw?oc=5",
           "published_at": "2026-12-24T23:13:48+00:00",
@@ -4581,6 +4588,13 @@
           "published_at": "2026-12-23T14:00:00+00:00",
           "excerpt": "8 AI search trends that will shape SEO in 2027 Search Engine Land",
           "fetched_at": "2026-12-24T11:46:26.283556+00:00"
+        },
+        {
+          "title": "SEO gap analysis: How to find content and keyword gaps",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80TGhRcDdmTjJ0UTVzM1lYZTNwdXg2QTF3T1Ryc24xc2k3ak5aVTFiZGtIb2pwQlZnbzQzZGcxbS03SUF3S0lfay1TWENycWpJWmJjaEQ4dUw3TFU?oc=5",
+          "published_at": "2026-12-23T13:19:08+00:00",
+          "excerpt": "SEO gap analysis: How to find content and keyword gaps Search Engine Land",
+          "fetched_at": "2026-12-20T10:16:22.628566+00:00"
         },
         {
           "title": "What AI citation churn means for your search visibility",
@@ -4884,13 +4898,6 @@
           "fetched_at": "2026-12-19T10:11:54.229902+00:00"
         },
         {
-          "title": "What is passage-level optimization for AI search and RAG?",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcllTQ21qQ1FvNFlQUlhwU0RqSDY4eDV3SEwyQ012TmNiRUllSzhHLW1ERXAxZU9GWXV5dGlIRWFQVVZETlUzMnVDdTM0X25tMkRid0ZncDBZZVdVTHpMVXVfQmhsTk4ycC11ZXVfQzVWU0FVTGxNTXctNE9ub1hPSg?oc=5",
-          "published_at": "2026-12-14T19:05:09+00:00",
-          "excerpt": "What is passage-level optimization for AI search and RAG? Search Engine Land",
-          "fetched_at": "2026-12-17T11:06:59.955300+00:00"
-        },
-        {
           "title": "70% of YouTube videos cited by Google AI have under 10,000 views: Report",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPR0JhVXFGY0FCdWhZV2ZpdGZ0X1RQbnBJYmpDZHNRVDBNUVg0SEx1YlpyX0h3am5MdnBQU0p0c050cURiX0pBSGdLWFZoTHFzU3ROZTVUTGFacFlSZ2Nud05xOE5EUUFVZXIxUnRxZ3VkbHNVNFRLN3VHWGo5bXJXLWlhTWNKdw?oc=5",
           "published_at": "2026-12-14T17:45:29+00:00",
@@ -4910,13 +4917,6 @@
           "published_at": "2026-12-14T16:54:31+00:00",
           "excerpt": "AI Overviews tools and software for optimizing and tracking results Search Engine Land",
           "fetched_at": "2026-12-18T10:41:01.342409+00:00"
-        },
-        {
-          "title": "SEO gap analysis: How to find content and keyword gaps",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80TGhRcDdmTjJ0UTVzM1lYZTNwdXg2QTF3T1Ryc24xc2k3ak5aVTFiZGtIb2pwQlZnbzQzZGcxbS03SUF3S0lfay1TWENycWpJWmJjaEQ4dUw3TFU?oc=5",
-          "published_at": "2026-12-14T16:47:19+00:00",
-          "excerpt": "SEO gap analysis: How to find content and keyword gaps Search Engine Land",
-          "fetched_at": "2026-12-20T10:16:22.628566+00:00"
         },
         {
           "title": "Google Analytics introduces multi-source event deduplication",
@@ -4996,18 +4996,18 @@
           "fetched_at": "2026-12-16T00:34:53.300521+00:00"
         },
         {
+          "title": "What is passage-level optimization for AI search and RAG?",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcllTQ21qQ1FvNFlQUlhwU0RqSDY4eDV3SEwyQ012TmNiRUllSzhHLW1ERXAxZU9GWXV5dGlIRWFQVVZETlUzMnVDdTM0X25tMkRid0ZncDBZZVdVTHpMVXVfQmhsTk4ycC11ZXVfQzVWU0FVTGxNTXctNE9ub1hPSg?oc=5",
+          "published_at": "2026-12-14T08:00:00+00:00",
+          "excerpt": "What is passage-level optimization for AI search and RAG? Search Engine Land",
+          "fetched_at": "2026-12-17T11:06:59.955300+00:00"
+        },
+        {
           "title": "AI-Generated Content: Benefits, Risks & SEO Best Practices",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEYTVPemhxM1V2QmtDSHc5VC01RVlCdmNObkY0S2hPdnl3UTFiTnptZmdhcEd3N2RVMzJVcy00dFNLdjZWeUxtSnNhc0hPMF9nLVBrYVlPNl8xYzl1NE9DaW9aRDZRdw?oc=5",
           "published_at": "2026-12-14T08:00:00+00:00",
           "excerpt": "AI-Generated Content: Benefits, Risks & SEO Best Practices Search Engine Land",
           "fetched_at": "2026-12-24T19:00:51.270333+00:00"
-        },
-        {
-          "title": "Xanthe Pickford-Avery shares how a local PPC campaign accidentally targeted the entire world",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNU41MDJsRVFWcnE2d3pQNWRDSnl0ckVDdE5IUFA1Q191SUpZUFBCMVhPbDM1MzVwQU8yejIzYUs1MUw3YmRkVkdTcGVET0tLU0szYkdhM19UZkdDelNtQUN6Y2liLVAxUWhBMnJ0SXV0ZUtsU016ZUY2c2xVelFoSkk3LWozM1YwbTc5RUw3UzB2R18yQVFzZXluQnJUVjdDTTFlQUZ5dlBKNUpWeFc4SUxBU1JJemExOW5HSTJLVnRmVHBvb3Rn?oc=5",
-          "published_at": "2026-12-11T16:38:53+00:00",
-          "excerpt": "Xanthe Pickford-Avery shares how a local PPC campaign accidentally targeted the entire world Search Engine Land",
-          "fetched_at": "2026-12-14T21:18:23.105510+00:00"
         },
         {
           "title": "ChatGPT Ads expands Business Agents and simplifies product feed management",
@@ -5057,6 +5057,13 @@
           "published_at": "2026-12-11T08:00:00+00:00",
           "excerpt": "Why SEO must earn the trust of buyers’ AI agents Search Engine Land",
           "fetched_at": "2026-12-13T19:18:35.731002+00:00"
+        },
+        {
+          "title": "Xanthe Pickford-Avery shares how a local PPC campaign accidentally targeted the entire world",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNU41MDJsRVFWcnE2d3pQNWRDSnl0ckVDdE5IUFA1Q191SUpZUFBCMVhPbDM1MzVwQU8yejIzYUs1MUw3YmRkVkdTcGVET0tLU0szYkdhM19UZkdDelNtQUN6Y2liLVAxUWhBMnJ0SXV0ZUtsU016ZUY2c2xVelFoSkk3LWozM1YwbTc5RUw3UzB2R18yQVFzZXluQnJUVjdDTTFlQUZ5dlBKNUpWeFc4SUxBU1JJemExOW5HSTJLVnRmVHBvb3Rn?oc=5",
+          "published_at": "2026-12-11T08:00:00+00:00",
+          "excerpt": "Xanthe Pickford-Avery shares how a local PPC campaign accidentally targeted the entire world Search Engine Land",
+          "fetched_at": "2026-12-14T21:18:23.105510+00:00"
         },
         {
           "title": "Can your SEO recommendations pass this simple AI test?",
@@ -5192,13 +5199,6 @@
           "fetched_at": "2026-12-09T18:07:56.222485+00:00"
         },
         {
-          "title": "Google Tag Manager launches geographic variables for web containers",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN0VSaWE4N0ZDN0tNMUUtTnE4Y3pEcS1yLThzRjRuRGlRbTlablg1Z21wZlFRYkpmTVFfVm5COHp0MlhpaktjeGNrcHRJN2EzRGMzei1BWXFVMVNPR285ZmRqU2RHWThHNjlaekxqbGpYZFk1NFVvNlc1dHJLLTZrZmxHY0hnbnZtZV9JOEwwSVVBUHdkbldJLVlTdmtsY2w3T0tBa2Z3?oc=5",
-          "published_at": "2026-12-08T15:44:51+00:00",
-          "excerpt": "Google Tag Manager launches geographic variables for web containers Search Engine Land",
-          "fetched_at": "2026-12-09T18:07:56.222485+00:00"
-        },
-        {
           "title": "PPC monitoring: What AI should and shouldn’t do",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52ZHlhQ2NYQVNhN1JPUGtpeG1tSDI2dklMZ3daZWdWeVNSSUVRSmRQbFo1UUdDcXhITkNNdzZ0TUZHNlRvVHpwS3BCckdDTklPUk5PdjNoNERadmNlTnVfY3hFcEozYTMwd3hLdm9IRDVqVXVEeVNv?oc=5",
           "published_at": "2026-12-08T15:00:00+00:00",
@@ -5245,6 +5245,13 @@
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeTBhWTRjTFV2d0hCVG12WDhEa0lFSGxZY0RKMzcwMGdjWTRmVGpTbUZGRWxpRElHM0J0S3BINkYyQkc4VF9WSDJ5UXFMbnc4NFlRRXdYTXlNTkhmU2x2RXRzMDB3d0Y1amxnQWdEZUVtMzh2X0FkeUVGbUZ5US1ydUN6eUFiUzA?oc=5",
           "published_at": "2026-12-08T08:00:00+00:00",
           "excerpt": "5 unexpected findings from a year of tracking AI answers Search Engine Land",
+          "fetched_at": "2026-12-09T18:07:56.222485+00:00"
+        },
+        {
+          "title": "Google Tag Manager launches geographic variables for web containers",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN0VSaWE4N0ZDN0tNMUUtTnE4Y3pEcS1yLThzRjRuRGlRbTlablg1Z21wZlFRYkpmTVFfVm5COHp0MlhpaktjeGNrcHRJN2EzRGMzei1BWXFVMVNPR285ZmRqU2RHWThHNjlaekxqbGpYZFk1NFVvNlc1dHJLLTZrZmxHY0hnbnZtZV9JOEwwSVVBUHdkbldJLVlTdmtsY2w3T0tBa2Z3?oc=5",
+          "published_at": "2026-12-08T08:00:00+00:00",
+          "excerpt": "Google Tag Manager launches geographic variables for web containers Search Engine Land",
           "fetched_at": "2026-12-09T18:07:56.222485+00:00"
         },
         {
@@ -5458,13 +5465,6 @@
           "fetched_at": "2026-12-01T22:54:56.749269+00:00"
         },
         {
-          "title": "Google simplifies YouTube and Discover Feed ad requirements",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY1hLY3hmZTZacFdSWnZocks2YU1BYkpTWTdOU3ZSWC00aEczWlBVcVZFQkRHSEhoOFdVbTZrWUV0MjV5TXpLc1Utc3BYUVp3Q2tTanhKcTM1dGV2ek5ycXltaHRMTC00SXBvaVJDVk1PM005eV9uVC1BZEFXRnB2XzlUcmFVX2U5UnJocjk4VEpwbm16ZUhvWmpPbw?oc=5",
-          "published_at": "2026-12-01T17:57:38+00:00",
-          "excerpt": "Google simplifies YouTube and Discover Feed ad requirements Search Engine Land",
-          "fetched_at": "2026-12-01T22:54:56.749269+00:00"
-        },
-        {
           "title": "Google clarifies agency verification requirements for Google Partners",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdnVhQk5Ta1BBd2dOb19ldkgxY1ppUFRTQVE5YU1YdnhTYms2OGNUREJZS1VUQ0Vfckg1V0NlTS16cnJmWEdvWm1TS2RKUHJsYTVTUTdmOGhZTjlBNXRVYUNvRFhQSHZPbmpqSEs2SWJEOXJCVWFKRGdkVUhFMExHMkZSZ1EzRDVFOWZpSUgwSjZDUmVFeUlYSFRkcEdTa3MxTnFYdXJzaVY?oc=5",
           "published_at": "2026-12-01T16:37:03+00:00",
@@ -5497,6 +5497,13 @@
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd3BtYTRTUlpseUNmNjBCQ2Iwb0J1bkJCUHFsbjRGaW9oV3hoM0phN0xlQnRZNlZsX09uQ3ZfV2JzYU1TQ0oycUJqVHFjaTZxMmtOdTBGYzhkWUhURlgxX2lBcUVvNElLNVpjb1pXZk9pQ2tMQXktUFpuSl82ODRxM0VMR0trVnM4cjZRR28xSVduRmtoY2JZU1NTVk9tRXpOWnE3bUxn?oc=5",
           "published_at": "2026-12-01T08:00:00+00:00",
           "excerpt": "Internal site search is your new landing page: An optimization playbook for AI referral traffic Search Engine Land",
+          "fetched_at": "2026-12-01T22:54:56.749269+00:00"
+        },
+        {
+          "title": "Google simplifies YouTube and Discover Feed ad requirements",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY1hLY3hmZTZacFdSWnZocks2YU1BYkpTWTdOU3ZSWC00aEczWlBVcVZFQkRHSEhoOFdVbTZrWUV0MjV5TXpLc1Utc3BYUVp3Q2tTanhKcTM1dGV2ek5ycXltaHRMTC00SXBvaVJDVk1PM005eV9uVC1BZEFXRnB2XzlUcmFVX2U5UnJocjk4VEpwbm16ZUhvWmpPbw?oc=5",
+          "published_at": "2026-12-01T08:00:00+00:00",
+          "excerpt": "Google simplifies YouTube and Discover Feed ad requirements Search Engine Land",
           "fetched_at": "2026-12-01T22:54:56.749269+00:00"
         },
         {
@@ -13887,7 +13894,7 @@
           "fetched_at": "2026-12-25T11:40:59.861517+00:00"
         },
         {
-          "title": "Track Santa On Christmas Eve 2026 (Via NORAD & Google) via @sejournal, @theshelleywalsh",
+          "title": "Track Santa On Christmas Eve 2026 With NORAD And Google via @sejournal, @theshelleywalsh",
           "url": "https://www.searchenginejournal.com/track-santa-on-christmas-eve-2026-via-norad-google/602634/",
           "published_at": "2026-12-24T18:00:50+00:00",
           "excerpt": "Santa is on his way, and you can watch him travel across the globe on a live map. The post Track Santa On Christmas Eve 2026 (Via NORAD & Google) appeared first on Search Engine Journal .",
