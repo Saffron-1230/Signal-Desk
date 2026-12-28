@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T18:09:06.025003+00:00",
+  "last_updated": "2026-12-28T13:30:36.225742+00:00",
   "run_status": "success",
   "sources": {
     "ahrefs": {
@@ -4534,6 +4534,13 @@
       "color": "#18a66a",
       "articles": [
         {
+          "title": "Google algorithm updates 2026 in review: 5 core updates and 5 spam updates",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR0xoYmlXUXlVRUdMNk41Um1kMkRYTEhVY3o1ZVFEVzFJM2kxTU9mcVdHTkdnM2dEck5rcG1JYm4yS2VCYWRqek1yM0NuMTlKYXhOQldBbDIyY0prX000Nk5zc2JVSFo0SG5CREc2VFhkMEhqaWV4d0NHQ0llQ1VndG51NnVseWc3SGJCQUZHcEt1SXI5THN4ZXJ4aEN1N1pXMVNyMnlxeFRhbGZKOGc?oc=5",
+          "published_at": "2026-12-28T12:50:00+00:00",
+          "excerpt": "Google algorithm updates 2026 in review: 5 core updates and 5 spam updates Search Engine Land",
+          "fetched_at": "2026-12-28T13:30:13.044646+00:00"
+        },
+        {
           "title": "Google Ads introduces dark mode to its web interface",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNUY4dHVyZ184Z0RZODViUFYxbnBqVFAxcVBPNHVsR3ZGQjd5UjliOV9wdmlvLUhpU1VkdUJlNnNOb3p5U0RTdlVlUmF3VW5yQ21Mbi16UjA1VkR0UjdUN2RibkluTmxPRExzQUdubklfWC10NVNhelo1bUJDYnpnQm5hWWxQWEF2Z3VpcXhPWE04dw?oc=5",
           "published_at": "2026-12-24T23:20:50+00:00",
@@ -4758,13 +4765,6 @@
           "fetched_at": "2026-12-18T17:46:28.965105+00:00"
         },
         {
-          "title": "Google expands Smart Bidding Exploration to Shopping campaigns",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQN0NhV04yWkliTkFfMkNFM3hqdjEyRGUxZHBJNXJYT0hMb1plQzRHaGhkNTdMM2ZQaHdUOTZQYlZvZVcyaXY0UHN2b2F4M1diMFBxUXVXbjNieU1fQVpPRUhJYmtqWGV5N1J5NGZ1bEtIdW9Ga0hKd2xQajMxSXI5Ul9SQmU5QUxBUVZaaUdpZlBuSXVOU2RCVjFqa3pZcnc?oc=5",
-          "published_at": "2026-12-17T17:39:47+00:00",
-          "excerpt": "Google expands Smart Bidding Exploration to Shopping campaigns Search Engine Land",
-          "fetched_at": "2026-12-18T10:41:01.342409+00:00"
-        },
-        {
           "title": "We’re now paying out your bonus in CTR & impressions",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBQcEZ6b1hDaDEyNFYyRWhPX3FDTlpoWk5tUUdiWFZ5eG95MzAyMmRVM0ZDTXBqNmF1VHR3VmY0WnBoNmFibkw3Mm5QZ1FPak1MZGdObHY0SjNhNmg4ZUpuemVHWkN4RkV0WE9aRjlzT0oyQQ?oc=5",
           "published_at": "2026-12-17T16:00:00+00:00",
@@ -4791,6 +4791,13 @@
           "published_at": "2026-12-17T13:00:00+00:00",
           "excerpt": "What 121 search industry leaders predict for SEO in 2027 Search Engine Land",
           "fetched_at": "2026-12-18T17:46:28.965105+00:00"
+        },
+        {
+          "title": "Google expands Smart Bidding Exploration to Shopping campaigns",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQN0NhV04yWkliTkFfMkNFM3hqdjEyRGUxZHBJNXJYT0hMb1plQzRHaGhkNTdMM2ZQaHdUOTZQYlZvZVcyaXY0UHN2b2F4M1diMFBxUXVXbjNieU1fQVpPRUhJYmtqWGV5N1J5NGZ1bEtIdW9Ga0hKd2xQajMxSXI5Ul9SQmU5QUxBUVZaaUdpZlBuSXVOU2RCVjFqa3pZcnc?oc=5",
+          "published_at": "2026-12-17T08:00:00+00:00",
+          "excerpt": "Google expands Smart Bidding Exploration to Shopping campaigns Search Engine Land",
+          "fetched_at": "2026-12-18T10:41:01.342409+00:00"
         },
         {
           "title": "Google shares three ways to scale ad creative with AI and creators in 2027",
@@ -4933,13 +4940,6 @@
           "fetched_at": "2026-12-16T15:30:31.771153+00:00"
         },
         {
-          "title": "Your guide to easy affiliate marketing for beginners",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZNkNJem5hdTlHWmx2WERLVWJTZ05ESF91aHNsbVRRZmdfSklpSHpibHdxMENOVTJBaXMxY05LbENUWWhlWWhVd3p6dlRNWTNkaTNiQ1NaekJpaEtpRmVDbGpWQk5pd3VtYUhqel9IcU1KZ3hPMmJz?oc=5",
-          "published_at": "2026-12-14T16:30:31+00:00",
-          "excerpt": "Your guide to easy affiliate marketing for beginners Search Engine Land",
-          "fetched_at": "2026-12-17T17:58:30.392888+00:00"
-        },
-        {
           "title": "Google shares guide to adjusting Smart Bidding strategies for growth and efficiency",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLUlGN1ZRTVpPcWF6MXdhQ1V0QlZNZjB6YU5qamlxU3kzQTlwclBtVkJjXzUtUk1pTHQwMFdMNHVVckdnNDJ1X3ZtNTdyXzVPelFORVF3R3p4UTJkVE42bzR2cV9WYVMxLTg2czA0RzVnM19Wa2QwZHpLYTcwSzZYQ1M1UUFtLVlaVEYwQkp0VHAxWU4xYTRpLWRvdDZhOGlDcXdEZTJNOUpJLUotWm1ITFBRTXNvaG1MdUs4?oc=5",
           "published_at": "2026-12-14T14:45:31+00:00",
@@ -4996,6 +4996,13 @@
           "fetched_at": "2026-12-17T11:06:59.955300+00:00"
         },
         {
+          "title": "Your guide to easy affiliate marketing for beginners",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZNkNJem5hdTlHWmx2WERLVWJTZ05ESF91aHNsbVRRZmdfSklpSHpibHdxMENOVTJBaXMxY05LbENUWWhlWWhVd3p6dlRNWTNkaTNiQ1NaekJpaEtpRmVDbGpWQk5pd3VtYUhqel9IcU1KZ3hPMmJz?oc=5",
+          "published_at": "2026-12-14T08:00:00+00:00",
+          "excerpt": "Your guide to easy affiliate marketing for beginners Search Engine Land",
+          "fetched_at": "2026-12-17T17:58:30.392888+00:00"
+        },
+        {
           "title": "Semantic depth in SEO: Go beyond keywords to rank higher",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RNjZ0R0N6WThRd2NWaTdienE2aEMzUENQTmxNTWR2eUtYMm9weHl5bXdFZFV5QlQ0a3JCMnNERWhGTXhOMWpscDc3WFFwSTRtWlQwcFBiaWJQVU5jOXc?oc=5",
           "published_at": "2026-12-14T08:00:00+00:00",
@@ -5008,6 +5015,13 @@
           "published_at": "2026-12-14T08:00:00+00:00",
           "excerpt": "AI-Generated Content: Benefits, Risks & SEO Best Practices Search Engine Land",
           "fetched_at": "2026-12-24T19:00:51.270333+00:00"
+        },
+        {
+          "title": "Guide to AI prompts: what they are and how to write them",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBycEcxbjhGaTI0T1NLVTNiVHd6UTIzUFVCV1pUWk04WUVOem1FN3lGX0dwMExjby1GTGxrNE9qY1FJMDFBOEphTjdkNnNBQUZkc29LcnQtZC0?oc=5",
+          "published_at": "2026-12-14T08:00:00+00:00",
+          "excerpt": "Guide to AI prompts: what they are and how to write them Search Engine Land",
+          "fetched_at": "2026-12-28T13:30:13.044646+00:00"
         },
         {
           "title": "ChatGPT Ads expands Business Agents and simplifies product feed management",
@@ -13866,6 +13880,27 @@
       "color": "#2458d3",
       "articles": [
         {
+          "title": "I Fact-Checked 6 Think With Google Articles – Here’s What PPC Pros Can Trust via @sejournal, @gregjarboe",
+          "url": "https://www.searchenginejournal.com/i-fact-checked-6-think-with-google-articles/602296/",
+          "published_at": "2026-12-28T13:00:34+00:00",
+          "excerpt": "Think with Google offers a clear view of Google's ad priorities, but just 21 models underpin its claim of 53% higher Demand Gen ROAS. The post I Fact-Checked 6 Think With Google Articles – Here’s What PPC Pros Can Trust appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-28T13:30:25.816781+00:00"
+        },
+        {
+          "title": "Google’s New Topic Discovery Algorithm For Classifying Shopping Queries via @sejournal, @martinibuster",
+          "url": "https://www.searchenginejournal.com/googles-new-topic-discovery-algorithm-for-classifying-shopping-queries/603110/",
+          "published_at": "2026-12-28T10:17:44+00:00",
+          "excerpt": "Google developed a new way to categorize shopping queries that offers insights into how AI search understands user intent. The post Google’s New Topic Discovery Algorithm For Classifying Shopping Queries appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-28T13:30:25.816781+00:00"
+        },
+        {
+          "title": "Anthropic Confirms Claude Desktop Spying Was A Test via @sejournal, @martinibuster",
+          "url": "https://www.searchenginejournal.com/anthropic-confirms-claude-desktop-spying-was-a-test/603119/",
+          "published_at": "2026-12-28T09:59:49+00:00",
+          "excerpt": "Claude Desktop reportedly reviewed 153 types of system information. Anthropic says it was looking for people sharing accounts. The post Anthropic Confirms Claude Desktop Spying Was A Test appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-28T13:30:25.816781+00:00"
+        },
+        {
           "title": "All SEOs Want For Christmas – 6 More Things From Google via @sejournal, @MattGSouthern",
           "url": "https://www.searchenginejournal.com/google-christmas-wish-list-2026/602044/",
           "published_at": "2026-12-25T13:00:00+00:00",
@@ -13985,7 +14020,7 @@
           "fetched_at": "2026-12-23T19:11:36.867975+00:00"
         },
         {
-          "title": "WordPress 7.1 Stopped Adding Noreferrer To Most New-Tab Links via @sejournal, @MattGSouthern",
+          "title": "WordPress 7.1 Stopped Adding Noreferrer To Most New-Tab Links",
           "url": "https://www.searchenginejournal.com/your-wordpress-new-tab-links-may-still-send-no-referrer/602700/",
           "published_at": "2026-12-23T00:30:00+00:00",
           "excerpt": "WordPress 7.1 stopped the block editor from adding noreferrer to new-tab links, except in File blocks. Google's Mueller says noopener alone is probably fine. The post Your WordPress New-Tab Links May Still Send No Referrer appeared first on Search Engine Journal .",
@@ -20123,11 +20158,32 @@
       "color": "#8b5cf6",
       "articles": [
         {
+          "title": "The 11 best generative engine optimization (GEO) tools of 2027",
+          "url": "https://www.semrush.com/blog/best-generative-engine-optimization-tools/",
+          "published_at": "2026-12-28T12:04:00+00:00",
+          "excerpt": "Explore these handpicked GEO tools that help you monitor LLM mentions, analyze the competition, and boost your presence in AI search engines.",
+          "fetched_at": "2026-07-22T11:51:12.570259+05:30"
+        },
+        {
+          "title": "Carlos Silva",
+          "url": "https://www.semrush.com/blog/user/carlos/",
+          "published_at": "2026-12-28T00:00:00+00:00",
+          "excerpt": "Keyword mapping is an SEO technique for assigning target terms to the corresponding pages on your site.",
+          "fetched_at": "2026-08-05T13:30:54.878209+05:30"
+        },
+        {
           "title": "Poisoned SERPs and Google's sign-in wall: An update on Google ranking data in Semrush",
           "url": "https://www.semrush.com/blog/poisoned-serps/",
           "published_at": "2026-12-23T11:10:00+00:00",
           "excerpt": "Learn how Semrush is addressing “poisoned” Google Search results, validating ranking data, and investing in visibility for users.",
           "fetched_at": "2026-10-27T18:08:08.280706+00:00"
+        },
+        {
+          "title": "Semrush Team",
+          "url": "https://www.semrush.com/blog/user/198766881/",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "excerpt": "Semrush has over 6,300 online reviews across G2 and Capterra. Read a summary of the top themes seen across them.",
+          "fetched_at": "2026-08-05T13:30:54.878209+05:30"
         },
         {
           "title": "Find the top AI-cited sources in your market with Semrush [New feature]",
@@ -20179,13 +20235,6 @@
           "fetched_at": "2026-12-16T00:35:05.782320+00:00"
         },
         {
-          "title": "Cecilia Meis",
-          "url": "https://www.semrush.com/blog/user/cecilia-meis/",
-          "published_at": "2026-12-15T00:00:00+00:00",
-          "excerpt": "Content optimization makes your pages work for readers, search, and AI at once. Get 20 tactics to boost visibility and conversions.",
-          "fetched_at": "2026-08-05T13:30:54.878209+05:30"
-        },
-        {
           "title": "How to measure GEO success in 5 steps with Semrush",
           "url": "https://www.semrush.com/blog/measure-content-change-ai-visibility/",
           "published_at": "2026-12-14T16:40:00+00:00",
@@ -20219,13 +20268,6 @@
           "published_at": "2026-12-14T09:41:00+00:00",
           "excerpt": "YouTube is one of the most-cited sources in AI answers. Learn how to optimize your videos for AI visibility.",
           "fetched_at": "2026-12-14T21:18:37.224111+00:00"
-        },
-        {
-          "title": "Carlos Silva",
-          "url": "https://www.semrush.com/blog/user/carlos/",
-          "published_at": "2026-12-14T00:00:00+00:00",
-          "excerpt": "Keyword mapping is an SEO technique for assigning target terms to the corresponding pages on your site.",
-          "fetched_at": "2026-08-05T13:30:54.878209+05:30"
         },
         {
           "title": "Sergei Bezdorozhev",
@@ -20277,17 +20319,17 @@
           "fetched_at": "2026-12-04T05:24:36.977126+00:00"
         },
         {
-          "title": "AI citations vs. mentions: differences and how to track both",
-          "url": "https://www.semrush.com/blog/ai-citations-vs-mentions/",
-          "published_at": "2026-12-03T14:54:00+00:00",
-          "excerpt": "AI citations vs. mentions: what each one tells you about your AI visibility, and how to track both.",
-          "fetched_at": "2026-12-04T05:24:36.977126+00:00"
-        },
-        {
           "title": "AI reputation management: Correct false AI claims",
           "url": "https://www.semrush.com/blog/ai-reputation-management/",
           "published_at": "2026-12-03T14:41:00+00:00",
           "excerpt": "AI reputation management fixes what chatbots get wrong about your brand. 57.5% of AI users have skipped a purchase over a chatbot‘s answer.",
+          "fetched_at": "2026-12-04T05:24:36.977126+00:00"
+        },
+        {
+          "title": "AI citations vs. mentions: differences and how to track both",
+          "url": "https://www.semrush.com/blog/ai-citations-vs-mentions/",
+          "published_at": "2026-12-03T00:00:00+00:00",
+          "excerpt": "AI citations vs. mentions: what each one tells you about your AI visibility, and how to track both.",
           "fetched_at": "2026-12-04T05:24:36.977126+00:00"
         },
         {
@@ -20611,13 +20653,6 @@
           "published_at": "2026-10-27T00:00:00+00:00",
           "excerpt": "The best free SEO tools include Keyword Magic Tool, Position Tracking, and Ubersuggest.",
           "fetched_at": "2026-07-22T11:51:12.570259+05:30"
-        },
-        {
-          "title": "Semrush Team",
-          "url": "https://www.semrush.com/blog/user/198766881/",
-          "published_at": "2026-10-27T00:00:00+00:00",
-          "excerpt": "Semrush has over 6,300 online reviews across G2 and Capterra. Read a summary of the top themes seen across them.",
-          "fetched_at": "2026-08-05T13:30:54.878209+05:30"
         },
         {
           "title": "Google My Business: A guide to Google Business Profile",
@@ -21208,11 +21243,11 @@
           "fetched_at": "2026-07-23T12:40:10.406784+05:30"
         },
         {
-          "title": "The 9 Best Generative Engine Optimization (GEO) Tools of 2026",
-          "url": "https://www.semrush.com/blog/best-generative-engine-optimization-tools/",
-          "published_at": "2026-07-20T00:00:00+00:00",
-          "excerpt": "Explore these handpicked GEO tools that help you monitor LLM mentions, analyze the competition, and boost your presence in AI search engines.",
-          "fetched_at": "2026-07-22T11:51:12.570259+05:30"
+          "title": "Cecilia Meis",
+          "url": "https://www.semrush.com/blog/user/cecilia-meis/",
+          "published_at": "2026-07-22T00:00:00+00:00",
+          "excerpt": "Content optimization makes your pages work for readers, search, and AI at once. Get 20 tactics to boost visibility and conversions.",
+          "fetched_at": "2026-08-05T13:30:54.878209+05:30"
         },
         {
           "title": "AI visibility is a topic-level game: A study of 50,000 brands in ChatGPT [Study]",
