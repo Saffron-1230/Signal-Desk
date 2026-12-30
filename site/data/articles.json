@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T12:03:39.832590+00:00",
+  "last_updated": "2026-12-30T19:47:04.793693+00:00",
   "run_status": "success",
   "sources": {
     "ahrefs": {
@@ -4533,6 +4533,13 @@
       "title_suffix": " - Search Engine Land",
       "color": "#18a66a",
       "articles": [
+        {
+          "title": "The 10 most-read SEO and AI search stories of 2026",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Nd3hPM19aNTBHdGN0S0s5Mk11cVZ4eDRyVXdsd01INFItYlVsR0tIaTE0NERoNzRpM3puZHQzcVJjZGliRnpWUk1RbEtQM2tTMXowdkhzYUo2ZmVCaVhDQTNvZmRfbWpzNmdWeHpsb25yQ2puWHVQVS1vT3Q?oc=5",
+          "published_at": "2026-12-30T13:00:00+00:00",
+          "excerpt": "The 10 most-read SEO and AI search stories of 2026 Search Engine Land",
+          "fetched_at": "2026-12-30T19:46:27.357909+00:00"
+        },
         {
           "title": "Search Engine Marketing Professional Organization Archives",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaTRfUWVtSnJ4dGFOQkFqZkU4N1BLNGgzYTFGRnZLVUdxZHBXdS12OWtidEtsS0k2UHppTzJxbWFiRGZoLWJ0OExrU3lRem1HSW5xY1Q5STBfWTFPQTNLNVRQM3dvbFJmVEpZMVRpWVphUVFmU0ZGZ0tGbU5MNERzUmtmdnB6YnJEZFU4RU1relYwU3pYa0E?oc=5",
@@ -13908,6 +13915,34 @@
       "color": "#2458d3",
       "articles": [
         {
+          "title": "Google Ads Expands Account Pauses For Missing Certification via @sejournal, @brookeosmundson",
+          "url": "https://www.searchenginejournal.com/google-ads-expands-account-pausing-certification/603175/",
+          "published_at": "2026-12-30T18:36:23+00:00",
+          "excerpt": "Google Ads is expanding its account pausing policy in January 2027. Learn which advertisers are affected and how to avoid an account pause. The post Google Ads Expands Account Pauses For Missing Certification appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-30T19:46:54.502172+00:00"
+        },
+        {
+          "title": "Catch Google Ads Automation Drift Before It Wastes Your Budget",
+          "url": "https://www.searchenginejournal.com/catch-google-ads-automation-drift-before-it-wastes-your-budget/598638/",
+          "published_at": "2026-12-30T18:00:04+00:00",
+          "excerpt": "Catch automation drift before you raise your Google Ads budget by checking whether reported returns line up with what customers actually buy. The post Catch Google Ads Automation Drift Before It Wastes Your Budget appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-30T19:46:54.502172+00:00"
+        },
+        {
+          "title": "WordPress Vs. Squarespace: 7 Key Differences Compared via @sejournal, @martinibuster",
+          "url": "https://www.searchenginejournal.com/wordpress-vs-squarespace-7-key-differences-compared/601995/",
+          "published_at": "2026-12-30T15:00:19+00:00",
+          "excerpt": "A head-to-head comparison of WordPress and Squarespace shows clear benefits of one over the other, helping you identify which platform best suits your needs. The post WordPress Vs. Squarespace: 7 Key Differences Compared appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-30T19:46:54.502172+00:00"
+        },
+        {
+          "title": "Top 10 Digital Marketing Trends For 2027: 8 Forecasts Tested Against The Evidence via @sejournal, @gregjarboe",
+          "url": "https://www.searchenginejournal.com/the-top-10-digital-marketing-trends-for-2027/601647/",
+          "published_at": "2026-12-30T13:00:13+00:00",
+          "excerpt": "Eight major 2027 forecasts, tested against the evidence. Here are the 10 digital marketing trends worth funding, and how last year's predictions actually held up. The post Top 10 Digital Marketing Trends For 2027: 8 Forecasts Tested Against The Evidence appeared first on Search…",
+          "fetched_at": "2026-12-30T19:46:54.502172+00:00"
+        },
+        {
           "title": "Google Confirms Gemini Code Theft And Anti-Distillation Sampling via @sejournal, @martinibuster",
           "url": "https://www.searchenginejournal.com/google-confirms-gemini-code-theft-and-anti-distillation-sampling/603156/",
           "published_at": "2026-12-29T21:25:48+00:00",
@@ -14020,13 +14055,6 @@
           "fetched_at": "2026-12-24T19:01:06.025997+00:00"
         },
         {
-          "title": "Gemini App Can Change Google Ads Daily Budgets, Google Says via @sejournal, @MattGSouthern",
-          "url": "https://www.searchenginejournal.com/gemini-app-can-change-google-ads-daily-budgets-google-says/602887/",
-          "published_at": "2026-12-24T01:08:15+00:00",
-          "excerpt": "Google says the Gemini app can pause Google Ads campaigns and change daily budgets in eligible accounts, after asking you to confirm the changes. The post Gemini App Can Change Google Ads Daily Budgets, Google Says appeared first on Search Engine Journal .",
-          "fetched_at": "2026-12-24T11:46:31.931224+00:00"
-        },
-        {
           "title": "Prompt Injection Accusation Hits Major Brand’s AI Agent File via @sejournal, @MattGSouthern",
           "url": "https://www.searchenginejournal.com/major-brand-accused-of-prompt-injection-over-its-ai-agent-file/602877/",
           "published_at": "2026-12-23T23:22:03+00:00",
@@ -14034,17 +14062,10 @@
           "fetched_at": "2026-12-24T11:46:31.931224+00:00"
         },
         {
-          "title": "WordPress 7.2’s Random Post URL Can Be Turned Off Without Code via @sejournal, @MattGSouthern",
+          "title": "WordPress 7.2’s Random Post URL Can Be Turned Off Without Code",
           "url": "https://www.searchenginejournal.com/wordpress-7-2-adoption-random-post-redirect/602654/",
           "published_at": "2026-12-23T21:34:31+00:00",
           "excerpt": "WordPress 7.2 is on about half of self-hosted WordPress sites, and some people who manage client sites are turning off its default-on random post redirect. The post Half Of Self-Hosted WordPress Sites Run 7.2. Some Turn Off /random/ appeared first on Search Engine Journal .",
-          "fetched_at": "2026-12-24T11:46:31.931224+00:00"
-        },
-        {
-          "title": "Holiday Gift Orders Skew Google Ads Data – 5 Settings To Fix Before January via @sejournal, @gregjarboe",
-          "url": "https://www.searchenginejournal.com/holiday-gift-orders-skew-google-ads-data-5-settings-to-fix-before-january/602034/",
-          "published_at": "2026-12-23T20:00:43+00:00",
-          "excerpt": "Gift orders can skew Google Ads targeting. In Data Axle's survey of 1,000 U.S. adults, 69% reported irrelevant gift ads or recommendations. The post Holiday Gift Orders Skew Google Ads Data – 5 Settings To Fix Before January appeared first on Search Engine Journal .",
           "fetched_at": "2026-12-24T11:46:31.931224+00:00"
         },
         {
@@ -14095,6 +14116,20 @@
           "published_at": "2026-12-23T00:00:00+00:00",
           "excerpt": "B2B subreddits still rank on the search terms buyers use, and Google's AI Overviews cite them too. Here is the data and how to compete. The post Why Reddit Still Matters For Organic Discovery (Even With AI In The Mix) appeared first on Search Engine Journal .",
           "fetched_at": "2026-12-23T19:11:36.867975+00:00"
+        },
+        {
+          "title": "Gemini App Can Change Google Ads Daily Budgets, Google Says",
+          "url": "https://www.searchenginejournal.com/gemini-app-can-change-google-ads-daily-budgets-google-says/602887/",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "excerpt": "Google says the Gemini app can pause Google Ads campaigns and change daily budgets in eligible accounts, after asking you to confirm the changes. The post Gemini App Can Change Google Ads Daily Budgets, Google Says appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-24T11:46:31.931224+00:00"
+        },
+        {
+          "title": "Holiday Gift Orders Skew Google Ads Data – 5 Settings To Fix Before January",
+          "url": "https://www.searchenginejournal.com/holiday-gift-orders-skew-google-ads-data-5-settings-to-fix-before-january/602034/",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "excerpt": "Gift orders can skew Google Ads targeting. In Data Axle's survey of 1,000 U.S. adults, 69% reported irrelevant gift ads or recommendations. The post Holiday Gift Orders Skew Google Ads Data – 5 Settings To Fix Before January appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-24T11:46:31.931224+00:00"
         },
         {
           "title": "28% Of Search Job Titles Now Say AEO, GEO Or AI Search via @sejournal, @MattGSouthern",
