@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T12:53:19.350555+00:00",
+  "last_updated": "2026-12-30T12:03:39.832590+00:00",
   "run_status": "success",
   "sources": {
     "ahrefs": {
@@ -4534,6 +4534,20 @@
       "color": "#18a66a",
       "articles": [
         {
+          "title": "Search Engine Marketing Professional Organization Archives",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaTRfUWVtSnJ4dGFOQkFqZkU4N1BLNGgzYTFGRnZLVUdxZHBXdS12OWtidEtsS0k2UHppTzJxbWFiRGZoLWJ0OExrU3lRem1HSW5xY1Q5STBfWTFPQTNLNVRQM3dvbFJmVEpZMVRpWVphUVFmU0ZGZ0tGbU5MNERzUmtmdnB6YnJEZFU4RU1relYwU3pYa0E?oc=5",
+          "published_at": "2026-12-28T22:06:16+00:00",
+          "excerpt": "Search Engine Marketing Professional Organization Archives Search Engine Land",
+          "fetched_at": "2026-12-30T12:03:23.981796+00:00"
+        },
+        {
+          "title": "Top 10 SEO and AI search expert columns of 2026",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1KQ1BJZ2pqN181OU5XaFJkcFdteG5PdHlTdE9FRlpNVGxfZzkwcXZaX25rM0ZUZWJ1djI4ZEQ1STNtTmE0NUE3VXhCdjRzNUpJQkN0YVp2TkEzWG8xUWk0QkhKbFQyb2ExeWtxajRVS1NVVnFK?oc=5",
+          "published_at": "2026-12-28T13:00:00+00:00",
+          "excerpt": "Top 10 SEO and AI search expert columns of 2026 Search Engine Land",
+          "fetched_at": "2026-12-30T12:03:23.981796+00:00"
+        },
+        {
           "title": "Google algorithm updates 2026 in review: 5 core updates and 5 spam updates",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR0xoYmlXUXlVRUdMNk41Um1kMkRYTEhVY3o1ZVFEVzFJM2kxTU9mcVdHTkdnM2dEck5rcG1JYm4yS2VCYWRqek1yM0NuMTlKYXhOQldBbDIyY0prX000Nk5zc2JVSFo0SG5CREc2VFhkMEhqaWV4d0NHQ0llQ1VndG51NnVseWc3SGJCQUZHcEt1SXI5THN4ZXJ4aEN1N1pXMVNyMnlxeFRhbGZKOGc?oc=5",
           "published_at": "2026-12-28T12:50:00+00:00",
@@ -4751,13 +4765,6 @@
           "fetched_at": "2026-12-18T17:46:28.965105+00:00"
         },
         {
-          "title": "Making defensible AI visibility decisions with imperfect QFO data",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeDZObTN2TF8yNTNrS191aEVQNVZEZUVYWHRhMER0WkdONFFKTXNYZ3hQOGhTSU5fWTBtZ015aDIzalJTMUNpRUN2Tk85cHJUcElFLV9sUzFaSTh5c3dqNkRpMFJwSVg4dnJGeUxsUzRyUGFaMXRCdXBLTlBzRDR4RHBkR19ZUjVocVZvdlRlSXNaeXQ1SFdELTRrUnhmX1hsaUpr?oc=5",
-          "published_at": "2026-12-18T12:00:00+00:00",
-          "excerpt": "Making defensible AI visibility decisions with imperfect QFO data Search Engine Land",
-          "fetched_at": "2026-12-22T19:29:33.621367+00:00"
-        },
-        {
           "title": "The latest jobs in search marketing",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00WWpwS0I4dzBFQWN1Z3Bxend4bmIzTWxqZEZRVW1qckh5LUNBamliSGc1Sko2ckplUDFOaHdFSEw4ZTdpNjRLSVhQVGZQMmtjMlpUOUFCZW9TamQxWkZBYkw5Rl9ISEFFc0ZYbWw1V3phV21fbUE?oc=5",
           "published_at": "2026-12-18T08:00:00+00:00",
@@ -4770,6 +4777,13 @@
           "published_at": "2026-12-18T08:00:00+00:00",
           "excerpt": "Google December 2026 core update rollout is now complete Search Engine Land",
           "fetched_at": "2026-12-18T17:46:28.965105+00:00"
+        },
+        {
+          "title": "Making defensible AI visibility decisions with imperfect QFO data",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeDZObTN2TF8yNTNrS191aEVQNVZEZUVYWHRhMER0WkdONFFKTXNYZ3hQOGhTSU5fWTBtZ015aDIzalJTMUNpRUN2Tk85cHJUcElFLV9sUzFaSTh5c3dqNkRpMFJwSVg4dnJGeUxsUzRyUGFaMXRCdXBLTlBzRDR4RHBkR19ZUjVocVZvdlRlSXNaeXQ1SFdELTRrUnhmX1hsaUpr?oc=5",
+          "published_at": "2026-12-18T08:00:00+00:00",
+          "excerpt": "Making defensible AI visibility decisions with imperfect QFO data Search Engine Land",
+          "fetched_at": "2026-12-22T19:29:33.621367+00:00"
         },
         {
           "title": "Google on Discover traffic losses: ‘We need to adapt’",
@@ -5157,13 +5171,6 @@
           "fetched_at": "2026-12-12T19:53:49.198502+00:00"
         },
         {
-          "title": "Should you optimize Google Ads for view-through conversions?",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUFV2WTBSUm5zUERrWmlXWFdJSC1JWDZDR3ZEMzJGa1o5UlhwV0tTU2xZNm1kYmJFUG9Ga0N4eXRERmNnNGNNTmhsRnlXMUN3aEU5RnhHRFdxdkI3NXlCVDM1R2pBLUlJS24tU0tzTEs4YW5xUVlWYXpvRUxveHFrMEVNVi1abzQ?oc=5",
-          "published_at": "2026-12-09T14:00:00+00:00",
-          "excerpt": "Should you optimize Google Ads for view-through conversions? Search Engine Land",
-          "fetched_at": "2026-12-10T19:56:18.120159+00:00"
-        },
-        {
           "title": "Google reveals the top trending searches of 2026",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZT3dzN0pEcWFBTEZTYy1RbHd5eHM4TEE5R1lpMFR1YjFwMl9DNFY1SkFaMXNnWXNUeDhlb1M2cGx3c2lRU2JOVzk4eW1zb0hfejhlY05xNGNtR3V0QlBCcnRhUThJcHg5dGFxWEx0MXRvUkctU01KRA?oc=5",
           "published_at": "2026-12-09T08:00:00+00:00",
@@ -5213,6 +5220,13 @@
           "fetched_at": "2026-12-10T19:56:18.120159+00:00"
         },
         {
+          "title": "Should you optimize Google Ads for view-through conversions?",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUFV2WTBSUm5zUERrWmlXWFdJSC1JWDZDR3ZEMzJGa1o5UlhwV0tTU2xZNm1kYmJFUG9Ga0N4eXRERmNnNGNNTmhsRnlXMUN3aEU5RnhHRFdxdkI3NXlCVDM1R2pBLUlJS24tU0tzTEs4YW5xUVlWYXpvRUxveHFrMEVNVi1abzQ?oc=5",
+          "published_at": "2026-12-09T08:00:00+00:00",
+          "excerpt": "Should you optimize Google Ads for view-through conversions? Search Engine Land",
+          "fetched_at": "2026-12-10T19:56:18.120159+00:00"
+        },
+        {
           "title": "Google December 2026 spam update done rolling out",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSHVsU3JRbUdJVjE4RWtOeVNPa1h1ZkVoQnVhX0NudS0wRTBTdUd4QzgxOFJWd3ltMmhQLVhtN3E1X1VDM1ItSnltQ2UtS0psX05NOE9hWGRETFg3UFZRcS13eThSYnQyOW1vdW1PR3h3QmFSYnRtMTlXUjZrU3o5Z1BXbVV0a053T0daN3NR?oc=5",
           "published_at": "2026-12-09T08:00:00+00:00",
@@ -5231,13 +5245,6 @@
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUGZzMUpfVUpVeTJodmpoZDhpVlhvTzBPbXdqUDB0ejBoZFlQRktrVWxhTm5McVpNdTlBOE1UdzVoTWRHUnZSYlhaY1BhUXFnMHdRUVFseEo3V0FONzFGbUIyTjVnSmZlRHFrN2NubVNPSWJ2cHFpOE1LVDc4Y3REU1plZzk3cC1C?oc=5",
           "published_at": "2026-12-08T13:00:00+00:00",
           "excerpt": "How to set SEO priorities for SaaS, B2B services, and marketplaces Search Engine Land",
-          "fetched_at": "2026-12-09T18:07:56.222485+00:00"
-        },
-        {
-          "title": "Why AI Overviews can surface your personal information, and how to stop it",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbUZWREYzYnFES0hNNGEwM1huTzEtTEFTV2k2TWYwMkYybDlXUXNvMUcybFp0cEtRT3REZXdZdTZ2dVd5bW9BVXkwQnFack9JMDJyMDNDbUFpUHBpU2xyMjNvUW5pcFlrUUhfMlA1MzVPMFZoU1JlQ2xzOVI1TzlMTjVXVnd5bl9wSmkzek1RaXJHQnh0UVVZUWtSeHNISlV0RkZNclVIMVFiS1RNNHc?oc=5",
-          "published_at": "2026-12-08T12:00:00+00:00",
-          "excerpt": "Why AI Overviews can surface your personal information, and how to stop it Search Engine Land",
           "fetched_at": "2026-12-09T18:07:56.222485+00:00"
         },
         {
@@ -5273,6 +5280,13 @@
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN0VSaWE4N0ZDN0tNMUUtTnE4Y3pEcS1yLThzRjRuRGlRbTlablg1Z21wZlFRYkpmTVFfVm5COHp0MlhpaktjeGNrcHRJN2EzRGMzei1BWXFVMVNPR285ZmRqU2RHWThHNjlaekxqbGpYZFk1NFVvNlc1dHJLLTZrZmxHY0hnbnZtZV9JOEwwSVVBUHdkbldJLVlTdmtsY2w3T0tBa2Z3?oc=5",
           "published_at": "2026-12-08T08:00:00+00:00",
           "excerpt": "Google Tag Manager launches geographic variables for web containers Search Engine Land",
+          "fetched_at": "2026-12-09T18:07:56.222485+00:00"
+        },
+        {
+          "title": "Why AI Overviews can surface your personal information, and how to stop it",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbUZWREYzYnFES0hNNGEwM1huTzEtTEFTV2k2TWYwMkYybDlXUXNvMUcybFp0cEtRT3REZXdZdTZ2dVd5bW9BVXkwQnFack9JMDJyMDNDbUFpUHBpU2xyMjNvUW5pcFlrUUhfMlA1MzVPMFZoU1JlQ2xzOVI1TzlMTjVXVnd5bl9wSmkzek1RaXJHQnh0UVVZUWtSeHNISlV0RkZNclVIMVFiS1RNNHc?oc=5",
+          "published_at": "2026-12-08T08:00:00+00:00",
+          "excerpt": "Why AI Overviews can surface your personal information, and how to stop it Search Engine Land",
           "fetched_at": "2026-12-09T18:07:56.222485+00:00"
         },
         {
@@ -5493,13 +5507,6 @@
           "fetched_at": "2026-12-01T22:54:56.749269+00:00"
         },
         {
-          "title": "AI agents are expanding SEO’s role from discovery to purchase",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRVk1dWFkRW9QWGttd3FOaDdfZGZ6SVpoUGtxRVJySFgyQXNCNXJSSEw2Nm1OS0JZUnRSVUxmUkZFZ1FxVE5zTDdqb1Y0RTdkbHhrcUVObjl5LVJNOVN0LXBGcmsta2RRY2JKd2huOUdKbUh1WUFidktOWTFtREFPNEZlUW0xRVRrWDdoOS1CNWUtTEtxMlAzbzM3aXo?oc=5",
-          "published_at": "2026-12-01T15:00:00+00:00",
-          "excerpt": "AI agents are expanding SEO’s role from discovery to purchase Search Engine Land",
-          "fetched_at": "2026-12-01T22:54:56.749269+00:00"
-        },
-        {
           "title": "How to automate SEO without losing your brand’s voice",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14MVdscUtwVmR2Z09HdTI2amlsSXIzYVItUHcxbWZleTZyTmtydkxYNndydlhPOER2OFNVR3lFS25XUGVIMk5ObW9jQ1cxcjlmZWdySXduOURTZmZxT3o1czZ2ZVhXNHlVT3VvUw?oc=5",
           "published_at": "2026-12-01T13:00:00+00:00",
@@ -5539,6 +5546,13 @@
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWnFhR1EwM0RYR3FoRXcxeWtXVDZyR2lCTGp4b29wdmNCYVE4eDk1ckgwc3Ytc0ZzenJLdzlXN2VjdkRSR1ZRUDlXSVhzUUgyTklheGZybXRCSzA1aVY5ZElTQTZWaTlMTkducV9HYWtuLXBGVGJWbmM4U0htVmlraE9KZ09adkMyZW0tUGd6ektZV012V2prS1o2ckVETEpiWk55a1RGVkNoZw?oc=5",
           "published_at": "2026-12-01T08:00:00+00:00",
           "excerpt": "Google Search Profiles rolls out globally and gains insights analytics Search Engine Land",
+          "fetched_at": "2026-12-01T22:54:56.749269+00:00"
+        },
+        {
+          "title": "AI agents are expanding SEO’s role from discovery to purchase",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRVk1dWFkRW9QWGttd3FOaDdfZGZ6SVpoUGtxRVJySFgyQXNCNXJSSEw2Nm1OS0JZUnRSVUxmUkZFZ1FxVE5zTDdqb1Y0RTdkbHhrcUVObjl5LVJNOVN0LXBGcmsta2RRY2JKd2huOUdKbUh1WUFidktOWTFtREFPNEZlUW0xRVRrWDdoOS1CNWUtTEtxMlAzbzM3aXo?oc=5",
+          "published_at": "2026-12-01T08:00:00+00:00",
+          "excerpt": "AI agents are expanding SEO’s role from discovery to purchase Search Engine Land",
           "fetched_at": "2026-12-01T22:54:56.749269+00:00"
         },
         {
@@ -13894,7 +13908,28 @@
       "color": "#2458d3",
       "articles": [
         {
-          "title": "WordPress Ecosystem In 2027 Will Be Shaped By These 5 Trends via @sejournal, @martinibuster",
+          "title": "Google Confirms Gemini Code Theft And Anti-Distillation Sampling via @sejournal, @martinibuster",
+          "url": "https://www.searchenginejournal.com/google-confirms-gemini-code-theft-and-anti-distillation-sampling/603156/",
+          "published_at": "2026-12-29T21:25:48+00:00",
+          "excerpt": "Google confirms the theft of AI model code and describes measures it takes to prevent the unauthorized replication of its AI capabilities. The post Google Confirms Gemini Code Theft And Anti-Distillation Sampling appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-30T12:03:28.894127+00:00"
+        },
+        {
+          "title": "The Top 10 Social Media Sites & Platforms via @sejournal, @theshelleywalsh",
+          "url": "https://www.searchenginejournal.com/social-media/the-top-10-social-media-sites-platforms/",
+          "published_at": "2026-12-29T18:00:03+00:00",
+          "excerpt": "Compare the biggest social media networks by user reach, monetization power, and opportunities for brand growth. The post The Top 10 Social Media Sites & Platforms appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-30T12:03:28.894127+00:00"
+        },
+        {
+          "title": "AI Visibility Is The New Vanity Metric – How To Prove Revenue Instead via @sejournal, @theshelleywalsh",
+          "url": "https://www.searchenginejournal.com/ai-visibility-is-the-new-vanity-metric-how-to-prove-revenue-instead/601662/",
+          "published_at": "2026-12-29T13:00:15+00:00",
+          "excerpt": "A customer finds you through AI search, then calls the number on your Google Business Profile. Which channel gets credit for the sale? The post AI Visibility Is The New Vanity Metric – How To Prove Revenue Instead appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-30T12:03:28.894127+00:00"
+        },
+        {
+          "title": "WordPress Ecosystem In 2027 Will Be Shaped By These AI Trends via @sejournal, @martinibuster",
           "url": "https://www.searchenginejournal.com/wordpress-ecosystem-in-2027-will-be-shaped-by-these-5-trends/603146/",
           "published_at": "2026-12-29T11:30:16+00:00",
           "excerpt": "The WordPress ecosystem is facing five trends in 2027, including declining market share, shrinking plugin sales, and AI-generated websites. The post WordPress Ecosystem In 2027 Will Be Shaped By These 5 Trends appeared first on Search Engine Journal .",
@@ -14013,21 +14048,7 @@
           "fetched_at": "2026-12-24T11:46:31.931224+00:00"
         },
         {
-          "title": "Marketing Problem Or Product Problem – 5 Signals That Show Who Owns The Fix",
-          "url": "https://www.searchenginejournal.com/marketing-problem-or-product-problem-we-paused-ads-in-12-states-to-find-out/599679/",
-          "published_at": "2026-12-23T18:00:42+00:00",
-          "excerpt": "Before buying more traffic, check five signals to see whether stalled growth comes from marketing, the product, or a gap between what customers expect. The post Marketing Problem Or Product Problem – We Paused Ads In 12 States To Find Out appeared first on Search Engine Journal .",
-          "fetched_at": "2026-12-23T19:11:36.867975+00:00"
-        },
-        {
-          "title": "Your Google Ads Headline Could Be A Callout You Didn’t Pick via @sejournal, @MattGSouthern",
-          "url": "https://www.searchenginejournal.com/dynamic-callouts-can-now-run-as-google-ads-headlines/602821/",
-          "published_at": "2026-12-23T16:30:00+00:00",
-          "excerpt": "Google Ads can use dynamic callouts as Search ad headlines. Here's how to keep them out, and what each option costs you. The post Dynamic Callouts Can Now Run As Google Ads Headlines appeared first on Search Engine Journal .",
-          "fetched_at": "2026-12-23T19:11:36.867975+00:00"
-        },
-        {
-          "title": "2027 Local Search: The New KPIs Replacing Rank Tracking via @sejournal, @hethr_campbell",
+          "title": "2027 Local Search: The New KPIs Replacing Rank Tracking",
           "url": "https://www.searchenginejournal.com/2027-local-search-the-new-kpis-replacing-rank-tracking/601729/",
           "published_at": "2026-12-23T15:04:45+00:00",
           "excerpt": "Your locations can rank first in local search and still get skipped by AI assistants. Track these four KPIs to find out which ones. The post 2027 Local Search: The New KPIs Replacing Rank Tracking appeared first on Search Engine Journal .",
@@ -14039,6 +14060,20 @@
           "published_at": "2026-12-23T00:30:00+00:00",
           "excerpt": "WordPress 7.1 stopped the block editor from adding noreferrer to new-tab links, except in File blocks. Google's Mueller says noopener alone is probably fine. The post Your WordPress New-Tab Links May Still Send No Referrer appeared first on Search Engine Journal .",
           "fetched_at": "2026-12-23T11:41:16.552663+00:00"
+        },
+        {
+          "title": "Marketing Problem Or Product Problem – 5 Signals That Show Who Owns The Fix",
+          "url": "https://www.searchenginejournal.com/marketing-problem-or-product-problem-we-paused-ads-in-12-states-to-find-out/599679/",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "excerpt": "Before buying more traffic, check five signals to see whether stalled growth comes from marketing, the product, or a gap between what customers expect. The post Marketing Problem Or Product Problem – We Paused Ads In 12 States To Find Out appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-23T19:11:36.867975+00:00"
+        },
+        {
+          "title": "Your Google Ads Headline Could Be A Callout You Didn’t Pick",
+          "url": "https://www.searchenginejournal.com/dynamic-callouts-can-now-run-as-google-ads-headlines/602821/",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "excerpt": "Google Ads can use dynamic callouts as Search ad headlines. Here's how to keep them out, and what each option costs you. The post Dynamic Callouts Can Now Run As Google Ads Headlines appeared first on Search Engine Journal .",
+          "fetched_at": "2026-12-23T19:11:36.867975+00:00"
         },
         {
           "title": "A Keyword Planner For AI Won’t Fix GEO – Customer Decisions Will",
@@ -20193,6 +20228,13 @@
       "color": "#8b5cf6",
       "articles": [
         {
+          "title": "SEO for vibe-coded websites: 9 tips & best practices",
+          "url": "https://www.semrush.com/blog/seo-for-vibe-coded-websites/",
+          "published_at": "2026-12-29T19:14:00+00:00",
+          "excerpt": "Learn how to make your vibe-coded website visible in Google and AI platforms with these 9 SEO tips and best practices",
+          "fetched_at": "2026-12-30T12:03:33.947397+00:00"
+        },
+        {
           "title": "How AI describes your pricing (and a 5-step audit)",
           "url": "https://www.semrush.com/blog/how-ai-describes-your-pricing/",
           "published_at": "2026-12-29T10:58:00+00:00",
@@ -20239,6 +20281,13 @@
           "url": "https://www.semrush.com/blog/user/vlado-pavlik/",
           "published_at": "2026-12-28T00:00:00+00:00",
           "excerpt": "SEO is how you earn visibility in search results and AI answers. Learn how to start in this guide.",
+          "fetched_at": "2026-08-05T13:30:54.878209+05:30"
+        },
+        {
+          "title": "Sergei Bezdorozhev",
+          "url": "https://www.semrush.com/blog/user/182874289/",
+          "published_at": "2026-12-28T00:00:00+00:00",
+          "excerpt": "Rank in organic search and AI Overviews by improving E-E-A-T and finding low-competition keywords. Here’s how + more strategies.",
           "fetched_at": "2026-08-05T13:30:54.878209+05:30"
         },
         {
@@ -20340,13 +20389,6 @@
           "fetched_at": "2026-12-14T21:18:37.224111+00:00"
         },
         {
-          "title": "Sergei Bezdorozhev",
-          "url": "https://www.semrush.com/blog/user/182874289/",
-          "published_at": "2026-12-14T00:00:00+00:00",
-          "excerpt": "Rank in organic search and AI Overviews by improving E-E-A-T and finding low-competition keywords. Here’s how + more strategies.",
-          "fetched_at": "2026-08-05T13:30:54.878209+05:30"
-        },
-        {
           "title": "Google Search Console API adds AI performance data",
           "url": "https://www.semrush.com/blog/search-console-api-ai-performance-data/",
           "published_at": "2026-12-11T15:10:00+00:00",
@@ -20356,7 +20398,7 @@
         {
           "title": "5 ways to increase your website authority",
           "url": "https://www.semrush.com/blog/how-to-build-website-authority/",
-          "published_at": "2026-12-10T22:35:00+00:00",
+          "published_at": "2026-12-10T00:00:00+00:00",
           "excerpt": "Increase authority + relevance through tactics like internal links and topic clusters. Here’s exactly what to do.",
           "fetched_at": "2026-12-10T19:56:33.472347+00:00"
         },
@@ -21844,9 +21886,30 @@
       "color": "#6757d9",
       "articles": [
         {
+          "title": "ZoomInfo Reviews 2027: What 100 Recent Users Actually Say",
+          "url": "https://www.factors.ai/blog/zoominfo-reviews",
+          "published_at": "2026-12-30T00:00:00+00:00",
+          "excerpt": "Is ZoomInfo worth it in 2027? We looked at 100 recent ZoomInfo reviews to see where the data holds up, where it slips and who it really suits.",
+          "fetched_at": "2026-11-30T15:52:44.789061+00:00"
+        },
+        {
+          "title": "Influ2 Review 2027 With Pros, Cons and Who It Suits",
+          "url": "https://www.factors.ai/blog/influ2-reviews",
+          "published_at": "2026-12-30T00:00:00+00:00",
+          "excerpt": "Users rate Influ2’s person-based ads highly, but channel reporting, setup time and LinkedIn’s 300-person minimum draw complaints.",
+          "fetched_at": "2026-12-22T11:52:39.167251+00:00"
+        },
+        {
+          "title": "Introducing Pulse: Know when to reach out and why",
+          "url": "https://www.factors.ai/blog/introducing-pulse-know-when-to-reach-out-and-why",
+          "published_at": "2026-12-30T00:00:00+00:00",
+          "excerpt": "Track hiring, funding, leadership changes, and other business signals with Pulse by Factors.ai. Discover new buying opportunities.",
+          "fetched_at": "2026-12-30T12:03:35.753729+00:00"
+        },
+        {
           "title": "The 11 Best Influ2 Alternatives in 2027 [An Unbiased Guide]",
           "url": "https://www.factors.ai/blog/influ2-alternatives",
-          "published_at": "2026-12-27T00:00:00+00:00",
+          "published_at": "2026-12-29T00:00:00+00:00",
           "excerpt": "Compare 11 Influ2 alternatives for 2027, scored out of 50 on named-buyer ads, sales signals, pipeline proof, cost and finding new accounts.",
           "fetched_at": "2026-12-27T18:09:02.227892+00:00"
         },
@@ -21863,13 +21926,6 @@
           "published_at": "2026-12-22T00:00:00+00:00",
           "excerpt": "See which companies saw or clicked your LinkedIn ads, why LinkedIn misses some target accounts, and how Factors.ai links ad views to site visits.",
           "fetched_at": "2026-11-27T14:03:51.454219+00:00"
-        },
-        {
-          "title": "Influ2 Review 2027 With Pros, Cons and Who It Suits",
-          "url": "https://www.factors.ai/blog/influ2-reviews",
-          "published_at": "2026-12-22T00:00:00+00:00",
-          "excerpt": "Users rate Influ2’s person-based ads highly, but channel reporting, setup time and LinkedIn’s 300-person minimum draw complaints.",
-          "fetched_at": "2026-12-22T11:52:39.167251+00:00"
         },
         {
           "title": "Top LinkedIn Ads Agencies",
@@ -21939,13 +21995,6 @@
           "url": "https://www.factors.ai/blog/demandbase-vs-clay",
           "published_at": "2026-11-30T00:00:00+00:00",
           "excerpt": "Clay helps reps find contacts and run outbound. Demandbase handles programmatic ABM. Compare Demandbase vs Clay on what each tool does and pricing.",
-          "fetched_at": "2026-11-30T15:52:44.789061+00:00"
-        },
-        {
-          "title": "ZoomInfo Reviews 2027: What 100 Recent Users Actually Say",
-          "url": "https://www.factors.ai/blog/zoominfo-reviews",
-          "published_at": "2026-11-30T00:00:00+00:00",
-          "excerpt": "Is ZoomInfo worth it in 2027? We looked at 100 recent ZoomInfo reviews to see where the data holds up, where it slips and who it really suits.",
           "fetched_at": "2026-11-30T15:52:44.789061+00:00"
         },
         {
@@ -24370,6 +24419,27 @@
       ],
       "color": "#ea4335",
       "articles": [
+        {
+          "title": "60 of our biggest announcements in 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+          "published_at": "2026-12-29T15:00:00+00:00",
+          "excerpt": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
+          "fetched_at": "2026-12-30T12:03:39.829358+00:00"
+        },
+        {
+          "title": "The latest AI news we announced in December 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+          "published_at": "2026-12-29T15:00:00+00:00",
+          "excerpt": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+          "fetched_at": "2026-12-30T12:03:39.829358+00:00"
+        },
+        {
+          "title": "Unauthorized exfiltration from a testing environment",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "published_at": "2026-12-29T14:00:00+00:00",
+          "excerpt": "Security teams recently identified unauthorized external access to a standalone testing environment. Here's what we know.",
+          "fetched_at": "2026-12-30T12:03:39.829358+00:00"
+        },
         {
           "title": "6 ways to stick to your 2027 resolutions with Search",
           "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
